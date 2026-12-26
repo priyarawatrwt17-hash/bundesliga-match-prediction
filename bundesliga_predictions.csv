@@ -1,0 +1,1899 @@
+match_date,home_team,away_team,result,predicted_result,correct
+2023-05-06 15:30:00,FC Augsburg,1. FC Union Berlin,Home Win,Away Win,False
+2023-05-06 15:30:00,SC Freiburg,RB Leipzig,Away Win,Home Win,False
+2023-05-06 18:30:00,SV Werder Bremen,FC Bayern München,Away Win,Away Win,True
+2023-05-06 20:30:00,SV Darmstadt 98,FC St. Pauli,Away Win,Home Win,False
+2023-05-07 13:30:00,Eintracht Braunschweig,SV Sandhausen,Home Win,Draw,False
+2023-05-07 13:30:00,1. FC Heidenheim 1846,1. FC Magdeburg,Draw,Home Win,False
+2023-05-07 13:30:00,1. FC Nürnberg,1. FC Kaiserslautern,Draw,Away Win,False
+2023-05-07 17:30:00,Borussia Dortmund,VfL Wolfsburg,Home Win,Home Win,True
+2023-05-12 18:30:00,1. FC Magdeburg,1. FC Nürnberg,Draw,Draw,True
+2023-05-12 18:30:00,SV Sandhausen,Hansa Rostock,Away Win,Draw,False
+2023-05-12 20:30:00,1. FC Köln,Hertha BSC,Home Win,Home Win,True
+2023-05-13 13:00:00,SpVgg Greuther Fürth,Eintracht Braunschweig,Draw,Draw,True
+2023-05-13 13:00:00,Holstein Kiel,Karlsruher SC,Home Win,Draw,False
+2023-05-13 13:00:00,1. FC Kaiserslautern,DSC Arminia Bielefeld,Away Win,Draw,False
+2023-05-13 15:30:00,VfL Wolfsburg,TSG Hoffenheim,Home Win,Home Win,True
+2023-05-13 15:30:00,Eintracht Frankfurt,1. FSV Mainz 05,Home Win,Home Win,True
+2023-05-13 15:30:00,1. FC Union Berlin,SC Freiburg,Home Win,Home Win,True
+2023-05-13 15:30:00,FC Bayern München,FC Schalke 04,Home Win,Home Win,True
+2023-05-13 15:30:00,VfL Bochum,FC Augsburg,Home Win,Draw,False
+2023-05-13 18:30:00,Borussia Dortmund,Borussia Mönchengladbach,Home Win,Home Win,True
+2023-05-13 20:30:00,FC St. Pauli,Fortuna Düsseldorf,Draw,Home Win,False
+2023-05-14 13:30:00,SC Paderborn 07,1. FC Heidenheim 1846,Home Win,Away Win,False
+2023-05-14 13:30:00,Hannover 96,SV Darmstadt 98,Home Win,Away Win,False
+2023-05-14 13:30:00,Jahn Regensburg,Hamburger SV,Away Win,Away Win,True
+2023-05-14 15:30:00,VfB Stuttgart,Bayer 04 Leverkusen,Draw,Away Win,False
+2023-05-14 17:30:00,RB Leipzig,SV Werder Bremen,Home Win,Home Win,True
+2023-05-19 18:30:00,SV Darmstadt 98,1. FC Magdeburg,Home Win,Home Win,True
+2023-05-19 18:30:00,Holstein Kiel,FC St. Pauli,Away Win,Away Win,True
+2023-05-19 20:30:00,SC Freiburg,VfL Wolfsburg,Home Win,Home Win,True
+2023-05-20 13:00:00,DSC Arminia Bielefeld,SC Paderborn 07,Draw,Away Win,False
+2023-05-20 13:00:00,1. FC Heidenheim 1846,SV Sandhausen,Home Win,Home Win,True
+2023-05-20 13:00:00,Eintracht Braunschweig,Jahn Regensburg,Away Win,Draw,False
+2023-05-20 15:30:00,Hertha BSC,VfL Bochum,Draw,Away Win,False
+2023-05-20 15:30:00,TSG Hoffenheim,1. FC Union Berlin,Home Win,Away Win,False
+2023-05-20 15:30:00,FC Schalke 04,Eintracht Frankfurt,Draw,Away Win,False
+2023-05-20 15:30:00,SV Werder Bremen,1. FC Köln,Draw,Away Win,False
+2023-05-20 18:30:00,FC Bayern München,RB Leipzig,Away Win,Home Win,False
+2023-05-20 20:30:00,Hamburger SV,SpVgg Greuther Fürth,Home Win,Home Win,True
+2023-05-21 13:30:00,1. FC Nürnberg,Hansa Rostock,Draw,Draw,True
+2023-05-21 13:30:00,Fortuna Düsseldorf,Hannover 96,Draw,Home Win,False
+2023-05-21 13:30:00,Karlsruher SC,1. FC Kaiserslautern,Home Win,Draw,False
+2023-05-21 15:30:00,1. FSV Mainz 05,VfB Stuttgart,Away Win,Home Win,False
+2023-05-21 17:30:00,FC Augsburg,Borussia Dortmund,Away Win,Away Win,True
+2023-05-21 19:30:00,Bayer 04 Leverkusen,Borussia Mönchengladbach,Draw,Home Win,False
+2023-05-27 15:30:00,1. FC Union Berlin,SV Werder Bremen,Home Win,Home Win,True
+2023-05-27 15:30:00,VfB Stuttgart,TSG Hoffenheim,Draw,Draw,True
+2023-05-27 15:30:00,VfL Wolfsburg,Hertha BSC,Away Win,Home Win,False
+2023-05-27 15:30:00,RB Leipzig,FC Schalke 04,Home Win,Home Win,True
+2023-05-27 15:30:00,Borussia Dortmund,1. FSV Mainz 05,Draw,Home Win,False
+2023-05-27 15:30:00,Eintracht Frankfurt,SC Freiburg,Home Win,Away Win,False
+2023-05-27 15:30:00,VfL Bochum,Bayer 04 Leverkusen,Home Win,Away Win,False
+2023-05-27 15:30:00,1. FC Köln,FC Bayern München,Away Win,Away Win,True
+2023-05-27 15:30:00,Borussia Mönchengladbach,FC Augsburg,Home Win,Home Win,True
+2023-05-28 15:30:00,SpVgg Greuther Fürth,SV Darmstadt 98,Home Win,Away Win,False
+2023-05-28 15:30:00,FC St. Pauli,Karlsruher SC,Draw,Home Win,False
+2023-05-28 15:30:00,SC Paderborn 07,1. FC Nürnberg,Away Win,Home Win,False
+2023-05-28 15:30:00,Hannover 96,Holstein Kiel,Away Win,Draw,False
+2023-05-28 15:30:00,Hansa Rostock,Eintracht Braunschweig,Home Win,Draw,False
+2023-05-28 15:30:00,SV Sandhausen,Hamburger SV,Away Win,Away Win,True
+2023-05-28 15:30:00,Jahn Regensburg,1. FC Heidenheim 1846,Away Win,Away Win,True
+2023-05-28 15:30:00,1. FC Magdeburg,DSC Arminia Bielefeld,Home Win,Draw,False
+2023-05-28 15:30:00,1. FC Kaiserslautern,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-07-28 20:30:00,Hamburger SV,FC Schalke 04,Home Win,Home Win,True
+2023-07-29 13:00:00,VfL Osnabrück,Karlsruher SC,Away Win,Away Win,True
+2023-07-29 13:00:00,SV Wehen Wiesbaden,1. FC Magdeburg,Draw,Draw,True
+2023-07-29 13:00:00,1. FC Kaiserslautern,FC St. Pauli,Away Win,Away Win,True
+2023-07-29 13:00:00,Hannover 96,SV 07 Elversberg,Draw,Away Win,False
+2023-07-29 20:30:00,Fortuna Düsseldorf,Hertha BSC,Home Win,Home Win,True
+2023-07-30 13:30:00,SpVgg Greuther Fürth,SC Paderborn 07,Home Win,Away Win,False
+2023-07-30 13:30:00,Hansa Rostock,1. FC Nürnberg,Home Win,Draw,False
+2023-07-30 13:30:00,Eintracht Braunschweig,Holstein Kiel,Away Win,Away Win,True
+2023-08-04 18:30:00,Hertha BSC,SV Wehen Wiesbaden,Away Win,Home Win,False
+2023-08-04 18:30:00,SC Paderborn 07,VfL Osnabrück,Draw,Home Win,False
+2023-08-05 13:00:00,FC St. Pauli,Fortuna Düsseldorf,Draw,Home Win,False
+2023-08-05 13:00:00,SV 07 Elversberg,Hansa Rostock,Away Win,Home Win,False
+2023-08-05 13:00:00,Holstein Kiel,SpVgg Greuther Fürth,Home Win,Draw,False
+2023-08-05 20:30:00,FC Schalke 04,1. FC Kaiserslautern,Home Win,Home Win,True
+2023-08-06 13:30:00,Karlsruher SC,Hamburger SV,Draw,Away Win,False
+2023-08-06 13:30:00,1. FC Magdeburg,Eintracht Braunschweig,Home Win,Home Win,True
+2023-08-06 13:30:00,1. FC Nürnberg,Hannover 96,Draw,Draw,True
+2023-08-18 18:30:00,1. FC Kaiserslautern,SV 07 Elversberg,Home Win,Away Win,False
+2023-08-18 18:30:00,SV Wehen Wiesbaden,Karlsruher SC,Home Win,Away Win,False
+2023-08-18 20:30:00,SV Werder Bremen,FC Bayern München,Away Win,Away Win,True
+2023-08-19 13:00:00,Hansa Rostock,Hannover 96,Away Win,Draw,False
+2023-08-19 13:00:00,SpVgg Greuther Fürth,FC St. Pauli,Draw,Away Win,False
+2023-08-19 13:00:00,Fortuna Düsseldorf,SC Paderborn 07,Away Win,Home Win,False
+2023-08-19 15:30:00,Bayer 04 Leverkusen,RB Leipzig,Home Win,Away Win,False
+2023-08-19 15:30:00,VfL Wolfsburg,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-08-19 15:30:00,TSG Hoffenheim,SC Freiburg,Away Win,Away Win,True
+2023-08-19 15:30:00,FC Augsburg,Borussia Mönchengladbach,Draw,Away Win,False
+2023-08-19 15:30:00,VfB Stuttgart,VfL Bochum,Home Win,Draw,False
+2023-08-19 18:30:00,Borussia Dortmund,1. FC Köln,Home Win,Home Win,True
+2023-08-19 20:30:00,Hamburger SV,Hertha BSC,Home Win,Home Win,True
+2023-08-20 13:30:00,VfL Osnabrück,1. FC Nürnberg,Away Win,Away Win,True
+2023-08-20 13:30:00,Holstein Kiel,1. FC Magdeburg,Away Win,Home Win,False
+2023-08-20 13:30:00,Eintracht Braunschweig,FC Schalke 04,Home Win,Away Win,False
+2023-08-20 15:30:00,1. FC Union Berlin,1. FSV Mainz 05,Home Win,Home Win,True
+2023-08-20 17:30:00,Eintracht Frankfurt,SV Darmstadt 98,Home Win,Home Win,True
+2023-08-25 18:30:00,FC Schalke 04,Holstein Kiel,Away Win,Home Win,False
+2023-08-25 18:30:00,SC Paderborn 07,1. FC Kaiserslautern,Away Win,Home Win,False
+2023-08-25 20:30:00,RB Leipzig,VfB Stuttgart,Home Win,Home Win,True
+2023-08-26 13:00:00,SV 07 Elversberg,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-08-26 13:00:00,Hansa Rostock,VfL Osnabrück,Home Win,Home Win,True
+2023-08-26 13:00:00,Hertha BSC,SpVgg Greuther Fürth,Home Win,Draw,False
+2023-08-26 15:30:00,SC Freiburg,SV Werder Bremen,Home Win,Home Win,True
+2023-08-26 15:30:00,1. FC Köln,VfL Wolfsburg,Away Win,Away Win,True
+2023-08-26 15:30:00,VfL Bochum,Borussia Dortmund,Draw,Away Win,False
+2023-08-26 15:30:00,1. FC Heidenheim 1846,TSG Hoffenheim,Away Win,Home Win,False
+2023-08-26 15:30:00,SV Darmstadt 98,1. FC Union Berlin,Away Win,Away Win,True
+2023-08-26 18:30:00,Borussia Mönchengladbach,Bayer 04 Leverkusen,Away Win,Away Win,True
+2023-08-26 20:30:00,Hannover 96,Hamburger SV,Away Win,Away Win,True
+2023-08-27 13:30:00,FC St. Pauli,1. FC Magdeburg,Draw,Home Win,False
+2023-08-27 13:30:00,Karlsruher SC,Eintracht Braunschweig,Home Win,Home Win,True
+2023-08-27 13:30:00,1. FC Nürnberg,SV Wehen Wiesbaden,Home Win,Draw,False
+2023-08-27 15:30:00,1. FSV Mainz 05,Eintracht Frankfurt,Draw,Away Win,False
+2023-08-27 17:30:00,FC Bayern München,FC Augsburg,Home Win,Home Win,True
+2023-09-01 18:30:00,Fortuna Düsseldorf,Karlsruher SC,Home Win,Home Win,True
+2023-09-01 18:30:00,Eintracht Braunschweig,FC St. Pauli,Draw,Away Win,False
+2023-09-01 20:30:00,Borussia Dortmund,1. FC Heidenheim 1846,Draw,Home Win,False
+2023-09-02 13:00:00,SV Wehen Wiesbaden,FC Schalke 04,Draw,Away Win,False
+2023-09-02 13:00:00,Holstein Kiel,SC Paderborn 07,Home Win,Draw,False
+2023-09-02 13:00:00,1. FC Magdeburg,Hertha BSC,Home Win,Draw,False
+2023-09-02 15:30:00,Bayer 04 Leverkusen,SV Darmstadt 98,Home Win,Home Win,True
+2023-09-02 15:30:00,TSG Hoffenheim,VfL Wolfsburg,Home Win,Away Win,False
+2023-09-02 15:30:00,SV Werder Bremen,1. FSV Mainz 05,Home Win,Away Win,False
+2023-09-02 15:30:00,FC Augsburg,VfL Bochum,Draw,Away Win,False
+2023-09-02 15:30:00,VfB Stuttgart,SC Freiburg,Home Win,Away Win,False
+2023-09-02 18:30:00,Borussia Mönchengladbach,FC Bayern München,Away Win,Away Win,True
+2023-09-02 20:30:00,1. FC Kaiserslautern,1. FC Nürnberg,Home Win,Draw,False
+2023-09-03 13:30:00,VfL Osnabrück,SV 07 Elversberg,Away Win,Away Win,True
+2023-09-03 13:30:00,Hamburger SV,Hansa Rostock,Home Win,Home Win,True
+2023-09-03 13:30:00,SpVgg Greuther Fürth,Hannover 96,Away Win,Draw,False
+2023-09-03 15:30:00,Eintracht Frankfurt,1. FC Köln,Draw,Home Win,False
+2023-09-03 17:30:00,1. FC Union Berlin,RB Leipzig,Away Win,Away Win,True
+2023-09-15 18:30:00,SC Paderborn 07,SV Wehen Wiesbaden,Home Win,Draw,False
+2023-09-15 18:30:00,1. FC Nürnberg,SpVgg Greuther Fürth,Draw,Draw,True
+2023-09-15 20:30:00,FC Bayern München,Bayer 04 Leverkusen,Draw,Home Win,False
+2023-09-16 13:00:00,SV 07 Elversberg,Hamburger SV,Home Win,Away Win,False
+2023-09-16 13:00:00,Hansa Rostock,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-09-16 13:00:00,Karlsruher SC,1. FC Kaiserslautern,Draw,Draw,True
+2023-09-16 15:30:00,RB Leipzig,FC Augsburg,Home Win,Home Win,True
+2023-09-16 15:30:00,SC Freiburg,Borussia Dortmund,Away Win,Away Win,True
+2023-09-16 15:30:00,VfL Wolfsburg,1. FC Union Berlin,Home Win,Away Win,False
+2023-09-16 15:30:00,1. FSV Mainz 05,VfB Stuttgart,Away Win,Home Win,False
+2023-09-16 15:30:00,1. FC Köln,TSG Hoffenheim,Away Win,Home Win,False
+2023-09-16 18:30:00,VfL Bochum,Eintracht Frankfurt,Draw,Away Win,False
+2023-09-16 20:30:00,FC Schalke 04,1. FC Magdeburg,Home Win,Home Win,True
+2023-09-17 13:30:00,Hannover 96,VfL Osnabrück,Home Win,Home Win,True
+2023-09-17 13:30:00,Hertha BSC,Eintracht Braunschweig,Home Win,Home Win,True
+2023-09-17 13:30:00,FC St. Pauli,Holstein Kiel,Home Win,Home Win,True
+2023-09-17 15:30:00,1. FC Heidenheim 1846,SV Werder Bremen,Home Win,Home Win,True
+2023-09-17 17:30:00,SV Darmstadt 98,Borussia Mönchengladbach,Draw,Away Win,False
+2023-09-22 18:30:00,1. FC Magdeburg,SC Paderborn 07,Draw,Draw,True
+2023-09-22 18:30:00,VfL Osnabrück,Hamburger SV,Home Win,Away Win,False
+2023-09-22 20:30:00,VfB Stuttgart,SV Darmstadt 98,Home Win,Home Win,True
+2023-09-23 13:00:00,SV Wehen Wiesbaden,SV 07 Elversberg,Away Win,Away Win,True
+2023-09-23 13:00:00,Eintracht Braunschweig,1. FC Nürnberg,Draw,Away Win,False
+2023-09-23 13:00:00,SpVgg Greuther Fürth,Karlsruher SC,Home Win,Draw,False
+2023-09-23 15:30:00,FC Bayern München,VfL Bochum,Home Win,Home Win,True
+2023-09-23 15:30:00,Borussia Dortmund,VfL Wolfsburg,Home Win,Home Win,True
+2023-09-23 15:30:00,1. FC Union Berlin,TSG Hoffenheim,Away Win,Home Win,False
+2023-09-23 15:30:00,Borussia Mönchengladbach,RB Leipzig,Away Win,Away Win,True
+2023-09-23 15:30:00,FC Augsburg,1. FSV Mainz 05,Home Win,Away Win,False
+2023-09-23 18:30:00,SV Werder Bremen,1. FC Köln,Home Win,Away Win,False
+2023-09-23 20:30:00,FC St. Pauli,FC Schalke 04,Home Win,Home Win,True
+2023-09-24 13:30:00,1. FC Kaiserslautern,Hansa Rostock,Home Win,Draw,False
+2023-09-24 13:30:00,Fortuna Düsseldorf,Hannover 96,Draw,Home Win,False
+2023-09-24 13:30:00,Holstein Kiel,Hertha BSC,Away Win,Draw,False
+2023-09-24 15:30:00,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-09-24 17:30:00,Eintracht Frankfurt,SC Freiburg,Draw,Away Win,False
+2023-09-29 18:30:00,Hamburger SV,Fortuna Düsseldorf,Home Win,Home Win,True
+2023-09-29 18:30:00,SC Paderborn 07,FC Schalke 04,Home Win,Away Win,False
+2023-09-29 20:30:00,TSG Hoffenheim,Borussia Dortmund,Away Win,Away Win,True
+2023-09-30 13:00:00,Hansa Rostock,Eintracht Braunschweig,Home Win,Draw,False
+2023-09-30 13:00:00,Hannover 96,SV Wehen Wiesbaden,Home Win,Draw,False
+2023-09-30 13:00:00,Karlsruher SC,Holstein Kiel,Away Win,Draw,False
+2023-09-30 15:30:00,VfL Wolfsburg,Eintracht Frankfurt,Home Win,Home Win,True
+2023-09-30 15:30:00,1. FSV Mainz 05,Bayer 04 Leverkusen,Away Win,Away Win,True
+2023-09-30 15:30:00,1. FC Köln,VfB Stuttgart,Away Win,Away Win,True
+2023-09-30 15:30:00,VfL Bochum,Borussia Mönchengladbach,Away Win,Away Win,True
+2023-09-30 15:30:00,1. FC Heidenheim 1846,1. FC Union Berlin,Home Win,Away Win,False
+2023-09-30 18:30:00,RB Leipzig,FC Bayern München,Draw,Away Win,False
+2023-09-30 20:30:00,Hertha BSC,FC St. Pauli,Away Win,Away Win,True
+2023-10-01 13:30:00,VfL Osnabrück,1. FC Kaiserslautern,Draw,Away Win,False
+2023-10-01 13:30:00,1. FC Nürnberg,1. FC Magdeburg,Home Win,Draw,False
+2023-10-01 13:30:00,SV 07 Elversberg,SpVgg Greuther Fürth,Draw,Home Win,False
+2023-10-01 15:30:00,SV Darmstadt 98,SV Werder Bremen,Home Win,Draw,False
+2023-10-01 17:30:00,SC Freiburg,FC Augsburg,Home Win,Home Win,True
+2023-10-06 18:30:00,Fortuna Düsseldorf,VfL Osnabrück,Draw,Home Win,False
+2023-10-06 18:30:00,1. FC Kaiserslautern,Hannover 96,Home Win,Draw,False
+2023-10-06 20:30:00,Borussia Mönchengladbach,1. FSV Mainz 05,Draw,Home Win,False
+2023-10-07 13:00:00,SpVgg Greuther Fürth,Hansa Rostock,Home Win,Draw,False
+2023-10-07 13:00:00,SV Wehen Wiesbaden,Hamburger SV,Draw,Away Win,False
+2023-10-07 13:00:00,1. FC Magdeburg,Karlsruher SC,Draw,Draw,True
+2023-10-07 15:30:00,Borussia Dortmund,1. FC Union Berlin,Home Win,Home Win,True
+2023-10-07 15:30:00,RB Leipzig,VfL Bochum,Draw,Home Win,False
+2023-10-07 15:30:00,FC Augsburg,SV Darmstadt 98,Away Win,Away Win,True
+2023-10-07 15:30:00,VfB Stuttgart,VfL Wolfsburg,Home Win,Away Win,False
+2023-10-07 18:30:00,SV Werder Bremen,TSG Hoffenheim,Away Win,Away Win,True
+2023-10-07 20:30:00,FC St. Pauli,1. FC Nürnberg,Home Win,Home Win,True
+2023-10-08 13:30:00,Eintracht Braunschweig,SC Paderborn 07,Away Win,Away Win,True
+2023-10-08 13:30:00,Holstein Kiel,SV 07 Elversberg,Draw,Draw,True
+2023-10-08 13:30:00,FC Schalke 04,Hertha BSC,Away Win,Draw,False
+2023-10-08 15:30:00,Bayer 04 Leverkusen,1. FC Köln,Home Win,Home Win,True
+2023-10-08 17:30:00,FC Bayern München,SC Freiburg,Home Win,Home Win,True
+2023-10-08 19:30:00,Eintracht Frankfurt,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-10-20 18:30:00,Hannover 96,1. FC Magdeburg,Home Win,Draw,False
+2023-10-20 18:30:00,SV 07 Elversberg,Eintracht Braunschweig,Home Win,Home Win,True
+2023-10-20 20:30:00,Borussia Dortmund,SV Werder Bremen,Home Win,Home Win,True
+2023-10-21 13:00:00,VfL Osnabrück,SV Wehen Wiesbaden,Away Win,Away Win,True
+2023-10-21 13:00:00,SC Paderborn 07,FC St. Pauli,Draw,Away Win,False
+2023-10-21 13:00:00,Hamburger SV,SpVgg Greuther Fürth,Home Win,Home Win,True
+2023-10-21 15:30:00,1. FC Union Berlin,VfB Stuttgart,Away Win,Home Win,False
+2023-10-21 15:30:00,SC Freiburg,VfL Bochum,Home Win,Home Win,True
+2023-10-21 15:30:00,VfL Wolfsburg,Bayer 04 Leverkusen,Away Win,Away Win,True
+2023-10-21 15:30:00,TSG Hoffenheim,Eintracht Frankfurt,Away Win,Away Win,True
+2023-10-21 15:30:00,SV Darmstadt 98,RB Leipzig,Away Win,Away Win,True
+2023-10-21 18:30:00,1. FSV Mainz 05,FC Bayern München,Away Win,Away Win,True
+2023-10-21 20:30:00,Fortuna Düsseldorf,1. FC Kaiserslautern,Home Win,Home Win,True
+2023-10-22 13:30:00,1. FC Nürnberg,Hertha BSC,Home Win,Away Win,False
+2023-10-22 13:30:00,Karlsruher SC,FC Schalke 04,Home Win,Away Win,False
+2023-10-22 13:30:00,Hansa Rostock,Holstein Kiel,Away Win,Away Win,True
+2023-10-22 15:30:00,1. FC Köln,Borussia Mönchengladbach,Home Win,Away Win,False
+2023-10-22 17:30:00,1. FC Heidenheim 1846,FC Augsburg,Away Win,Home Win,False
+2023-10-27 18:30:00,SpVgg Greuther Fürth,VfL Osnabrück,Home Win,Home Win,True
+2023-10-27 18:30:00,Eintracht Braunschweig,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-10-27 20:30:00,VfL Bochum,1. FSV Mainz 05,Draw,Away Win,False
+2023-10-28 13:00:00,FC St. Pauli,Karlsruher SC,Home Win,Home Win,True
+2023-10-28 13:00:00,Hertha BSC,SC Paderborn 07,Home Win,Draw,False
+2023-10-28 13:00:00,FC Schalke 04,Hannover 96,Home Win,Draw,False
+2023-10-28 15:30:00,FC Bayern München,SV Darmstadt 98,Home Win,Home Win,True
+2023-10-28 15:30:00,Borussia Mönchengladbach,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-10-28 15:30:00,SV Werder Bremen,1. FC Union Berlin,Home Win,Away Win,False
+2023-10-28 15:30:00,FC Augsburg,VfL Wolfsburg,Home Win,Away Win,False
+2023-10-28 15:30:00,VfB Stuttgart,TSG Hoffenheim,Away Win,Home Win,False
+2023-10-28 18:30:00,RB Leipzig,1. FC Köln,Home Win,Home Win,True
+2023-10-28 20:30:00,1. FC Kaiserslautern,Hamburger SV,Draw,Away Win,False
+2023-10-29 13:30:00,SV Wehen Wiesbaden,Hansa Rostock,Home Win,Draw,False
+2023-10-29 13:30:00,Holstein Kiel,1. FC Nürnberg,Away Win,Home Win,False
+2023-10-29 13:30:00,1. FC Magdeburg,SV 07 Elversberg,Away Win,Away Win,True
+2023-10-29 15:30:00,Eintracht Frankfurt,Borussia Dortmund,Draw,Away Win,False
+2023-10-29 17:30:00,Bayer 04 Leverkusen,SC Freiburg,Home Win,Home Win,True
+2023-11-03 18:30:00,Fortuna Düsseldorf,SV Wehen Wiesbaden,Away Win,Home Win,False
+2023-11-03 18:30:00,SV 07 Elversberg,FC St. Pauli,Away Win,Away Win,True
+2023-11-03 20:30:00,SV Darmstadt 98,VfL Bochum,Away Win,Home Win,False
+2023-11-04 13:00:00,VfL Osnabrück,Holstein Kiel,Draw,Away Win,False
+2023-11-04 13:00:00,1. FC Nürnberg,FC Schalke 04,Away Win,Draw,False
+2023-11-04 13:00:00,1. FC Kaiserslautern,SpVgg Greuther Fürth,Away Win,Draw,False
+2023-11-04 15:30:00,1. FC Union Berlin,Eintracht Frankfurt,Away Win,Home Win,False
+2023-11-04 15:30:00,SC Freiburg,Borussia Mönchengladbach,Draw,Home Win,False
+2023-11-04 15:30:00,1. FSV Mainz 05,RB Leipzig,Home Win,Away Win,False
+2023-11-04 15:30:00,1. FC Köln,FC Augsburg,Draw,Home Win,False
+2023-11-04 15:30:00,TSG Hoffenheim,Bayer 04 Leverkusen,Away Win,Away Win,True
+2023-11-04 18:30:00,Borussia Dortmund,FC Bayern München,Away Win,Away Win,True
+2023-11-04 20:30:00,Hamburger SV,1. FC Magdeburg,Home Win,Home Win,True
+2023-11-05 13:30:00,Hansa Rostock,Hertha BSC,Draw,Away Win,False
+2023-11-05 13:30:00,Karlsruher SC,SC Paderborn 07,Away Win,Away Win,True
+2023-11-05 13:30:00,Hannover 96,Eintracht Braunschweig,Home Win,Home Win,True
+2023-11-05 15:30:00,VfL Wolfsburg,SV Werder Bremen,Draw,Home Win,False
+2023-11-05 17:30:00,1. FC Heidenheim 1846,VfB Stuttgart,Home Win,Away Win,False
+2023-11-10 18:30:00,FC Schalke 04,SV 07 Elversberg,Away Win,Draw,False
+2023-11-10 18:30:00,FC St. Pauli,Hannover 96,Draw,Home Win,False
+2023-11-10 20:30:00,Borussia Mönchengladbach,VfL Wolfsburg,Home Win,Away Win,False
+2023-11-11 13:00:00,Holstein Kiel,Hamburger SV,Home Win,Away Win,False
+2023-11-11 13:00:00,Eintracht Braunschweig,VfL Osnabrück,Home Win,Draw,False
+2023-11-11 13:00:00,SC Paderborn 07,1. FC Nürnberg,Away Win,Home Win,False
+2023-11-11 15:30:00,SV Darmstadt 98,1. FSV Mainz 05,Draw,Away Win,False
+2023-11-11 15:30:00,VfB Stuttgart,Borussia Dortmund,Home Win,Away Win,False
+2023-11-11 15:30:00,FC Augsburg,TSG Hoffenheim,Draw,Away Win,False
+2023-11-11 15:30:00,FC Bayern München,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-11-11 18:30:00,VfL Bochum,1. FC Köln,Draw,Draw,True
+2023-11-11 20:30:00,Hertha BSC,Karlsruher SC,Draw,Home Win,False
+2023-11-12 13:30:00,1. FC Magdeburg,Hansa Rostock,Away Win,Draw,False
+2023-11-12 13:30:00,SpVgg Greuther Fürth,Fortuna Düsseldorf,Home Win,Away Win,False
+2023-11-12 13:30:00,SV Wehen Wiesbaden,1. FC Kaiserslautern,Home Win,Draw,False
+2023-11-12 15:30:00,Bayer 04 Leverkusen,1. FC Union Berlin,Home Win,Home Win,True
+2023-11-12 17:30:00,SV Werder Bremen,Eintracht Frankfurt,Draw,Away Win,False
+2023-11-12 19:30:00,RB Leipzig,SC Freiburg,Home Win,Home Win,True
+2023-11-24 18:30:00,Hamburger SV,Eintracht Braunschweig,Home Win,Home Win,True
+2023-11-24 18:30:00,Hannover 96,Hertha BSC,Draw,Draw,True
+2023-11-24 20:30:00,1. FC Köln,FC Bayern München,Away Win,Away Win,True
+2023-11-25 13:00:00,Hansa Rostock,FC St. Pauli,Away Win,Away Win,True
+2023-11-25 13:00:00,SV 07 Elversberg,SC Paderborn 07,Home Win,Home Win,True
+2023-11-25 13:00:00,VfL Osnabrück,1. FC Magdeburg,Away Win,Away Win,True
+2023-11-25 15:30:00,SV Werder Bremen,Bayer 04 Leverkusen,Away Win,Away Win,True
+2023-11-25 15:30:00,VfL Wolfsburg,RB Leipzig,Home Win,Away Win,False
+2023-11-25 15:30:00,1. FC Union Berlin,FC Augsburg,Draw,Home Win,False
+2023-11-25 15:30:00,Borussia Dortmund,Borussia Mönchengladbach,Home Win,Home Win,True
+2023-11-25 15:30:00,SC Freiburg,SV Darmstadt 98,Draw,Home Win,False
+2023-11-25 18:30:00,Eintracht Frankfurt,VfB Stuttgart,Away Win,Home Win,False
+2023-11-25 20:30:00,Fortuna Düsseldorf,FC Schalke 04,Home Win,Home Win,True
+2023-11-26 13:30:00,Karlsruher SC,1. FC Nürnberg,Home Win,Draw,False
+2023-11-26 13:30:00,1. FC Kaiserslautern,Holstein Kiel,Away Win,Away Win,True
+2023-11-26 13:30:00,SpVgg Greuther Fürth,SV Wehen Wiesbaden,Home Win,Draw,False
+2023-11-26 15:30:00,1. FC Heidenheim 1846,VfL Bochum,Draw,Draw,True
+2023-11-26 17:30:00,TSG Hoffenheim,1. FSV Mainz 05,Draw,Home Win,False
+2023-12-01 18:30:00,FC Schalke 04,VfL Osnabrück,Home Win,Home Win,True
+2023-12-01 18:30:00,FC St. Pauli,Hamburger SV,Draw,Home Win,False
+2023-12-01 20:30:00,SV Darmstadt 98,1. FC Köln,Away Win,Draw,False
+2023-12-02 13:00:00,Eintracht Braunschweig,SpVgg Greuther Fürth,Away Win,Away Win,True
+2023-12-02 13:00:00,Holstein Kiel,SV Wehen Wiesbaden,Home Win,Home Win,True
+2023-12-02 13:00:00,1. FC Nürnberg,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-12-02 15:30:00,Borussia Mönchengladbach,TSG Hoffenheim,Home Win,Home Win,True
+2023-12-02 15:30:00,VfL Bochum,VfL Wolfsburg,Home Win,Away Win,False
+2023-12-02 15:30:00,RB Leipzig,1. FC Heidenheim 1846,Home Win,Home Win,True
+2023-12-02 18:30:00,VfB Stuttgart,SV Werder Bremen,Home Win,Home Win,True
+2023-12-02 20:30:00,1. FC Magdeburg,1. FC Kaiserslautern,Home Win,Draw,False
+2023-12-03 13:30:00,Hertha BSC,SV 07 Elversberg,Home Win,Away Win,False
+2023-12-03 13:30:00,SC Paderborn 07,Hannover 96,Home Win,Draw,False
+2023-12-03 13:30:00,Karlsruher SC,Hansa Rostock,Draw,Draw,True
+2023-12-03 15:30:00,1. FSV Mainz 05,SC Freiburg,Away Win,Away Win,True
+2023-12-03 17:30:00,Bayer 04 Leverkusen,Borussia Dortmund,Draw,Home Win,False
+2023-12-03 19:30:00,FC Augsburg,Eintracht Frankfurt,Home Win,Away Win,False
+2023-12-08 18:30:00,Hannover 96,Karlsruher SC,Draw,Draw,True
+2023-12-08 18:30:00,SV Wehen Wiesbaden,Eintracht Braunschweig,Away Win,Home Win,False
+2023-12-08 20:30:00,TSG Hoffenheim,VfL Bochum,Home Win,Home Win,True
+2023-12-09 13:00:00,Hamburger SV,SC Paderborn 07,Away Win,Home Win,False
+2023-12-09 13:00:00,1. FC Kaiserslautern,Hertha BSC,Away Win,Away Win,True
+2023-12-09 13:00:00,SpVgg Greuther Fürth,1. FC Magdeburg,Draw,Home Win,False
+2023-12-09 15:30:00,1. FC Heidenheim 1846,SV Darmstadt 98,Home Win,Home Win,True
+2023-12-09 15:30:00,SV Werder Bremen,FC Augsburg,Home Win,Away Win,False
+2023-12-09 15:30:00,Eintracht Frankfurt,FC Bayern München,Home Win,Away Win,False
+2023-12-09 15:30:00,1. FC Union Berlin,Borussia Mönchengladbach,Home Win,Home Win,True
+2023-12-09 15:30:00,VfL Wolfsburg,SC Freiburg,Away Win,Away Win,True
+2023-12-09 18:30:00,Borussia Dortmund,RB Leipzig,Away Win,Home Win,False
+2023-12-09 20:30:00,VfL Osnabrück,FC St. Pauli,Draw,Away Win,False
+2023-12-10 13:30:00,Fortuna Düsseldorf,Holstein Kiel,Away Win,Home Win,False
+2023-12-10 13:30:00,Hansa Rostock,FC Schalke 04,Away Win,Away Win,True
+2023-12-10 13:30:00,SV 07 Elversberg,1. FC Nürnberg,Away Win,Home Win,False
+2023-12-10 15:30:00,VfB Stuttgart,Bayer 04 Leverkusen,Draw,Away Win,False
+2023-12-10 17:30:00,1. FC Köln,1. FSV Mainz 05,Draw,Home Win,False
+2023-12-15 18:30:00,FC Schalke 04,SpVgg Greuther Fürth,Draw,Draw,True
+2023-12-15 18:30:00,SC Paderborn 07,Hansa Rostock,Home Win,Home Win,True
+2023-12-15 20:30:00,Borussia Mönchengladbach,SV Werder Bremen,Draw,Home Win,False
+2023-12-16 13:00:00,1. FC Nürnberg,Hamburger SV,Away Win,Away Win,True
+2023-12-16 13:00:00,Hertha BSC,VfL Osnabrück,Draw,Home Win,False
+2023-12-16 13:00:00,1. FC Magdeburg,Fortuna Düsseldorf,Away Win,Away Win,True
+2023-12-16 15:30:00,FC Augsburg,Borussia Dortmund,Draw,Away Win,False
+2023-12-16 15:30:00,SV Darmstadt 98,VfL Wolfsburg,Away Win,Away Win,True
+2023-12-16 15:30:00,1. FSV Mainz 05,1. FC Heidenheim 1846,Away Win,Home Win,False
+2023-12-16 15:30:00,VfL Bochum,1. FC Union Berlin,Home Win,Away Win,False
+2023-12-16 18:30:00,RB Leipzig,TSG Hoffenheim,Home Win,Home Win,True
+2023-12-16 20:30:00,Holstein Kiel,Hannover 96,Home Win,Home Win,True
+2023-12-17 13:30:00,FC St. Pauli,SV Wehen Wiesbaden,Draw,Home Win,False
+2023-12-17 13:30:00,Karlsruher SC,SV 07 Elversberg,Home Win,Away Win,False
+2023-12-17 13:30:00,Eintracht Braunschweig,1. FC Kaiserslautern,Home Win,Away Win,False
+2023-12-17 15:30:00,SC Freiburg,1. FC Köln,Home Win,Home Win,True
+2023-12-17 17:30:00,Bayer 04 Leverkusen,Eintracht Frankfurt,Home Win,Home Win,True
+2023-12-17 19:30:00,FC Bayern München,VfB Stuttgart,Home Win,Home Win,True
+2023-12-19 18:30:00,SV Werder Bremen,RB Leipzig,Draw,Away Win,False
+2023-12-19 20:30:00,TSG Hoffenheim,SV Darmstadt 98,Draw,Home Win,False
+2023-12-19 20:30:00,Borussia Dortmund,1. FSV Mainz 05,Draw,Home Win,False
+2023-12-20 18:30:00,1. FC Union Berlin,1. FC Köln,Home Win,Home Win,True
+2023-12-20 20:30:00,Bayer 04 Leverkusen,VfL Bochum,Home Win,Home Win,True
+2023-12-20 20:30:00,Eintracht Frankfurt,Borussia Mönchengladbach,Home Win,Home Win,True
+2023-12-20 20:30:00,VfL Wolfsburg,FC Bayern München,Away Win,Away Win,True
+2023-12-20 20:30:00,VfB Stuttgart,FC Augsburg,Home Win,Home Win,True
+2023-12-20 20:30:00,1. FC Heidenheim 1846,SC Freiburg,Home Win,Away Win,False
+2024-01-12 20:30:00,FC Bayern München,TSG Hoffenheim,Home Win,Home Win,True
+2024-01-13 15:30:00,FC Augsburg,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-01-13 15:30:00,1. FC Köln,1. FC Heidenheim 1846,Draw,Away Win,False
+2024-01-13 15:30:00,SC Freiburg,1. FC Union Berlin,Draw,Home Win,False
+2024-01-13 15:30:00,RB Leipzig,Eintracht Frankfurt,Away Win,Home Win,False
+2024-01-13 15:30:00,1. FSV Mainz 05,VfL Wolfsburg,Draw,Away Win,False
+2024-01-13 18:30:00,SV Darmstadt 98,Borussia Dortmund,Away Win,Away Win,True
+2024-01-14 15:30:00,VfL Bochum,SV Werder Bremen,Draw,Home Win,False
+2024-01-14 17:30:00,Borussia Mönchengladbach,VfB Stuttgart,Home Win,Away Win,False
+2024-01-19 18:30:00,Karlsruher SC,VfL Osnabrück,Home Win,Home Win,True
+2024-01-19 18:30:00,Holstein Kiel,Eintracht Braunschweig,Away Win,Home Win,False
+2024-01-20 13:00:00,FC St. Pauli,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-01-20 13:00:00,1. FC Nürnberg,Hansa Rostock,Home Win,Home Win,True
+2024-01-20 13:00:00,SV 07 Elversberg,Hannover 96,Draw,Home Win,False
+2024-01-20 15:30:00,SV Darmstadt 98,Eintracht Frankfurt,Draw,Away Win,False
+2024-01-20 15:30:00,SC Freiburg,TSG Hoffenheim,Home Win,Home Win,True
+2024-01-20 15:30:00,1. FC Köln,Borussia Dortmund,Away Win,Away Win,True
+2024-01-20 15:30:00,VfL Bochum,VfB Stuttgart,Home Win,Away Win,False
+2024-01-20 15:30:00,1. FC Heidenheim 1846,VfL Wolfsburg,Draw,Away Win,False
+2024-01-20 18:30:00,RB Leipzig,Bayer 04 Leverkusen,Away Win,Home Win,False
+2024-01-20 20:30:00,FC Schalke 04,Hamburger SV,Away Win,Away Win,True
+2024-01-21 13:30:00,Hertha BSC,Fortuna Düsseldorf,Draw,Away Win,False
+2024-01-21 13:30:00,SC Paderborn 07,SpVgg Greuther Fürth,Away Win,Draw,False
+2024-01-21 13:30:00,1. FC Magdeburg,SV Wehen Wiesbaden,Home Win,Draw,False
+2024-01-21 15:30:00,FC Bayern München,SV Werder Bremen,Away Win,Home Win,False
+2024-01-21 17:30:00,Borussia Mönchengladbach,FC Augsburg,Away Win,Home Win,False
+2024-01-24 20:30:00,FC Bayern München,1. FC Union Berlin,Home Win,Home Win,True
+2024-01-26 18:30:00,1. FC Kaiserslautern,FC Schalke 04,Home Win,Away Win,False
+2024-01-26 18:30:00,Hannover 96,1. FC Nürnberg,Home Win,Draw,False
+2024-01-26 20:30:00,Eintracht Frankfurt,1. FSV Mainz 05,Home Win,Home Win,True
+2024-01-27 13:00:00,Hansa Rostock,SV 07 Elversberg,Home Win,Away Win,False
+2024-01-27 13:00:00,VfL Osnabrück,SC Paderborn 07,Draw,Away Win,False
+2024-01-27 13:00:00,SV Wehen Wiesbaden,Hertha BSC,Home Win,Away Win,False
+2024-01-27 15:30:00,VfL Wolfsburg,1. FC Köln,Draw,Home Win,False
+2024-01-27 15:30:00,TSG Hoffenheim,1. FC Heidenheim 1846,Draw,Home Win,False
+2024-01-27 15:30:00,SV Werder Bremen,SC Freiburg,Home Win,Away Win,False
+2024-01-27 15:30:00,FC Augsburg,FC Bayern München,Away Win,Away Win,True
+2024-01-27 15:30:00,VfB Stuttgart,RB Leipzig,Home Win,Away Win,False
+2024-01-27 18:30:00,Bayer 04 Leverkusen,Borussia Mönchengladbach,Draw,Home Win,False
+2024-01-27 20:30:00,Fortuna Düsseldorf,FC St. Pauli,Away Win,Away Win,True
+2024-01-28 13:30:00,Hamburger SV,Karlsruher SC,Away Win,Home Win,False
+2024-01-28 13:30:00,SpVgg Greuther Fürth,Holstein Kiel,Home Win,Draw,False
+2024-01-28 13:30:00,Eintracht Braunschweig,1. FC Magdeburg,Home Win,Away Win,False
+2024-01-28 15:30:00,1. FC Union Berlin,SV Darmstadt 98,Home Win,Home Win,True
+2024-01-28 17:30:00,Borussia Dortmund,VfL Bochum,Home Win,Home Win,True
+2024-02-02 18:30:00,Karlsruher SC,SV Wehen Wiesbaden,Draw,Home Win,False
+2024-02-02 18:30:00,1. FC Magdeburg,Holstein Kiel,Draw,Away Win,False
+2024-02-02 20:30:00,1. FC Heidenheim 1846,Borussia Dortmund,Draw,Away Win,False
+2024-02-03 13:00:00,FC Schalke 04,Eintracht Braunschweig,Home Win,Home Win,True
+2024-02-03 13:00:00,FC St. Pauli,SpVgg Greuther Fürth,Home Win,Home Win,True
+2024-02-03 13:00:00,1. FC Nürnberg,VfL Osnabrück,Draw,Home Win,False
+2024-02-03 15:30:00,FC Bayern München,Borussia Mönchengladbach,Home Win,Home Win,True
+2024-02-03 15:30:00,SC Freiburg,VfB Stuttgart,Away Win,Home Win,False
+2024-02-03 15:30:00,1. FSV Mainz 05,SV Werder Bremen,Away Win,Away Win,True
+2024-02-03 15:30:00,VfL Bochum,FC Augsburg,Draw,Home Win,False
+2024-02-03 15:30:00,SV Darmstadt 98,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-02-03 18:30:00,1. FC Köln,Eintracht Frankfurt,Home Win,Away Win,False
+2024-02-03 20:30:00,Hertha BSC,Hamburger SV,Away Win,Away Win,True
+2024-02-04 13:30:00,SV 07 Elversberg,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-02-04 13:30:00,SC Paderborn 07,Fortuna Düsseldorf,Home Win,Away Win,False
+2024-02-04 13:30:00,Hannover 96,Hansa Rostock,Home Win,Home Win,True
+2024-02-04 15:30:00,VfL Wolfsburg,TSG Hoffenheim,Draw,Home Win,False
+2024-02-04 17:30:00,RB Leipzig,1. FC Union Berlin,Home Win,Home Win,True
+2024-02-07 18:30:00,1. FSV Mainz 05,1. FC Union Berlin,Draw,Away Win,False
+2024-02-09 18:30:00,Hamburger SV,Hannover 96,Away Win,Home Win,False
+2024-02-09 18:30:00,SV Wehen Wiesbaden,1. FC Nürnberg,Draw,Draw,True
+2024-02-09 20:30:00,Borussia Dortmund,SC Freiburg,Home Win,Home Win,True
+2024-02-10 13:00:00,Eintracht Braunschweig,Karlsruher SC,Home Win,Away Win,False
+2024-02-10 13:00:00,1. FC Magdeburg,FC St. Pauli,Home Win,Away Win,False
+2024-02-10 13:00:00,Fortuna Düsseldorf,SV 07 Elversberg,Draw,Home Win,False
+2024-02-10 15:30:00,1. FC Union Berlin,VfL Wolfsburg,Home Win,Home Win,True
+2024-02-10 15:30:00,Eintracht Frankfurt,VfL Bochum,Draw,Home Win,False
+2024-02-10 15:30:00,Borussia Mönchengladbach,SV Darmstadt 98,Draw,Home Win,False
+2024-02-10 15:30:00,SV Werder Bremen,1. FC Heidenheim 1846,Away Win,Home Win,False
+2024-02-10 15:30:00,FC Augsburg,RB Leipzig,Draw,Away Win,False
+2024-02-10 18:30:00,Bayer 04 Leverkusen,FC Bayern München,Home Win,Away Win,False
+2024-02-10 20:30:00,1. FC Kaiserslautern,SC Paderborn 07,Away Win,Away Win,True
+2024-02-11 13:30:00,VfL Osnabrück,Hansa Rostock,Draw,Away Win,False
+2024-02-11 13:30:00,Holstein Kiel,FC Schalke 04,Home Win,Home Win,True
+2024-02-11 13:30:00,SpVgg Greuther Fürth,Hertha BSC,Away Win,Home Win,False
+2024-02-11 15:30:00,VfB Stuttgart,1. FSV Mainz 05,Home Win,Home Win,True
+2024-02-11 17:30:00,TSG Hoffenheim,1. FC Köln,Draw,Home Win,False
+2024-02-16 18:30:00,Hertha BSC,1. FC Magdeburg,Home Win,Home Win,True
+2024-02-16 18:30:00,Hannover 96,SpVgg Greuther Fürth,Home Win,Draw,False
+2024-02-16 20:30:00,1. FC Köln,SV Werder Bremen,Away Win,Draw,False
+2024-02-17 13:00:00,Hansa Rostock,Hamburger SV,Draw,Away Win,False
+2024-02-17 13:00:00,FC Schalke 04,SV Wehen Wiesbaden,Home Win,Draw,False
+2024-02-17 13:00:00,SC Paderborn 07,Holstein Kiel,Away Win,Draw,False
+2024-02-17 15:30:00,VfL Wolfsburg,Borussia Dortmund,Draw,Away Win,False
+2024-02-17 15:30:00,1. FSV Mainz 05,FC Augsburg,Home Win,Draw,False
+2024-02-17 15:30:00,TSG Hoffenheim,1. FC Union Berlin,Away Win,Away Win,True
+2024-02-17 15:30:00,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-02-17 15:30:00,SV Darmstadt 98,VfB Stuttgart,Away Win,Away Win,True
+2024-02-17 18:30:00,RB Leipzig,Borussia Mönchengladbach,Home Win,Home Win,True
+2024-02-17 20:30:00,Karlsruher SC,Fortuna Düsseldorf,Draw,Away Win,False
+2024-02-18 13:30:00,SV 07 Elversberg,VfL Osnabrück,Home Win,Home Win,True
+2024-02-18 13:30:00,FC St. Pauli,Eintracht Braunschweig,Home Win,Home Win,True
+2024-02-18 13:30:00,1. FC Nürnberg,1. FC Kaiserslautern,Draw,Home Win,False
+2024-02-18 15:30:00,SC Freiburg,Eintracht Frankfurt,Draw,Home Win,False
+2024-02-18 17:30:00,VfL Bochum,FC Bayern München,Home Win,Away Win,False
+2024-02-23 18:30:00,Holstein Kiel,FC St. Pauli,Away Win,Away Win,True
+2024-02-23 18:30:00,SV Wehen Wiesbaden,SC Paderborn 07,Away Win,Away Win,True
+2024-02-23 20:30:00,Bayer 04 Leverkusen,1. FSV Mainz 05,Home Win,Home Win,True
+2024-02-24 13:00:00,1. FC Kaiserslautern,Karlsruher SC,Away Win,Away Win,True
+2024-02-24 13:00:00,Eintracht Braunschweig,Hertha BSC,Draw,Away Win,False
+2024-02-24 13:00:00,VfL Osnabrück,Hannover 96,Home Win,Away Win,False
+2024-02-24 15:30:00,1. FC Union Berlin,1. FC Heidenheim 1846,Draw,Home Win,False
+2024-02-24 15:30:00,Borussia Mönchengladbach,VfL Bochum,Home Win,Home Win,True
+2024-02-24 15:30:00,SV Werder Bremen,SV Darmstadt 98,Draw,Home Win,False
+2024-02-24 15:30:00,VfB Stuttgart,1. FC Köln,Draw,Home Win,False
+2024-02-24 18:30:00,FC Bayern München,RB Leipzig,Home Win,Home Win,True
+2024-02-24 20:30:00,1. FC Magdeburg,FC Schalke 04,Home Win,Away Win,False
+2024-02-25 13:30:00,SpVgg Greuther Fürth,1. FC Nürnberg,Home Win,Home Win,True
+2024-02-25 13:30:00,Fortuna Düsseldorf,Hansa Rostock,Home Win,Home Win,True
+2024-02-25 13:30:00,Hamburger SV,SV 07 Elversberg,Home Win,Home Win,True
+2024-02-25 15:30:00,Eintracht Frankfurt,VfL Wolfsburg,Draw,Home Win,False
+2024-02-25 17:30:00,Borussia Dortmund,TSG Hoffenheim,Away Win,Home Win,False
+2024-02-25 19:30:00,FC Augsburg,SC Freiburg,Home Win,Away Win,False
+2024-03-01 18:30:00,FC Schalke 04,FC St. Pauli,Home Win,Away Win,False
+2024-03-01 18:30:00,Hertha BSC,Holstein Kiel,Draw,Draw,True
+2024-03-01 20:30:00,SC Freiburg,FC Bayern München,Draw,Away Win,False
+2024-03-02 13:00:00,Hannover 96,Fortuna Düsseldorf,Draw,Away Win,False
+2024-03-02 13:00:00,Hansa Rostock,1. FC Kaiserslautern,Away Win,Draw,False
+2024-03-02 13:00:00,1. FC Nürnberg,Eintracht Braunschweig,Home Win,Draw,False
+2024-03-02 15:30:00,1. FC Union Berlin,Borussia Dortmund,Away Win,Away Win,True
+2024-03-02 15:30:00,1. FSV Mainz 05,Borussia Mönchengladbach,Draw,Away Win,False
+2024-03-02 15:30:00,VfL Bochum,RB Leipzig,Away Win,Away Win,True
+2024-03-02 15:30:00,1. FC Heidenheim 1846,Eintracht Frankfurt,Away Win,Away Win,True
+2024-03-02 15:30:00,SV Darmstadt 98,FC Augsburg,Away Win,Away Win,True
+2024-03-02 18:30:00,VfL Wolfsburg,VfB Stuttgart,Away Win,Away Win,True
+2024-03-02 20:30:00,Karlsruher SC,SpVgg Greuther Fürth,Home Win,Draw,False
+2024-03-03 13:30:00,SV 07 Elversberg,SV Wehen Wiesbaden,Away Win,Home Win,False
+2024-03-03 13:30:00,Hamburger SV,VfL Osnabrück,Away Win,Home Win,False
+2024-03-03 13:30:00,SC Paderborn 07,1. FC Magdeburg,Draw,Home Win,False
+2024-03-03 15:30:00,1. FC Köln,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-03-03 17:30:00,TSG Hoffenheim,SV Werder Bremen,Home Win,Home Win,True
+2024-03-08 18:30:00,Fortuna Düsseldorf,Hamburger SV,Home Win,Away Win,False
+2024-03-08 18:30:00,Eintracht Braunschweig,Hansa Rostock,Away Win,Draw,False
+2024-03-08 20:30:00,VfB Stuttgart,1. FC Union Berlin,Home Win,Home Win,True
+2024-03-09 13:00:00,FC Schalke 04,SC Paderborn 07,Draw,Away Win,False
+2024-03-09 13:00:00,Holstein Kiel,Karlsruher SC,Home Win,Home Win,True
+2024-03-09 13:00:00,SV Wehen Wiesbaden,Hannover 96,Draw,Away Win,False
+2024-03-09 15:30:00,FC Bayern München,1. FSV Mainz 05,Home Win,Home Win,True
+2024-03-09 15:30:00,RB Leipzig,SV Darmstadt 98,Home Win,Home Win,True
+2024-03-09 15:30:00,Borussia Mönchengladbach,1. FC Köln,Draw,Home Win,False
+2024-03-09 15:30:00,FC Augsburg,1. FC Heidenheim 1846,Home Win,Away Win,False
+2024-03-09 18:30:00,SV Werder Bremen,Borussia Dortmund,Away Win,Away Win,True
+2024-03-09 20:30:00,1. FC Magdeburg,1. FC Nürnberg,Away Win,Draw,False
+2024-03-10 13:30:00,1. FC Kaiserslautern,VfL Osnabrück,Home Win,Draw,False
+2024-03-10 13:30:00,SpVgg Greuther Fürth,SV 07 Elversberg,Away Win,Draw,False
+2024-03-10 13:30:00,FC St. Pauli,Hertha BSC,Home Win,Home Win,True
+2024-03-10 15:30:00,VfL Bochum,SC Freiburg,Away Win,Away Win,True
+2024-03-10 17:30:00,Eintracht Frankfurt,TSG Hoffenheim,Home Win,Home Win,True
+2024-03-10 19:30:00,Bayer 04 Leverkusen,VfL Wolfsburg,Home Win,Home Win,True
+2024-03-15 18:30:00,SC Paderborn 07,Eintracht Braunschweig,Away Win,Home Win,False
+2024-03-15 18:30:00,VfL Osnabrück,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-03-15 20:30:00,1. FC Köln,RB Leipzig,Away Win,Away Win,True
+2024-03-16 13:00:00,SV 07 Elversberg,Holstein Kiel,Away Win,Away Win,True
+2024-03-16 13:00:00,1. FC Nürnberg,FC St. Pauli,Away Win,Away Win,True
+2024-03-16 13:00:00,Hansa Rostock,SpVgg Greuther Fürth,Home Win,Away Win,False
+2024-03-16 15:30:00,1. FC Union Berlin,SV Werder Bremen,Home Win,Home Win,True
+2024-03-16 15:30:00,VfL Wolfsburg,FC Augsburg,Away Win,Home Win,False
+2024-03-16 15:30:00,1. FSV Mainz 05,VfL Bochum,Home Win,Away Win,False
+2024-03-16 15:30:00,1. FC Heidenheim 1846,Borussia Mönchengladbach,Draw,Away Win,False
+2024-03-16 15:30:00,SV Darmstadt 98,FC Bayern München,Away Win,Away Win,True
+2024-03-16 18:30:00,TSG Hoffenheim,VfB Stuttgart,Away Win,Away Win,True
+2024-03-16 20:30:00,Hannover 96,1. FC Kaiserslautern,Draw,Home Win,False
+2024-03-17 13:30:00,Karlsruher SC,1. FC Magdeburg,Home Win,Draw,False
+2024-03-17 13:30:00,Hamburger SV,SV Wehen Wiesbaden,Home Win,Home Win,True
+2024-03-17 13:30:00,Hertha BSC,FC Schalke 04,Home Win,Draw,False
+2024-03-17 15:30:00,SC Freiburg,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-03-17 17:30:00,Borussia Dortmund,Eintracht Frankfurt,Home Win,Home Win,True
+2024-03-30 13:00:00,Holstein Kiel,Hansa Rostock,Home Win,Home Win,True
+2024-03-30 13:00:00,1. FC Kaiserslautern,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-03-30 13:00:00,Eintracht Braunschweig,SV 07 Elversberg,Home Win,Away Win,False
+2024-03-30 15:30:00,RB Leipzig,1. FSV Mainz 05,Draw,Home Win,False
+2024-03-30 15:30:00,Bayer 04 Leverkusen,TSG Hoffenheim,Home Win,Home Win,True
+2024-03-30 15:30:00,Eintracht Frankfurt,1. FC Union Berlin,Draw,Home Win,False
+2024-03-30 15:30:00,Borussia Mönchengladbach,SC Freiburg,Away Win,Away Win,True
+2024-03-30 15:30:00,SV Werder Bremen,VfL Wolfsburg,Away Win,Away Win,True
+2024-03-30 18:30:00,FC Bayern München,Borussia Dortmund,Away Win,Home Win,False
+2024-03-30 20:30:00,Hertha BSC,1. FC Nürnberg,Draw,Home Win,False
+2024-03-31 13:30:00,SV Wehen Wiesbaden,VfL Osnabrück,Away Win,Home Win,False
+2024-03-31 13:30:00,1. FC Magdeburg,Hannover 96,Away Win,Away Win,True
+2024-03-31 13:30:00,SpVgg Greuther Fürth,Hamburger SV,Draw,Away Win,False
+2024-03-31 13:30:00,FC Schalke 04,Karlsruher SC,Draw,Draw,True
+2024-03-31 13:30:00,FC St. Pauli,SC Paderborn 07,Home Win,Home Win,True
+2024-03-31 15:30:00,FC Augsburg,1. FC Köln,Draw,Home Win,False
+2024-03-31 17:30:00,VfB Stuttgart,1. FC Heidenheim 1846,Draw,Home Win,False
+2024-03-31 19:30:00,VfL Bochum,SV Darmstadt 98,Draw,Home Win,False
+2024-04-05 18:30:00,SC Paderborn 07,Hertha BSC,Away Win,Draw,False
+2024-04-05 18:30:00,Hansa Rostock,SV Wehen Wiesbaden,Home Win,Draw,False
+2024-04-05 20:30:00,Eintracht Frankfurt,SV Werder Bremen,Draw,Home Win,False
+2024-04-06 13:00:00,Hamburger SV,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-04-06 13:00:00,1. FC Nürnberg,Holstein Kiel,Away Win,Away Win,True
+2024-04-06 13:00:00,SV 07 Elversberg,1. FC Magdeburg,Draw,Draw,True
+2024-04-06 15:30:00,1. FC Köln,VfL Bochum,Home Win,Home Win,True
+2024-04-06 15:30:00,1. FSV Mainz 05,SV Darmstadt 98,Home Win,Home Win,True
+2024-04-06 15:30:00,1. FC Heidenheim 1846,FC Bayern München,Home Win,Away Win,False
+2024-04-06 15:30:00,1. FC Union Berlin,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-04-06 15:30:00,SC Freiburg,RB Leipzig,Away Win,Away Win,True
+2024-04-06 18:30:00,Borussia Dortmund,VfB Stuttgart,Away Win,Home Win,False
+2024-04-06 20:30:00,Karlsruher SC,FC St. Pauli,Home Win,Away Win,False
+2024-04-07 13:30:00,VfL Osnabrück,SpVgg Greuther Fürth,Home Win,Away Win,False
+2024-04-07 13:30:00,Hannover 96,FC Schalke 04,Draw,Draw,True
+2024-04-07 13:30:00,Fortuna Düsseldorf,Eintracht Braunschweig,Home Win,Home Win,True
+2024-04-07 15:30:00,TSG Hoffenheim,FC Augsburg,Home Win,Away Win,False
+2024-04-07 17:30:00,VfL Wolfsburg,Borussia Mönchengladbach,Away Win,Home Win,False
+2024-04-12 18:30:00,Hertha BSC,Hansa Rostock,Home Win,Home Win,True
+2024-04-12 18:30:00,SpVgg Greuther Fürth,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-04-12 20:30:00,FC Augsburg,1. FC Union Berlin,Home Win,Away Win,False
+2024-04-13 13:00:00,Holstein Kiel,VfL Osnabrück,Home Win,Home Win,True
+2024-04-13 13:00:00,SV Wehen Wiesbaden,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-04-13 13:00:00,SC Paderborn 07,Karlsruher SC,Draw,Draw,True
+2024-04-13 15:30:00,FC Bayern München,1. FC Köln,Home Win,Home Win,True
+2024-04-13 15:30:00,RB Leipzig,VfL Wolfsburg,Home Win,Home Win,True
+2024-04-13 15:30:00,1. FSV Mainz 05,TSG Hoffenheim,Home Win,Away Win,False
+2024-04-13 15:30:00,Borussia Mönchengladbach,Borussia Dortmund,Away Win,Away Win,True
+2024-04-13 15:30:00,VfL Bochum,1. FC Heidenheim 1846,Draw,Away Win,False
+2024-04-13 18:30:00,VfB Stuttgart,Eintracht Frankfurt,Home Win,Home Win,True
+2024-04-13 20:30:00,FC Schalke 04,1. FC Nürnberg,Home Win,Draw,False
+2024-04-14 13:30:00,Eintracht Braunschweig,Hannover 96,Draw,Away Win,False
+2024-04-14 13:30:00,FC St. Pauli,SV 07 Elversberg,Away Win,Home Win,False
+2024-04-14 13:30:00,1. FC Magdeburg,Hamburger SV,Draw,Away Win,False
+2024-04-14 15:30:00,SV Darmstadt 98,SC Freiburg,Away Win,Away Win,True
+2024-04-14 17:30:00,Bayer 04 Leverkusen,SV Werder Bremen,Home Win,Home Win,True
+2024-04-19 18:30:00,1. FC Nürnberg,SC Paderborn 07,Away Win,Away Win,True
+2024-04-19 18:30:00,SV 07 Elversberg,FC Schalke 04,Draw,Draw,True
+2024-04-19 20:30:00,Eintracht Frankfurt,FC Augsburg,Home Win,Home Win,True
+2024-04-20 13:00:00,Fortuna Düsseldorf,SpVgg Greuther Fürth,Home Win,Home Win,True
+2024-04-20 13:00:00,1. FC Kaiserslautern,SV Wehen Wiesbaden,Draw,Draw,True
+2024-04-20 13:00:00,VfL Osnabrück,Eintracht Braunschweig,Away Win,Draw,False
+2024-04-20 15:30:00,VfL Wolfsburg,VfL Bochum,Home Win,Home Win,True
+2024-04-20 15:30:00,1. FC Köln,SV Darmstadt 98,Away Win,Home Win,False
+2024-04-20 15:30:00,TSG Hoffenheim,Borussia Mönchengladbach,Home Win,Away Win,False
+2024-04-20 15:30:00,1. FC Heidenheim 1846,RB Leipzig,Away Win,Away Win,True
+2024-04-20 18:30:00,1. FC Union Berlin,FC Bayern München,Away Win,Away Win,True
+2024-04-20 20:30:00,Hamburger SV,Holstein Kiel,Away Win,Draw,False
+2024-04-21 13:30:00,Hannover 96,FC St. Pauli,Away Win,Away Win,True
+2024-04-21 13:30:00,Hansa Rostock,1. FC Magdeburg,Away Win,Draw,False
+2024-04-21 13:30:00,Karlsruher SC,Hertha BSC,Home Win,Draw,False
+2024-04-21 15:30:00,SV Werder Bremen,VfB Stuttgart,Home Win,Away Win,False
+2024-04-21 17:30:00,Borussia Dortmund,Bayer 04 Leverkusen,Draw,Away Win,False
+2024-04-21 19:30:00,SC Freiburg,1. FSV Mainz 05,Draw,Home Win,False
+2024-04-26 18:30:00,Hertha BSC,Hannover 96,Draw,Home Win,False
+2024-04-26 18:30:00,FC St. Pauli,Hansa Rostock,Home Win,Home Win,True
+2024-04-26 20:30:00,VfL Bochum,TSG Hoffenheim,Home Win,Away Win,False
+2024-04-27 13:00:00,Eintracht Braunschweig,Hamburger SV,Away Win,Away Win,True
+2024-04-27 13:00:00,Holstein Kiel,1. FC Kaiserslautern,Away Win,Home Win,False
+2024-04-27 13:00:00,SC Paderborn 07,SV 07 Elversberg,Home Win,Draw,False
+2024-04-27 15:30:00,FC Bayern München,Eintracht Frankfurt,Home Win,Home Win,True
+2024-04-27 15:30:00,RB Leipzig,Borussia Dortmund,Home Win,Home Win,True
+2024-04-27 15:30:00,SC Freiburg,VfL Wolfsburg,Away Win,Home Win,False
+2024-04-27 15:30:00,FC Augsburg,SV Werder Bremen,Away Win,Home Win,False
+2024-04-27 18:30:00,Bayer 04 Leverkusen,VfB Stuttgart,Draw,Home Win,False
+2024-04-27 20:30:00,FC Schalke 04,Fortuna Düsseldorf,Draw,Away Win,False
+2024-04-28 13:30:00,SV Wehen Wiesbaden,SpVgg Greuther Fürth,Away Win,Away Win,True
+2024-04-28 13:30:00,1. FC Magdeburg,VfL Osnabrück,Draw,Home Win,False
+2024-04-28 13:30:00,1. FC Nürnberg,Karlsruher SC,Away Win,Away Win,True
+2024-04-28 15:30:00,Borussia Mönchengladbach,1. FC Union Berlin,Draw,Away Win,False
+2024-04-28 17:30:00,1. FSV Mainz 05,1. FC Köln,Draw,Home Win,False
+2024-04-28 19:30:00,SV Darmstadt 98,1. FC Heidenheim 1846,Away Win,Away Win,True
+2024-05-03 18:30:00,Hamburger SV,FC St. Pauli,Home Win,Away Win,False
+2024-05-03 18:30:00,Fortuna Düsseldorf,1. FC Nürnberg,Home Win,Home Win,True
+2024-05-03 20:30:00,TSG Hoffenheim,RB Leipzig,Draw,Away Win,False
+2024-05-04 13:00:00,SpVgg Greuther Fürth,Eintracht Braunschweig,Draw,Home Win,False
+2024-05-04 13:00:00,Hansa Rostock,Karlsruher SC,Away Win,Away Win,True
+2024-05-04 15:30:00,Borussia Dortmund,FC Augsburg,Home Win,Home Win,True
+2024-05-04 15:30:00,VfL Wolfsburg,SV Darmstadt 98,Home Win,Home Win,True
+2024-05-04 15:30:00,SV Werder Bremen,Borussia Mönchengladbach,Draw,Home Win,False
+2024-05-04 15:30:00,VfB Stuttgart,FC Bayern München,Home Win,Away Win,False
+2024-05-04 18:30:00,1. FC Köln,SC Freiburg,Draw,Away Win,False
+2024-05-04 20:30:00,1. FC Kaiserslautern,1. FC Magdeburg,Home Win,Draw,False
+2024-05-05 13:30:00,SV 07 Elversberg,Hertha BSC,Home Win,Away Win,False
+2024-05-05 13:30:00,SV Wehen Wiesbaden,Holstein Kiel,Away Win,Away Win,True
+2024-05-05 13:30:00,Hannover 96,SC Paderborn 07,Home Win,Draw,False
+2024-05-05 15:30:00,1. FC Union Berlin,VfL Bochum,Away Win,Home Win,False
+2024-05-05 17:30:00,Eintracht Frankfurt,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-05-05 19:30:00,1. FC Heidenheim 1846,1. FSV Mainz 05,Draw,Home Win,False
+2024-05-07 18:30:00,VfL Osnabrück,FC Schalke 04,Away Win,Away Win,True
+2024-05-10 18:30:00,SC Paderborn 07,Hamburger SV,Home Win,Away Win,False
+2024-05-10 18:30:00,1. FC Magdeburg,SpVgg Greuther Fürth,Draw,Away Win,False
+2024-05-10 20:30:00,FC Augsburg,VfB Stuttgart,Away Win,Away Win,True
+2024-05-11 13:00:00,FC Schalke 04,Hansa Rostock,Home Win,Home Win,True
+2024-05-11 13:00:00,Hertha BSC,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-05-11 13:00:00,1. FC Nürnberg,SV 07 Elversberg,Home Win,Away Win,False
+2024-05-11 15:30:00,RB Leipzig,SV Werder Bremen,Draw,Home Win,False
+2024-05-11 15:30:00,SC Freiburg,1. FC Heidenheim 1846,Draw,Home Win,False
+2024-05-11 15:30:00,Borussia Mönchengladbach,Eintracht Frankfurt,Draw,Away Win,False
+2024-05-11 15:30:00,1. FC Köln,1. FC Union Berlin,Home Win,Away Win,False
+2024-05-11 18:30:00,1. FSV Mainz 05,Borussia Dortmund,Home Win,Away Win,False
+2024-05-11 20:30:00,Holstein Kiel,Fortuna Düsseldorf,Draw,Draw,True
+2024-05-12 13:30:00,Karlsruher SC,Hannover 96,Away Win,Home Win,False
+2024-05-12 13:30:00,Eintracht Braunschweig,SV Wehen Wiesbaden,Home Win,Draw,False
+2024-05-12 13:30:00,FC St. Pauli,VfL Osnabrück,Home Win,Home Win,True
+2024-05-12 15:30:00,SV Darmstadt 98,TSG Hoffenheim,Away Win,Away Win,True
+2024-05-12 17:30:00,FC Bayern München,VfL Wolfsburg,Home Win,Home Win,True
+2024-05-12 19:30:00,VfL Bochum,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-05-18 15:30:00,VfL Wolfsburg,1. FSV Mainz 05,Away Win,Home Win,False
+2024-05-18 15:30:00,Borussia Dortmund,SV Darmstadt 98,Home Win,Home Win,True
+2024-05-18 15:30:00,1. FC Union Berlin,SC Freiburg,Home Win,Away Win,False
+2024-05-18 15:30:00,Bayer 04 Leverkusen,FC Augsburg,Home Win,Home Win,True
+2024-05-18 15:30:00,Eintracht Frankfurt,RB Leipzig,Draw,Away Win,False
+2024-05-18 15:30:00,TSG Hoffenheim,FC Bayern München,Home Win,Away Win,False
+2024-05-18 15:30:00,SV Werder Bremen,VfL Bochum,Home Win,Home Win,True
+2024-05-18 15:30:00,VfB Stuttgart,Borussia Mönchengladbach,Home Win,Home Win,True
+2024-05-18 15:30:00,1. FC Heidenheim 1846,1. FC Köln,Home Win,Home Win,True
+2024-05-19 15:30:00,VfL Osnabrück,Hertha BSC,Home Win,Away Win,False
+2024-05-19 15:30:00,Hansa Rostock,SC Paderborn 07,Away Win,Away Win,True
+2024-05-19 15:30:00,SV Wehen Wiesbaden,FC St. Pauli,Away Win,Away Win,True
+2024-05-19 15:30:00,SpVgg Greuther Fürth,FC Schalke 04,Home Win,Away Win,False
+2024-05-19 15:30:00,SV 07 Elversberg,Karlsruher SC,Away Win,Away Win,True
+2024-05-19 15:30:00,1. FC Kaiserslautern,Eintracht Braunschweig,Home Win,Draw,False
+2024-05-19 15:30:00,Hannover 96,Holstein Kiel,Away Win,Away Win,True
+2024-05-19 15:30:00,Fortuna Düsseldorf,1. FC Magdeburg,Home Win,Home Win,True
+2024-05-19 15:30:00,Hamburger SV,1. FC Nürnberg,Home Win,Home Win,True
+2024-08-02 20:30:00,1. FC Köln,Hamburger SV,Away Win,Draw,False
+2024-08-03 13:00:00,Hertha BSC,SC Paderborn 07,Away Win,Draw,False
+2024-08-03 13:00:00,1. FC Magdeburg,SV 07 Elversberg,Draw,Away Win,False
+2024-08-03 13:00:00,Karlsruher SC,1. FC Nürnberg,Home Win,Home Win,True
+2024-08-03 13:00:00,Hannover 96,Jahn Regensburg,Home Win,Home Win,True
+2024-08-03 20:30:00,FC Schalke 04,Eintracht Braunschweig,Home Win,Home Win,True
+2024-08-04 13:30:00,SV Darmstadt 98,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-08-04 13:30:00,SpVgg Greuther Fürth,Preußen Münster,Home Win,Away Win,False
+2024-08-04 13:30:00,SSV Ulm 1846,1. FC Kaiserslautern,Away Win,Home Win,False
+2024-08-09 18:30:00,1. FC Kaiserslautern,SpVgg Greuther Fürth,Draw,Away Win,False
+2024-08-09 18:30:00,Jahn Regensburg,SSV Ulm 1846,Home Win,Away Win,False
+2024-08-10 13:00:00,SV 07 Elversberg,1. FC Köln,Draw,Away Win,False
+2024-08-10 13:00:00,Fortuna Düsseldorf,Karlsruher SC,Draw,Home Win,False
+2024-08-10 13:00:00,1. FC Nürnberg,FC Schalke 04,Home Win,Away Win,False
+2024-08-10 20:30:00,Hamburger SV,Hertha BSC,Draw,Home Win,False
+2024-08-11 13:30:00,SC Paderborn 07,SV Darmstadt 98,Home Win,Home Win,True
+2024-08-11 13:30:00,Eintracht Braunschweig,1. FC Magdeburg,Away Win,Draw,False
+2024-08-11 13:30:00,Preußen Münster,Hannover 96,Draw,Draw,True
+2024-08-23 18:30:00,Karlsruher SC,SV 07 Elversberg,Home Win,Home Win,True
+2024-08-23 18:30:00,Hannover 96,Hamburger SV,Home Win,Away Win,False
+2024-08-23 20:30:00,Borussia Mönchengladbach,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-08-24 13:00:00,SpVgg Greuther Fürth,SC Paderborn 07,Draw,Away Win,False
+2024-08-24 13:00:00,Hertha BSC,Jahn Regensburg,Home Win,Home Win,True
+2024-08-24 13:00:00,Preußen Münster,1. FC Kaiserslautern,Away Win,Home Win,False
+2024-08-24 15:30:00,1. FSV Mainz 05,1. FC Union Berlin,Draw,Home Win,False
+2024-08-24 15:30:00,FC Augsburg,SV Werder Bremen,Draw,Away Win,False
+2024-08-24 15:30:00,RB Leipzig,VfL Bochum,Home Win,Home Win,True
+2024-08-24 15:30:00,TSG Hoffenheim,Holstein Kiel,Home Win,Home Win,True
+2024-08-24 15:30:00,SC Freiburg,VfB Stuttgart,Home Win,Away Win,False
+2024-08-24 18:30:00,Borussia Dortmund,Eintracht Frankfurt,Home Win,Home Win,True
+2024-08-24 20:30:00,1. FC Köln,Eintracht Braunschweig,Home Win,Home Win,True
+2024-08-25 13:30:00,1. FC Magdeburg,FC Schalke 04,Draw,Away Win,False
+2024-08-25 13:30:00,SV Darmstadt 98,1. FC Nürnberg,Draw,Draw,True
+2024-08-25 13:30:00,SSV Ulm 1846,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-08-25 15:30:00,VfL Wolfsburg,FC Bayern München,Away Win,Away Win,True
+2024-08-25 17:30:00,FC St. Pauli,1. FC Heidenheim 1846,Away Win,Home Win,False
+2024-08-30 18:30:00,Fortuna Düsseldorf,Hannover 96,Home Win,Home Win,True
+2024-08-30 18:30:00,Jahn Regensburg,SpVgg Greuther Fürth,Away Win,Away Win,True
+2024-08-30 20:30:00,1. FC Union Berlin,FC St. Pauli,Home Win,Home Win,True
+2024-08-31 13:00:00,Hamburger SV,Preußen Münster,Home Win,Home Win,True
+2024-08-31 13:00:00,SV 07 Elversberg,SV Darmstadt 98,Home Win,Draw,False
+2024-08-31 13:00:00,1. FC Nürnberg,1. FC Magdeburg,Away Win,Draw,False
+2024-08-31 15:30:00,VfB Stuttgart,1. FSV Mainz 05,Draw,Home Win,False
+2024-08-31 15:30:00,Eintracht Frankfurt,TSG Hoffenheim,Home Win,Home Win,True
+2024-08-31 15:30:00,SV Werder Bremen,Borussia Dortmund,Draw,Away Win,False
+2024-08-31 15:30:00,VfL Bochum,Borussia Mönchengladbach,Away Win,Away Win,True
+2024-08-31 15:30:00,Holstein Kiel,VfL Wolfsburg,Away Win,Away Win,True
+2024-08-31 18:30:00,Bayer 04 Leverkusen,RB Leipzig,Away Win,Home Win,False
+2024-08-31 20:30:00,1. FC Kaiserslautern,Hertha BSC,Away Win,Away Win,True
+2024-09-01 13:30:00,SC Paderborn 07,SSV Ulm 1846,Draw,Home Win,False
+2024-09-01 13:30:00,FC Schalke 04,1. FC Köln,Away Win,Away Win,True
+2024-09-01 13:30:00,Eintracht Braunschweig,Karlsruher SC,Away Win,Away Win,True
+2024-09-01 15:30:00,1. FC Heidenheim 1846,FC Augsburg,Home Win,Home Win,True
+2024-09-01 17:30:00,FC Bayern München,SC Freiburg,Home Win,Home Win,True
+2024-09-13 18:30:00,Karlsruher SC,FC Schalke 04,Home Win,Home Win,True
+2024-09-13 18:30:00,Preußen Münster,SC Paderborn 07,Draw,Away Win,False
+2024-09-13 20:30:00,Borussia Dortmund,1. FC Heidenheim 1846,Home Win,Home Win,True
+2024-09-14 13:00:00,SSV Ulm 1846,1. FC Nürnberg,Away Win,Home Win,False
+2024-09-14 13:00:00,SV Darmstadt 98,Eintracht Braunschweig,Draw,Home Win,False
+2024-09-14 13:00:00,Hannover 96,1. FC Kaiserslautern,Home Win,Home Win,True
+2024-09-14 15:30:00,RB Leipzig,1. FC Union Berlin,Draw,Home Win,False
+2024-09-14 15:30:00,TSG Hoffenheim,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-09-14 15:30:00,SC Freiburg,VfL Bochum,Home Win,Home Win,True
+2024-09-14 15:30:00,VfL Wolfsburg,Eintracht Frankfurt,Away Win,Away Win,True
+2024-09-14 15:30:00,Borussia Mönchengladbach,VfB Stuttgart,Away Win,Away Win,True
+2024-09-14 18:30:00,Holstein Kiel,FC Bayern München,Away Win,Away Win,True
+2024-09-14 20:30:00,1. FC Köln,1. FC Magdeburg,Away Win,Home Win,False
+2024-09-15 13:30:00,Hamburger SV,Jahn Regensburg,Home Win,Home Win,True
+2024-09-15 13:30:00,SpVgg Greuther Fürth,SV 07 Elversberg,Draw,Home Win,False
+2024-09-15 13:30:00,Hertha BSC,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-09-15 15:30:00,FC Augsburg,FC St. Pauli,Home Win,Away Win,False
+2024-09-15 17:30:00,1. FSV Mainz 05,SV Werder Bremen,Away Win,Home Win,False
+2024-09-20 18:30:00,SC Paderborn 07,Hannover 96,Home Win,Draw,False
+2024-09-20 18:30:00,FC Schalke 04,SV Darmstadt 98,Away Win,Draw,False
+2024-09-20 20:30:00,FC Augsburg,1. FSV Mainz 05,Away Win,Away Win,True
+2024-09-21 13:00:00,Eintracht Braunschweig,SpVgg Greuther Fürth,Home Win,Away Win,False
+2024-09-21 13:00:00,Fortuna Düsseldorf,1. FC Köln,Draw,Home Win,False
+2024-09-21 13:00:00,1. FC Nürnberg,Hertha BSC,Away Win,Away Win,True
+2024-09-21 15:30:00,1. FC Heidenheim 1846,SC Freiburg,Away Win,Away Win,True
+2024-09-21 15:30:00,SV Werder Bremen,FC Bayern München,Away Win,Away Win,True
+2024-09-21 15:30:00,1. FC Union Berlin,TSG Hoffenheim,Home Win,Home Win,True
+2024-09-21 15:30:00,VfL Bochum,Holstein Kiel,Draw,Draw,True
+2024-09-21 18:30:00,Eintracht Frankfurt,Borussia Mönchengladbach,Home Win,Home Win,True
+2024-09-21 20:30:00,1. FC Kaiserslautern,Hamburger SV,Draw,Away Win,False
+2024-09-22 13:30:00,Jahn Regensburg,Preußen Münster,Away Win,Away Win,True
+2024-09-22 13:30:00,1. FC Magdeburg,Karlsruher SC,Draw,Away Win,False
+2024-09-22 13:30:00,SV 07 Elversberg,SSV Ulm 1846,Away Win,Draw,False
+2024-09-22 15:30:00,Bayer 04 Leverkusen,VfL Wolfsburg,Home Win,Home Win,True
+2024-09-22 17:30:00,VfB Stuttgart,Borussia Dortmund,Home Win,Away Win,False
+2024-09-22 19:30:00,FC St. Pauli,RB Leipzig,Draw,Away Win,False
+2024-09-27 18:30:00,SpVgg Greuther Fürth,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-09-27 18:30:00,SSV Ulm 1846,Eintracht Braunschweig,Home Win,Home Win,True
+2024-09-27 20:30:00,Borussia Dortmund,VfL Bochum,Home Win,Home Win,True
+2024-09-28 13:00:00,Jahn Regensburg,1. FC Kaiserslautern,Draw,Away Win,False
+2024-09-28 13:00:00,Hamburger SV,SC Paderborn 07,Draw,Home Win,False
+2024-09-28 13:00:00,SV Darmstadt 98,1. FC Magdeburg,Away Win,Draw,False
+2024-09-28 15:30:00,RB Leipzig,FC Augsburg,Home Win,Home Win,True
+2024-09-28 15:30:00,SC Freiburg,FC St. Pauli,Away Win,Home Win,False
+2024-09-28 15:30:00,VfL Wolfsburg,VfB Stuttgart,Draw,Away Win,False
+2024-09-28 15:30:00,1. FSV Mainz 05,1. FC Heidenheim 1846,Away Win,Home Win,False
+2024-09-28 15:30:00,Borussia Mönchengladbach,1. FC Union Berlin,Home Win,Away Win,False
+2024-09-28 18:30:00,FC Bayern München,Bayer 04 Leverkusen,Draw,Home Win,False
+2024-09-28 20:30:00,Preußen Münster,FC Schalke 04,Away Win,Draw,False
+2024-09-29 13:30:00,1. FC Köln,Karlsruher SC,Draw,Draw,True
+2024-09-29 13:30:00,Hannover 96,1. FC Nürnberg,Home Win,Home Win,True
+2024-09-29 13:30:00,Hertha BSC,SV 07 Elversberg,Away Win,Home Win,False
+2024-09-29 15:30:00,Holstein Kiel,Eintracht Frankfurt,Away Win,Away Win,True
+2024-09-29 17:30:00,TSG Hoffenheim,SV Werder Bremen,Away Win,Home Win,False
+2024-10-04 18:30:00,Karlsruher SC,SV Darmstadt 98,Draw,Home Win,False
+2024-10-04 18:30:00,SC Paderborn 07,Jahn Regensburg,Home Win,Home Win,True
+2024-10-04 20:30:00,FC Augsburg,Borussia Mönchengladbach,Home Win,Away Win,False
+2024-10-05 13:00:00,1. FC Nürnberg,Preußen Münster,Home Win,Away Win,False
+2024-10-05 13:00:00,1. FC Köln,SSV Ulm 1846,Home Win,Home Win,True
+2024-10-05 13:00:00,SV 07 Elversberg,1. FC Kaiserslautern,Home Win,Draw,False
+2024-10-05 15:30:00,Bayer 04 Leverkusen,Holstein Kiel,Draw,Home Win,False
+2024-10-05 15:30:00,SV Werder Bremen,SC Freiburg,Away Win,Away Win,True
+2024-10-05 15:30:00,1. FC Union Berlin,Borussia Dortmund,Home Win,Away Win,False
+2024-10-05 15:30:00,VfL Bochum,VfL Wolfsburg,Away Win,Away Win,True
+2024-10-05 18:30:00,FC St. Pauli,1. FSV Mainz 05,Away Win,Away Win,True
+2024-10-05 20:30:00,FC Schalke 04,Hertha BSC,Draw,Draw,True
+2024-10-06 13:30:00,Eintracht Braunschweig,Hannover 96,Home Win,Away Win,False
+2024-10-06 13:30:00,1. FC Magdeburg,SpVgg Greuther Fürth,Draw,Draw,True
+2024-10-06 13:30:00,Fortuna Düsseldorf,Hamburger SV,Away Win,Home Win,False
+2024-10-06 15:30:00,1. FC Heidenheim 1846,RB Leipzig,Away Win,Away Win,True
+2024-10-06 17:30:00,Eintracht Frankfurt,FC Bayern München,Draw,Away Win,False
+2024-10-06 19:30:00,VfB Stuttgart,TSG Hoffenheim,Draw,Home Win,False
+2024-10-18 18:30:00,SV Darmstadt 98,1. FC Köln,Home Win,Away Win,False
+2024-10-18 18:30:00,Hertha BSC,Eintracht Braunschweig,Home Win,Home Win,True
+2024-10-18 20:30:00,Borussia Dortmund,FC St. Pauli,Home Win,Home Win,True
+2024-10-19 13:00:00,Jahn Regensburg,Fortuna Düsseldorf,Away Win,Away Win,True
+2024-10-19 13:00:00,Preußen Münster,SV 07 Elversberg,Draw,Draw,True
+2024-10-19 13:00:00,Hannover 96,FC Schalke 04,Home Win,Draw,False
+2024-10-19 15:30:00,Bayer 04 Leverkusen,Eintracht Frankfurt,Home Win,Home Win,True
+2024-10-19 15:30:00,TSG Hoffenheim,VfL Bochum,Home Win,Home Win,True
+2024-10-19 15:30:00,SC Freiburg,FC Augsburg,Home Win,Home Win,True
+2024-10-19 15:30:00,1. FSV Mainz 05,RB Leipzig,Away Win,Away Win,True
+2024-10-19 15:30:00,Borussia Mönchengladbach,1. FC Heidenheim 1846,Home Win,Away Win,False
+2024-10-19 18:30:00,FC Bayern München,VfB Stuttgart,Home Win,Home Win,True
+2024-10-19 20:30:00,1. FC Kaiserslautern,SC Paderborn 07,Home Win,Away Win,False
+2024-10-20 13:30:00,SSV Ulm 1846,Karlsruher SC,Away Win,Away Win,True
+2024-10-20 13:30:00,Hamburger SV,1. FC Magdeburg,Home Win,Home Win,True
+2024-10-20 13:30:00,SpVgg Greuther Fürth,1. FC Nürnberg,Away Win,Home Win,False
+2024-10-20 15:30:00,Holstein Kiel,1. FC Union Berlin,Away Win,Away Win,True
+2024-10-20 17:30:00,VfL Wolfsburg,SV Werder Bremen,Away Win,Home Win,False
+2024-10-25 18:30:00,1. FC Köln,SC Paderborn 07,Away Win,Home Win,False
+2024-10-25 18:30:00,1. FC Nürnberg,Jahn Regensburg,Home Win,Home Win,True
+2024-10-25 20:30:00,1. FSV Mainz 05,Borussia Mönchengladbach,Draw,Home Win,False
+2024-10-26 13:00:00,SV 07 Elversberg,Hamburger SV,Home Win,Away Win,False
+2024-10-26 13:00:00,FC Schalke 04,SpVgg Greuther Fürth,Away Win,Draw,False
+2024-10-26 13:00:00,Karlsruher SC,Hertha BSC,Away Win,Home Win,False
+2024-10-26 15:30:00,VfB Stuttgart,Holstein Kiel,Home Win,Home Win,True
+2024-10-26 15:30:00,RB Leipzig,SC Freiburg,Home Win,Home Win,True
+2024-10-26 15:30:00,FC Augsburg,Borussia Dortmund,Home Win,Away Win,False
+2024-10-26 15:30:00,FC St. Pauli,VfL Wolfsburg,Draw,Draw,True
+2024-10-26 18:30:00,SV Werder Bremen,Bayer 04 Leverkusen,Draw,Away Win,False
+2024-10-26 20:30:00,Fortuna Düsseldorf,1. FC Kaiserslautern,Away Win,Home Win,False
+2024-10-27 13:30:00,SV Darmstadt 98,SSV Ulm 1846,Draw,Draw,True
+2024-10-27 13:30:00,1. FC Magdeburg,Hannover 96,Away Win,Away Win,True
+2024-10-27 13:30:00,Eintracht Braunschweig,Preußen Münster,Draw,Away Win,False
+2024-10-27 15:30:00,VfL Bochum,FC Bayern München,Away Win,Away Win,True
+2024-10-27 17:30:00,1. FC Union Berlin,Eintracht Frankfurt,Draw,Away Win,False
+2024-10-27 19:30:00,1. FC Heidenheim 1846,TSG Hoffenheim,Draw,Home Win,False
+2024-11-01 18:30:00,SSV Ulm 1846,FC Schalke 04,Draw,Draw,True
+2024-11-01 18:30:00,Preußen Münster,Fortuna Düsseldorf,Home Win,Away Win,False
+2024-11-01 20:30:00,Bayer 04 Leverkusen,VfB Stuttgart,Draw,Home Win,False
+2024-11-02 13:00:00,Jahn Regensburg,SV 07 Elversberg,Home Win,Away Win,False
+2024-11-02 13:00:00,Hannover 96,Karlsruher SC,Home Win,Away Win,False
+2024-11-02 13:00:00,SpVgg Greuther Fürth,SV Darmstadt 98,Away Win,Draw,False
+2024-11-02 15:30:00,FC Bayern München,1. FC Union Berlin,Home Win,Home Win,True
+2024-11-02 15:30:00,Eintracht Frankfurt,VfL Bochum,Home Win,Home Win,True
+2024-11-02 15:30:00,TSG Hoffenheim,FC St. Pauli,Away Win,Home Win,False
+2024-11-02 15:30:00,VfL Wolfsburg,FC Augsburg,Draw,Home Win,False
+2024-11-02 15:30:00,Holstein Kiel,1. FC Heidenheim 1846,Home Win,Away Win,False
+2024-11-02 18:30:00,Borussia Dortmund,RB Leipzig,Home Win,Away Win,False
+2024-11-02 20:30:00,Hertha BSC,1. FC Köln,Away Win,Draw,False
+2024-11-03 13:30:00,Hamburger SV,1. FC Nürnberg,Draw,Home Win,False
+2024-11-03 13:30:00,SC Paderborn 07,Eintracht Braunschweig,Draw,Home Win,False
+2024-11-03 13:30:00,1. FC Kaiserslautern,1. FC Magdeburg,Draw,Draw,True
+2024-11-03 15:30:00,SC Freiburg,1. FSV Mainz 05,Draw,Home Win,False
+2024-11-03 17:30:00,Borussia Mönchengladbach,SV Werder Bremen,Home Win,Away Win,False
+2024-11-08 18:30:00,1. FC Nürnberg,1. FC Kaiserslautern,Draw,Draw,True
+2024-11-08 18:30:00,Eintracht Braunschweig,Hamburger SV,Home Win,Away Win,False
+2024-11-08 20:30:00,1. FC Union Berlin,SC Freiburg,Draw,Home Win,False
+2024-11-09 13:00:00,SV Darmstadt 98,Hertha BSC,Home Win,Away Win,False
+2024-11-09 13:00:00,1. FC Magdeburg,SSV Ulm 1846,Draw,Draw,True
+2024-11-09 13:00:00,1. FC Köln,SpVgg Greuther Fürth,Home Win,Home Win,True
+2024-11-09 15:30:00,SV Werder Bremen,Holstein Kiel,Home Win,Home Win,True
+2024-11-09 15:30:00,1. FSV Mainz 05,Borussia Dortmund,Home Win,Away Win,False
+2024-11-09 15:30:00,VfL Bochum,Bayer 04 Leverkusen,Draw,Away Win,False
+2024-11-09 15:30:00,FC St. Pauli,FC Bayern München,Away Win,Away Win,True
+2024-11-09 18:30:00,RB Leipzig,Borussia Mönchengladbach,Draw,Home Win,False
+2024-11-09 20:30:00,Fortuna Düsseldorf,SC Paderborn 07,Draw,Home Win,False
+2024-11-10 13:30:00,FC Schalke 04,Jahn Regensburg,Home Win,Home Win,True
+2024-11-10 13:30:00,Karlsruher SC,Preußen Münster,Draw,Home Win,False
+2024-11-10 15:30:00,FC Augsburg,TSG Hoffenheim,Draw,Away Win,False
+2024-11-10 17:30:00,VfB Stuttgart,Eintracht Frankfurt,Away Win,Home Win,False
+2024-11-10 18:30:00,SV 07 Elversberg,Hannover 96,Home Win,Away Win,False
+2024-11-10 19:30:00,1. FC Heidenheim 1846,VfL Wolfsburg,Away Win,Home Win,False
+2024-11-22 18:30:00,SC Paderborn 07,1. FC Nürnberg,Home Win,Home Win,True
+2024-11-22 18:30:00,Preußen Münster,1. FC Köln,Away Win,Away Win,True
+2024-11-22 20:30:00,FC Bayern München,FC Augsburg,Home Win,Home Win,True
+2024-11-23 13:00:00,Hertha BSC,SSV Ulm 1846,Draw,Draw,True
+2024-11-23 13:00:00,SpVgg Greuther Fürth,Karlsruher SC,Away Win,Away Win,True
+2024-11-23 13:00:00,Fortuna Düsseldorf,SV 07 Elversberg,Away Win,Home Win,False
+2024-11-23 15:30:00,VfL Wolfsburg,1. FC Union Berlin,Home Win,Away Win,False
+2024-11-23 15:30:00,TSG Hoffenheim,RB Leipzig,Home Win,Away Win,False
+2024-11-23 15:30:00,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Home Win,Home Win,True
+2024-11-23 15:30:00,VfB Stuttgart,VfL Bochum,Home Win,Home Win,True
+2024-11-23 15:30:00,Borussia Dortmund,SC Freiburg,Home Win,Home Win,True
+2024-11-23 18:30:00,Eintracht Frankfurt,SV Werder Bremen,Home Win,Home Win,True
+2024-11-23 20:30:00,Hamburger SV,FC Schalke 04,Draw,Home Win,False
+2024-11-24 13:30:00,Hannover 96,SV Darmstadt 98,Away Win,Home Win,False
+2024-11-24 13:30:00,1. FC Kaiserslautern,Eintracht Braunschweig,Home Win,Draw,False
+2024-11-24 13:30:00,Jahn Regensburg,1. FC Magdeburg,Away Win,Away Win,True
+2024-11-24 15:30:00,Holstein Kiel,1. FSV Mainz 05,Away Win,Away Win,True
+2024-11-24 17:30:00,Borussia Mönchengladbach,FC St. Pauli,Home Win,Home Win,True
+2024-11-29 18:30:00,FC Schalke 04,1. FC Kaiserslautern,Away Win,Draw,False
+2024-11-29 18:30:00,1. FC Magdeburg,Hertha BSC,Away Win,Draw,False
+2024-11-29 20:30:00,FC St. Pauli,Holstein Kiel,Home Win,Home Win,True
+2024-11-30 13:00:00,Eintracht Braunschweig,Jahn Regensburg,Draw,Home Win,False
+2024-11-30 13:00:00,SV 07 Elversberg,SC Paderborn 07,Away Win,Away Win,True
+2024-11-30 13:00:00,1. FC Köln,Hannover 96,Draw,Home Win,False
+2024-11-30 15:30:00,1. FC Union Berlin,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-11-30 15:30:00,FC Augsburg,VfL Bochum,Home Win,Home Win,True
+2024-11-30 15:30:00,RB Leipzig,VfL Wolfsburg,Away Win,Home Win,False
+2024-11-30 15:30:00,SV Werder Bremen,VfB Stuttgart,Draw,Away Win,False
+2024-11-30 15:30:00,SC Freiburg,Borussia Mönchengladbach,Home Win,Home Win,True
+2024-11-30 18:30:00,Borussia Dortmund,FC Bayern München,Draw,Away Win,False
+2024-11-30 20:30:00,SV Darmstadt 98,Preußen Münster,Draw,Draw,True
+2024-12-01 13:30:00,Karlsruher SC,Hamburger SV,Away Win,Draw,False
+2024-12-01 13:30:00,1. FC Nürnberg,Fortuna Düsseldorf,Draw,Away Win,False
+2024-12-01 13:30:00,SSV Ulm 1846,SpVgg Greuther Fürth,Draw,Draw,True
+2024-12-01 15:30:00,1. FSV Mainz 05,TSG Hoffenheim,Home Win,Home Win,True
+2024-12-01 17:30:00,1. FC Heidenheim 1846,Eintracht Frankfurt,Away Win,Away Win,True
+2024-12-06 18:30:00,SC Paderborn 07,FC Schalke 04,Away Win,Home Win,False
+2024-12-06 18:30:00,SV 07 Elversberg,1. FC Nürnberg,Home Win,Home Win,True
+2024-12-06 20:30:00,VfB Stuttgart,1. FC Union Berlin,Home Win,Home Win,True
+2024-12-07 13:00:00,Hannover 96,SSV Ulm 1846,Home Win,Home Win,True
+2024-12-07 13:00:00,SpVgg Greuther Fürth,Hertha BSC,Home Win,Away Win,False
+2024-12-07 13:00:00,1. FC Kaiserslautern,Karlsruher SC,Home Win,Away Win,False
+2024-12-07 15:30:00,Holstein Kiel,RB Leipzig,Away Win,Away Win,True
+2024-12-07 15:30:00,VfL Bochum,SV Werder Bremen,Away Win,Away Win,True
+2024-12-07 15:30:00,Bayer 04 Leverkusen,FC St. Pauli,Home Win,Home Win,True
+2024-12-07 15:30:00,FC Bayern München,1. FC Heidenheim 1846,Home Win,Home Win,True
+2024-12-07 15:30:00,Eintracht Frankfurt,FC Augsburg,Draw,Home Win,False
+2024-12-07 18:30:00,Borussia Mönchengladbach,Borussia Dortmund,Draw,Away Win,False
+2024-12-07 20:30:00,Preußen Münster,1. FC Magdeburg,Away Win,Draw,False
+2024-12-08 13:30:00,Fortuna Düsseldorf,Eintracht Braunschweig,Home Win,Home Win,True
+2024-12-08 13:30:00,Hamburger SV,SV Darmstadt 98,Draw,Home Win,False
+2024-12-08 13:30:00,Jahn Regensburg,1. FC Köln,Away Win,Away Win,True
+2024-12-08 15:30:00,VfL Wolfsburg,1. FSV Mainz 05,Home Win,Away Win,False
+2024-12-08 17:30:00,TSG Hoffenheim,SC Freiburg,Draw,Away Win,False
+2024-12-13 18:30:00,Karlsruher SC,Jahn Regensburg,Home Win,Home Win,True
+2024-12-13 18:30:00,Hertha BSC,Preußen Münster,Away Win,Draw,False
+2024-12-13 20:30:00,SC Freiburg,VfL Wolfsburg,Home Win,Home Win,True
+2024-12-14 13:00:00,1. FC Magdeburg,SC Paderborn 07,Draw,Away Win,False
+2024-12-14 13:00:00,SSV Ulm 1846,Hamburger SV,Draw,Away Win,False
+2024-12-14 13:00:00,FC Schalke 04,Fortuna Düsseldorf,Draw,Away Win,False
+2024-12-14 15:30:00,1. FC Union Berlin,VfL Bochum,Away Win,Home Win,False
+2024-12-14 15:30:00,Borussia Mönchengladbach,Holstein Kiel,Home Win,Home Win,True
+2024-12-14 15:30:00,FC Augsburg,Bayer 04 Leverkusen,Away Win,Away Win,True
+2024-12-14 15:30:00,1. FSV Mainz 05,FC Bayern München,Home Win,Away Win,False
+2024-12-14 18:30:00,FC St. Pauli,SV Werder Bremen,Away Win,Away Win,True
+2024-12-14 20:30:00,SV Darmstadt 98,1. FC Kaiserslautern,Home Win,Draw,False
+2024-12-15 13:30:00,1. FC Köln,1. FC Nürnberg,Home Win,Home Win,True
+2024-12-15 13:30:00,SpVgg Greuther Fürth,Hannover 96,Home Win,Away Win,False
+2024-12-15 13:30:00,Eintracht Braunschweig,SV 07 Elversberg,Away Win,Away Win,True
+2024-12-15 15:30:00,1. FC Heidenheim 1846,VfB Stuttgart,Away Win,Away Win,True
+2024-12-15 17:30:00,Borussia Dortmund,TSG Hoffenheim,Draw,Home Win,False
+2024-12-15 19:30:00,RB Leipzig,Eintracht Frankfurt,Home Win,Home Win,True
+2024-12-20 18:30:00,Fortuna Düsseldorf,1. FC Magdeburg,Away Win,Home Win,False
+2024-12-20 18:30:00,SV 07 Elversberg,FC Schalke 04,Away Win,Home Win,False
+2024-12-20 20:30:00,FC Bayern München,RB Leipzig,Home Win,Home Win,True
+2024-12-21 13:00:00,Hamburger SV,SpVgg Greuther Fürth,Home Win,Home Win,True
+2024-12-21 13:00:00,SC Paderborn 07,Karlsruher SC,Away Win,Home Win,False
+2024-12-21 13:00:00,Preußen Münster,SSV Ulm 1846,Draw,Draw,True
+2024-12-21 15:30:00,Holstein Kiel,FC Augsburg,Home Win,Away Win,False
+2024-12-21 15:30:00,SV Werder Bremen,1. FC Union Berlin,Home Win,Home Win,True
+2024-12-21 15:30:00,Eintracht Frankfurt,1. FSV Mainz 05,Away Win,Home Win,False
+2024-12-21 15:30:00,VfB Stuttgart,FC St. Pauli,Away Win,Home Win,False
+2024-12-21 15:30:00,TSG Hoffenheim,Borussia Mönchengladbach,Away Win,Away Win,True
+2024-12-21 18:30:00,Bayer 04 Leverkusen,SC Freiburg,Home Win,Home Win,True
+2024-12-21 20:30:00,1. FC Nürnberg,Eintracht Braunschweig,Home Win,Draw,False
+2024-12-22 13:30:00,Hannover 96,Hertha BSC,Draw,Home Win,False
+2024-12-22 13:30:00,1. FC Kaiserslautern,1. FC Köln,Away Win,Away Win,True
+2024-12-22 13:30:00,Jahn Regensburg,SV Darmstadt 98,Home Win,Away Win,False
+2024-12-22 15:30:00,VfL Bochum,1. FC Heidenheim 1846,Home Win,Away Win,False
+2024-12-22 17:30:00,VfL Wolfsburg,Borussia Dortmund,Away Win,Away Win,True
+2025-01-10 20:30:00,Borussia Dortmund,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-01-11 15:30:00,1. FSV Mainz 05,VfL Bochum,Home Win,Home Win,True
+2025-01-11 15:30:00,SC Freiburg,Holstein Kiel,Home Win,Home Win,True
+2025-01-11 15:30:00,FC St. Pauli,Eintracht Frankfurt,Away Win,Away Win,True
+2025-01-11 15:30:00,TSG Hoffenheim,VfL Wolfsburg,Away Win,Away Win,True
+2025-01-11 15:30:00,1. FC Heidenheim 1846,1. FC Union Berlin,Home Win,Away Win,False
+2025-01-11 18:30:00,Borussia Mönchengladbach,FC Bayern München,Away Win,Away Win,True
+2025-01-12 15:30:00,RB Leipzig,SV Werder Bremen,Home Win,Home Win,True
+2025-01-12 17:30:00,FC Augsburg,VfB Stuttgart,Away Win,Away Win,True
+2025-01-14 18:30:00,Holstein Kiel,Borussia Dortmund,Home Win,Away Win,False
+2025-01-14 20:30:00,Bayer 04 Leverkusen,1. FSV Mainz 05,Home Win,Home Win,True
+2025-01-14 20:30:00,Eintracht Frankfurt,SC Freiburg,Home Win,Home Win,True
+2025-01-14 20:30:00,VfL Wolfsburg,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-01-15 18:30:00,VfL Bochum,FC St. Pauli,Home Win,Away Win,False
+2025-01-15 20:30:00,VfB Stuttgart,RB Leipzig,Home Win,Away Win,False
+2025-01-15 20:30:00,FC Bayern München,TSG Hoffenheim,Home Win,Home Win,True
+2025-01-15 20:30:00,SV Werder Bremen,1. FC Heidenheim 1846,Draw,Home Win,False
+2025-01-15 20:30:00,1. FC Union Berlin,FC Augsburg,Away Win,Home Win,False
+2025-01-17 18:30:00,Fortuna Düsseldorf,SV Darmstadt 98,Draw,Home Win,False
+2025-01-17 18:30:00,Jahn Regensburg,Hannover 96,Away Win,Away Win,True
+2025-01-17 20:30:00,Eintracht Frankfurt,Borussia Dortmund,Home Win,Away Win,False
+2025-01-18 13:00:00,Eintracht Braunschweig,FC Schalke 04,Draw,Away Win,False
+2025-01-18 13:00:00,Preußen Münster,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-01-18 13:00:00,1. FC Kaiserslautern,SSV Ulm 1846,Home Win,Draw,False
+2025-01-18 15:30:00,VfB Stuttgart,SC Freiburg,Home Win,Home Win,True
+2025-01-18 15:30:00,FC Bayern München,VfL Wolfsburg,Home Win,Home Win,True
+2025-01-18 15:30:00,1. FC Heidenheim 1846,FC St. Pauli,Away Win,Home Win,False
+2025-01-18 15:30:00,VfL Bochum,RB Leipzig,Draw,Away Win,False
+2025-01-18 15:30:00,Holstein Kiel,TSG Hoffenheim,Away Win,Away Win,True
+2025-01-18 18:30:00,Bayer 04 Leverkusen,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-01-18 20:30:00,Hamburger SV,1. FC Köln,Home Win,Away Win,False
+2025-01-19 13:30:00,SC Paderborn 07,Hertha BSC,Away Win,Home Win,False
+2025-01-19 13:30:00,SV 07 Elversberg,1. FC Magdeburg,Away Win,Draw,False
+2025-01-19 13:30:00,1. FC Nürnberg,Karlsruher SC,Home Win,Away Win,False
+2025-01-19 15:30:00,1. FC Union Berlin,1. FSV Mainz 05,Home Win,Away Win,False
+2025-01-19 17:30:00,SV Werder Bremen,FC Augsburg,Away Win,Home Win,False
+2025-01-24 18:30:00,1. FC Magdeburg,Eintracht Braunschweig,Draw,Home Win,False
+2025-01-24 18:30:00,SpVgg Greuther Fürth,1. FC Kaiserslautern,Away Win,Draw,False
+2025-01-24 20:30:00,VfL Wolfsburg,Holstein Kiel,Draw,Home Win,False
+2025-01-25 13:00:00,Karlsruher SC,Fortuna Düsseldorf,Away Win,Draw,False
+2025-01-25 13:00:00,1. FC Köln,SV 07 Elversberg,Home Win,Home Win,True
+2025-01-25 13:00:00,FC Schalke 04,1. FC Nürnberg,Home Win,Draw,False
+2025-01-25 15:30:00,FC Augsburg,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-01-25 15:30:00,SC Freiburg,FC Bayern München,Away Win,Away Win,True
+2025-01-25 15:30:00,1. FSV Mainz 05,VfB Stuttgart,Home Win,Away Win,False
+2025-01-25 15:30:00,RB Leipzig,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-01-25 15:30:00,Borussia Dortmund,SV Werder Bremen,Draw,Home Win,False
+2025-01-25 18:30:00,Borussia Mönchengladbach,VfL Bochum,Home Win,Home Win,True
+2025-01-25 20:30:00,Hertha BSC,Hamburger SV,Away Win,Away Win,True
+2025-01-26 13:30:00,SV Darmstadt 98,SC Paderborn 07,Away Win,Draw,False
+2025-01-26 13:30:00,Hannover 96,Preußen Münster,Draw,Home Win,False
+2025-01-26 13:30:00,SSV Ulm 1846,Jahn Regensburg,Home Win,Home Win,True
+2025-01-26 15:30:00,TSG Hoffenheim,Eintracht Frankfurt,Draw,Away Win,False
+2025-01-26 17:30:00,FC St. Pauli,1. FC Union Berlin,Home Win,Home Win,True
+2025-01-31 17:30:00,1. FC Nürnberg,SV Darmstadt 98,Home Win,Away Win,False
+2025-01-31 18:30:00,SV 07 Elversberg,Karlsruher SC,Draw,Away Win,False
+2025-01-31 20:30:00,SV Werder Bremen,1. FSV Mainz 05,Home Win,Away Win,False
+2025-02-01 13:00:00,Fortuna Düsseldorf,SSV Ulm 1846,Home Win,Home Win,True
+2025-02-01 13:00:00,Eintracht Braunschweig,1. FC Köln,Away Win,Away Win,True
+2025-02-01 13:00:00,Jahn Regensburg,Hertha BSC,Home Win,Away Win,False
+2025-02-01 15:30:00,FC St. Pauli,FC Augsburg,Draw,Home Win,False
+2025-02-01 15:30:00,1. FC Heidenheim 1846,Borussia Dortmund,Away Win,Away Win,True
+2025-02-01 15:30:00,VfL Bochum,SC Freiburg,Away Win,Away Win,True
+2025-02-01 15:30:00,VfB Stuttgart,Borussia Mönchengladbach,Away Win,Home Win,False
+2025-02-01 15:30:00,FC Bayern München,Holstein Kiel,Home Win,Home Win,True
+2025-02-01 18:30:00,1. FC Union Berlin,RB Leipzig,Draw,Away Win,False
+2025-02-01 20:30:00,FC Schalke 04,1. FC Magdeburg,Away Win,Draw,False
+2025-02-02 13:30:00,Hamburger SV,Hannover 96,Draw,Home Win,False
+2025-02-02 13:30:00,SC Paderborn 07,SpVgg Greuther Fürth,Away Win,Home Win,False
+2025-02-02 13:30:00,1. FC Kaiserslautern,Preußen Münster,Home Win,Draw,False
+2025-02-02 15:30:00,Eintracht Frankfurt,VfL Wolfsburg,Draw,Home Win,False
+2025-02-02 17:30:00,Bayer 04 Leverkusen,TSG Hoffenheim,Home Win,Home Win,True
+2025-02-07 18:30:00,SpVgg Greuther Fürth,Jahn Regensburg,Home Win,Home Win,True
+2025-02-07 18:30:00,Preußen Münster,Hamburger SV,Away Win,Away Win,True
+2025-02-07 20:30:00,FC Bayern München,SV Werder Bremen,Home Win,Home Win,True
+2025-02-08 13:00:00,SV Darmstadt 98,SV 07 Elversberg,Away Win,Draw,False
+2025-02-08 13:00:00,1. FC Magdeburg,1. FC Nürnberg,Away Win,Home Win,False
+2025-02-08 13:00:00,SSV Ulm 1846,SC Paderborn 07,Away Win,Away Win,True
+2025-02-08 15:30:00,VfL Wolfsburg,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-02-08 15:30:00,SC Freiburg,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-02-08 15:30:00,1. FSV Mainz 05,FC Augsburg,Draw,Home Win,False
+2025-02-08 15:30:00,Borussia Dortmund,VfB Stuttgart,Away Win,Home Win,False
+2025-02-08 15:30:00,TSG Hoffenheim,1. FC Union Berlin,Away Win,Home Win,False
+2025-02-08 18:30:00,Borussia Mönchengladbach,Eintracht Frankfurt,Draw,Away Win,False
+2025-02-08 20:30:00,Hertha BSC,1. FC Kaiserslautern,Away Win,Draw,False
+2025-02-09 13:30:00,1. FC Köln,FC Schalke 04,Home Win,Home Win,True
+2025-02-09 13:30:00,Karlsruher SC,Eintracht Braunschweig,Away Win,Home Win,False
+2025-02-09 13:30:00,Hannover 96,Fortuna Düsseldorf,Draw,Away Win,False
+2025-02-09 15:30:00,Holstein Kiel,VfL Bochum,Draw,Draw,True
+2025-02-09 17:30:00,RB Leipzig,FC St. Pauli,Home Win,Home Win,True
+2025-02-14 18:30:00,SC Paderborn 07,Preußen Münster,Home Win,Home Win,True
+2025-02-14 18:30:00,1. FC Magdeburg,1. FC Köln,Home Win,Away Win,False
+2025-02-14 20:30:00,FC Augsburg,RB Leipzig,Draw,Away Win,False
+2025-02-15 13:00:00,SV 07 Elversberg,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-02-15 13:00:00,1. FC Kaiserslautern,Hannover 96,Draw,Draw,True
+2025-02-15 13:00:00,Eintracht Braunschweig,SV Darmstadt 98,Home Win,Away Win,False
+2025-02-15 15:30:00,VfL Bochum,Borussia Dortmund,Home Win,Away Win,False
+2025-02-15 15:30:00,FC St. Pauli,SC Freiburg,Away Win,Away Win,True
+2025-02-15 15:30:00,VfB Stuttgart,VfL Wolfsburg,Away Win,Home Win,False
+2025-02-15 15:30:00,1. FC Union Berlin,Borussia Mönchengladbach,Away Win,Away Win,True
+2025-02-15 18:30:00,Bayer 04 Leverkusen,FC Bayern München,Draw,Home Win,False
+2025-02-15 20:30:00,Fortuna Düsseldorf,Hertha BSC,Home Win,Home Win,True
+2025-02-16 13:30:00,FC Schalke 04,Karlsruher SC,Home Win,Away Win,False
+2025-02-16 13:30:00,1. FC Nürnberg,SSV Ulm 1846,Home Win,Draw,False
+2025-02-16 13:30:00,Jahn Regensburg,Hamburger SV,Draw,Away Win,False
+2025-02-16 15:30:00,SV Werder Bremen,TSG Hoffenheim,Away Win,Home Win,False
+2025-02-16 17:30:00,Eintracht Frankfurt,Holstein Kiel,Home Win,Home Win,True
+2025-02-16 19:30:00,1. FC Heidenheim 1846,1. FSV Mainz 05,Away Win,Away Win,True
+2025-02-21 18:30:00,Hertha BSC,1. FC Nürnberg,Draw,Draw,True
+2025-02-21 18:30:00,Hamburger SV,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-02-21 20:30:00,SC Freiburg,SV Werder Bremen,Home Win,Home Win,True
+2025-02-22 13:00:00,Karlsruher SC,1. FC Magdeburg,Home Win,Draw,False
+2025-02-22 13:00:00,SSV Ulm 1846,SV 07 Elversberg,Draw,Away Win,False
+2025-02-22 13:00:00,Preußen Münster,Jahn Regensburg,Home Win,Home Win,True
+2025-02-22 15:30:00,VfL Wolfsburg,VfL Bochum,Draw,Home Win,False
+2025-02-22 15:30:00,1. FSV Mainz 05,FC St. Pauli,Home Win,Home Win,True
+2025-02-22 15:30:00,Borussia Mönchengladbach,FC Augsburg,Away Win,Home Win,False
+2025-02-22 15:30:00,Holstein Kiel,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-02-22 18:30:00,Borussia Dortmund,1. FC Union Berlin,Home Win,Home Win,True
+2025-02-22 20:30:00,Hannover 96,SC Paderborn 07,Draw,Draw,True
+2025-02-23 13:30:00,1. FC Köln,Fortuna Düsseldorf,Draw,Home Win,False
+2025-02-23 13:30:00,SV Darmstadt 98,FC Schalke 04,Home Win,Draw,False
+2025-02-23 13:30:00,SpVgg Greuther Fürth,Eintracht Braunschweig,Home Win,Draw,False
+2025-02-23 15:30:00,RB Leipzig,1. FC Heidenheim 1846,Draw,Home Win,False
+2025-02-23 17:30:00,FC Bayern München,Eintracht Frankfurt,Home Win,Home Win,True
+2025-02-23 19:30:00,TSG Hoffenheim,VfB Stuttgart,Draw,Away Win,False
+2025-02-28 18:30:00,Fortuna Düsseldorf,SpVgg Greuther Fürth,Away Win,Home Win,False
+2025-02-28 18:30:00,FC Schalke 04,Preußen Münster,Home Win,Draw,False
+2025-02-28 20:30:00,VfB Stuttgart,FC Bayern München,Away Win,Away Win,True
+2025-03-01 13:00:00,1. FC Nürnberg,Hannover 96,Away Win,Away Win,True
+2025-03-01 13:00:00,1. FC Kaiserslautern,Jahn Regensburg,Home Win,Home Win,True
+2025-03-01 13:00:00,Eintracht Braunschweig,SSV Ulm 1846,Draw,Away Win,False
+2025-03-01 15:30:00,RB Leipzig,1. FSV Mainz 05,Away Win,Home Win,False
+2025-03-01 15:30:00,1. FC Heidenheim 1846,Borussia Mönchengladbach,Away Win,Away Win,True
+2025-03-01 15:30:00,SV Werder Bremen,VfL Wolfsburg,Away Win,Away Win,True
+2025-03-01 15:30:00,VfL Bochum,TSG Hoffenheim,Away Win,Away Win,True
+2025-03-01 15:30:00,FC St. Pauli,Borussia Dortmund,Away Win,Away Win,True
+2025-03-01 18:30:00,Eintracht Frankfurt,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-03-01 20:30:00,Karlsruher SC,1. FC Köln,Home Win,Away Win,False
+2025-03-02 13:30:00,SC Paderborn 07,Hamburger SV,Home Win,Away Win,False
+2025-03-02 13:30:00,SV 07 Elversberg,Hertha BSC,Home Win,Home Win,True
+2025-03-02 13:30:00,1. FC Magdeburg,SV Darmstadt 98,Home Win,Draw,False
+2025-03-02 15:30:00,1. FC Union Berlin,Holstein Kiel,Away Win,Home Win,False
+2025-03-02 17:30:00,FC Augsburg,SC Freiburg,Draw,Away Win,False
+2025-03-07 18:30:00,SV Darmstadt 98,Karlsruher SC,Home Win,Away Win,False
+2025-03-07 18:30:00,1. FC Kaiserslautern,SV 07 Elversberg,Draw,Draw,True
+2025-03-07 20:30:00,Borussia Mönchengladbach,1. FSV Mainz 05,Away Win,Away Win,True
+2025-03-08 13:00:00,SpVgg Greuther Fürth,1. FC Magdeburg,Draw,Draw,True
+2025-03-08 13:00:00,Hertha BSC,FC Schalke 04,Away Win,Away Win,True
+2025-03-08 13:00:00,SSV Ulm 1846,1. FC Köln,Away Win,Away Win,True
+2025-03-08 15:30:00,Bayer 04 Leverkusen,SV Werder Bremen,Away Win,Home Win,False
+2025-03-08 15:30:00,FC Bayern München,VfL Bochum,Away Win,Home Win,False
+2025-03-08 15:30:00,Borussia Dortmund,FC Augsburg,Away Win,Home Win,False
+2025-03-08 15:30:00,VfL Wolfsburg,FC St. Pauli,Draw,Home Win,False
+2025-03-08 15:30:00,Holstein Kiel,VfB Stuttgart,Draw,Away Win,False
+2025-03-08 18:30:00,SC Freiburg,RB Leipzig,Draw,Away Win,False
+2025-03-08 20:30:00,Hamburger SV,Fortuna Düsseldorf,Home Win,Home Win,True
+2025-03-09 13:30:00,Hannover 96,Eintracht Braunschweig,Draw,Home Win,False
+2025-03-09 13:30:00,Preußen Münster,1. FC Nürnberg,Away Win,Draw,False
+2025-03-09 13:30:00,Jahn Regensburg,SC Paderborn 07,Draw,Away Win,False
+2025-03-09 15:30:00,Eintracht Frankfurt,1. FC Union Berlin,Away Win,Home Win,False
+2025-03-09 17:30:00,TSG Hoffenheim,1. FC Heidenheim 1846,Draw,Home Win,False
+2025-03-14 18:30:00,FC Schalke 04,Hannover 96,Away Win,Away Win,True
+2025-03-14 18:30:00,1. FC Magdeburg,Hamburger SV,Away Win,Away Win,True
+2025-03-14 20:30:00,FC St. Pauli,TSG Hoffenheim,Home Win,Away Win,False
+2025-03-15 13:00:00,SV 07 Elversberg,Preußen Münster,Away Win,Home Win,False
+2025-03-15 13:00:00,Fortuna Düsseldorf,Jahn Regensburg,Home Win,Home Win,True
+2025-03-15 13:00:00,SC Paderborn 07,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-03-15 15:30:00,SV Werder Bremen,Borussia Mönchengladbach,Away Win,Home Win,False
+2025-03-15 15:30:00,FC Augsburg,VfL Wolfsburg,Home Win,Away Win,False
+2025-03-15 15:30:00,1. FSV Mainz 05,SC Freiburg,Draw,Home Win,False
+2025-03-15 15:30:00,1. FC Union Berlin,FC Bayern München,Draw,Away Win,False
+2025-03-15 18:30:00,RB Leipzig,Borussia Dortmund,Home Win,Home Win,True
+2025-03-15 20:30:00,1. FC Köln,SV Darmstadt 98,Home Win,Home Win,True
+2025-03-16 13:30:00,Eintracht Braunschweig,Hertha BSC,Away Win,Draw,False
+2025-03-16 13:30:00,1. FC Nürnberg,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-03-16 13:30:00,Karlsruher SC,SSV Ulm 1846,Draw,Home Win,False
+2025-03-16 15:30:00,VfL Bochum,Eintracht Frankfurt,Away Win,Away Win,True
+2025-03-16 17:30:00,1. FC Heidenheim 1846,Holstein Kiel,Home Win,Draw,False
+2025-03-16 19:30:00,VfB Stuttgart,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-03-28 18:30:00,Hamburger SV,SV 07 Elversberg,Draw,Home Win,False
+2025-03-28 18:30:00,SSV Ulm 1846,SV Darmstadt 98,Home Win,Draw,False
+2025-03-28 20:30:00,Bayer 04 Leverkusen,VfL Bochum,Home Win,Home Win,True
+2025-03-29 13:00:00,Hertha BSC,Karlsruher SC,Home Win,Away Win,False
+2025-03-29 13:00:00,SC Paderborn 07,1. FC Köln,Away Win,Away Win,True
+2025-03-29 13:00:00,Hannover 96,1. FC Magdeburg,Draw,Home Win,False
+2025-03-29 15:30:00,FC Bayern München,FC St. Pauli,Home Win,Home Win,True
+2025-03-29 15:30:00,TSG Hoffenheim,FC Augsburg,Draw,Away Win,False
+2025-03-29 15:30:00,VfL Wolfsburg,1. FC Heidenheim 1846,Away Win,Home Win,False
+2025-03-29 15:30:00,Borussia Mönchengladbach,RB Leipzig,Home Win,Away Win,False
+2025-03-29 15:30:00,Holstein Kiel,SV Werder Bremen,Away Win,Away Win,True
+2025-03-29 18:30:00,Eintracht Frankfurt,VfB Stuttgart,Home Win,Home Win,True
+2025-03-29 20:30:00,1. FC Kaiserslautern,Fortuna Düsseldorf,Home Win,Away Win,False
+2025-03-30 13:30:00,Jahn Regensburg,1. FC Nürnberg,Home Win,Away Win,False
+2025-03-30 13:30:00,SpVgg Greuther Fürth,FC Schalke 04,Draw,Draw,True
+2025-03-30 13:30:00,Preußen Münster,Eintracht Braunschweig,Draw,Home Win,False
+2025-03-30 15:30:00,SC Freiburg,1. FC Union Berlin,Away Win,Home Win,False
+2025-03-30 17:30:00,Borussia Dortmund,1. FSV Mainz 05,Home Win,Home Win,True
+2025-04-04 18:30:00,Karlsruher SC,Hannover 96,Home Win,Away Win,False
+2025-04-04 18:30:00,Eintracht Braunschweig,SC Paderborn 07,Home Win,Away Win,False
+2025-04-04 20:30:00,FC Augsburg,FC Bayern München,Away Win,Away Win,True
+2025-04-05 11:00:00,1. FC Nürnberg,Hamburger SV,Away Win,Away Win,True
+2025-04-05 13:00:00,Fortuna Düsseldorf,Preußen Münster,Home Win,Home Win,True
+2025-04-05 13:00:00,SV Darmstadt 98,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-04-05 15:30:00,RB Leipzig,TSG Hoffenheim,Home Win,Home Win,True
+2025-04-05 15:30:00,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-04-05 15:30:00,SC Freiburg,Borussia Dortmund,Away Win,Away Win,True
+2025-04-05 15:30:00,1. FSV Mainz 05,Holstein Kiel,Draw,Home Win,False
+2025-04-05 15:30:00,VfL Bochum,VfB Stuttgart,Away Win,Away Win,True
+2025-04-05 18:30:00,SV Werder Bremen,Eintracht Frankfurt,Home Win,Away Win,False
+2025-04-05 20:30:00,1. FC Köln,Hertha BSC,Away Win,Home Win,False
+2025-04-06 13:30:00,1. FC Magdeburg,1. FC Kaiserslautern,Home Win,Draw,False
+2025-04-06 13:30:00,SV 07 Elversberg,Jahn Regensburg,Home Win,Home Win,True
+2025-04-06 13:30:00,FC Schalke 04,SSV Ulm 1846,Home Win,Draw,False
+2025-04-06 15:30:00,FC St. Pauli,Borussia Mönchengladbach,Draw,Away Win,False
+2025-04-06 17:30:00,1. FC Union Berlin,VfL Wolfsburg,Home Win,Away Win,False
+2025-04-11 18:30:00,Hamburger SV,Eintracht Braunschweig,Away Win,Home Win,False
+2025-04-11 18:30:00,SpVgg Greuther Fürth,1. FC Köln,Draw,Away Win,False
+2025-04-11 20:30:00,VfL Wolfsburg,RB Leipzig,Away Win,Away Win,True
+2025-04-12 13:00:00,Hertha BSC,SV Darmstadt 98,Draw,Draw,True
+2025-04-12 13:00:00,SSV Ulm 1846,1. FC Magdeburg,Home Win,Away Win,False
+2025-04-12 13:00:00,Hannover 96,SV 07 Elversberg,Away Win,Draw,False
+2025-04-12 15:30:00,Bayer 04 Leverkusen,1. FC Union Berlin,Draw,Home Win,False
+2025-04-12 15:30:00,TSG Hoffenheim,1. FSV Mainz 05,Home Win,Away Win,False
+2025-04-12 15:30:00,Borussia Mönchengladbach,SC Freiburg,Away Win,Home Win,False
+2025-04-12 15:30:00,VfL Bochum,FC Augsburg,Away Win,Away Win,True
+2025-04-12 15:30:00,Holstein Kiel,FC St. Pauli,Away Win,Away Win,True
+2025-04-12 18:30:00,FC Bayern München,Borussia Dortmund,Draw,Home Win,False
+2025-04-12 20:30:00,1. FC Kaiserslautern,1. FC Nürnberg,Away Win,Home Win,False
+2025-04-13 13:30:00,Jahn Regensburg,FC Schalke 04,Home Win,Away Win,False
+2025-04-13 13:30:00,SC Paderborn 07,Fortuna Düsseldorf,Away Win,Away Win,True
+2025-04-13 13:30:00,Preußen Münster,Karlsruher SC,Draw,Away Win,False
+2025-04-13 15:30:00,VfB Stuttgart,SV Werder Bremen,Away Win,Home Win,False
+2025-04-13 17:30:00,Eintracht Frankfurt,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-04-19 13:00:00,SV 07 Elversberg,Fortuna Düsseldorf,Draw,Away Win,False
+2025-04-19 13:00:00,1. FC Nürnberg,SC Paderborn 07,Away Win,Away Win,True
+2025-04-19 13:00:00,Eintracht Braunschweig,1. FC Kaiserslautern,Home Win,Away Win,False
+2025-04-19 15:30:00,RB Leipzig,Holstein Kiel,Draw,Home Win,False
+2025-04-19 15:30:00,1. FC Heidenheim 1846,FC Bayern München,Away Win,Away Win,True
+2025-04-19 15:30:00,SV Werder Bremen,VfL Bochum,Home Win,Home Win,True
+2025-04-19 15:30:00,SC Freiburg,TSG Hoffenheim,Home Win,Home Win,True
+2025-04-19 15:30:00,1. FSV Mainz 05,VfL Wolfsburg,Draw,Home Win,False
+2025-04-19 18:30:00,1. FC Union Berlin,VfB Stuttgart,Draw,Away Win,False
+2025-04-19 20:30:00,FC Schalke 04,Hamburger SV,Draw,Away Win,False
+2025-04-20 13:30:00,1. FC Magdeburg,Jahn Regensburg,Home Win,Home Win,True
+2025-04-20 13:30:00,SSV Ulm 1846,Hertha BSC,Away Win,Draw,False
+2025-04-20 13:30:00,Karlsruher SC,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-04-20 13:30:00,SV Darmstadt 98,Hannover 96,Home Win,Away Win,False
+2025-04-20 13:30:00,1. FC Köln,Preußen Münster,Home Win,Home Win,True
+2025-04-20 15:30:00,FC Augsburg,Eintracht Frankfurt,Draw,Away Win,False
+2025-04-20 17:30:00,Borussia Dortmund,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-04-20 19:30:00,FC St. Pauli,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-04-25 18:30:00,SpVgg Greuther Fürth,SSV Ulm 1846,Away Win,Draw,False
+2025-04-25 18:30:00,Hertha BSC,1. FC Magdeburg,Draw,Draw,True
+2025-04-25 20:30:00,VfB Stuttgart,1. FC Heidenheim 1846,Away Win,Home Win,False
+2025-04-26 13:00:00,SC Paderborn 07,SV 07 Elversberg,Draw,Draw,True
+2025-04-26 13:00:00,Preußen Münster,SV Darmstadt 98,Draw,Draw,True
+2025-04-26 13:00:00,Jahn Regensburg,Eintracht Braunschweig,Draw,Away Win,False
+2025-04-26 15:30:00,Bayer 04 Leverkusen,FC Augsburg,Home Win,Home Win,True
+2025-04-26 15:30:00,FC Bayern München,1. FSV Mainz 05,Home Win,Home Win,True
+2025-04-26 15:30:00,TSG Hoffenheim,Borussia Dortmund,Away Win,Away Win,True
+2025-04-26 15:30:00,VfL Wolfsburg,SC Freiburg,Away Win,Away Win,True
+2025-04-26 15:30:00,Holstein Kiel,Borussia Mönchengladbach,Home Win,Away Win,False
+2025-04-26 18:30:00,Eintracht Frankfurt,RB Leipzig,Home Win,Away Win,False
+2025-04-26 20:30:00,Fortuna Düsseldorf,1. FC Nürnberg,Draw,Home Win,False
+2025-04-27 13:30:00,Hannover 96,1. FC Köln,Home Win,Away Win,False
+2025-04-27 13:30:00,Hamburger SV,Karlsruher SC,Away Win,Home Win,False
+2025-04-27 13:30:00,1. FC Kaiserslautern,FC Schalke 04,Home Win,Draw,False
+2025-04-27 15:30:00,VfL Bochum,1. FC Union Berlin,Draw,Away Win,False
+2025-04-27 17:30:00,SV Werder Bremen,FC St. Pauli,Draw,Home Win,False
+2025-05-02 18:30:00,FC Schalke 04,SC Paderborn 07,Away Win,Away Win,True
+2025-05-02 18:30:00,1. FC Magdeburg,Preußen Münster,Away Win,Home Win,False
+2025-05-02 20:30:00,1. FC Heidenheim 1846,VfL Bochum,Draw,Home Win,False
+2025-05-03 13:00:00,SV Darmstadt 98,Hamburger SV,Away Win,Away Win,True
+2025-05-03 13:00:00,Eintracht Braunschweig,Fortuna Düsseldorf,Draw,Away Win,False
+2025-05-03 13:00:00,SSV Ulm 1846,Hannover 96,Away Win,Away Win,True
+2025-05-03 15:30:00,RB Leipzig,FC Bayern München,Draw,Away Win,False
+2025-05-03 15:30:00,Borussia Mönchengladbach,TSG Hoffenheim,Draw,Home Win,False
+2025-05-03 15:30:00,1. FC Union Berlin,SV Werder Bremen,Draw,Away Win,False
+2025-05-03 15:30:00,FC St. Pauli,VfB Stuttgart,Away Win,Away Win,True
+2025-05-03 18:30:00,Borussia Dortmund,VfL Wolfsburg,Home Win,Home Win,True
+2025-05-03 20:30:00,1. FC Köln,Jahn Regensburg,Draw,Home Win,False
+2025-05-04 13:30:00,Karlsruher SC,1. FC Kaiserslautern,Draw,Home Win,False
+2025-05-04 13:30:00,Hertha BSC,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-05-04 13:30:00,1. FC Nürnberg,SV 07 Elversberg,Away Win,Away Win,True
+2025-05-04 15:30:00,FC Augsburg,Holstein Kiel,Away Win,Home Win,False
+2025-05-04 17:30:00,SC Freiburg,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-05-04 19:30:00,1. FSV Mainz 05,Eintracht Frankfurt,Draw,Away Win,False
+2025-05-09 18:30:00,1. FC Nürnberg,1. FC Köln,Away Win,Away Win,True
+2025-05-09 18:30:00,Preußen Münster,Hertha BSC,Home Win,Away Win,False
+2025-05-09 20:30:00,VfL Wolfsburg,TSG Hoffenheim,Draw,Home Win,False
+2025-05-10 13:00:00,Fortuna Düsseldorf,FC Schalke 04,Home Win,Home Win,True
+2025-05-10 13:00:00,SC Paderborn 07,1. FC Magdeburg,Home Win,Home Win,True
+2025-05-10 13:00:00,SV 07 Elversberg,Eintracht Braunschweig,Home Win,Home Win,True
+2025-05-10 15:30:00,Holstein Kiel,SC Freiburg,Away Win,Away Win,True
+2025-05-10 15:30:00,VfL Bochum,1. FSV Mainz 05,Away Win,Away Win,True
+2025-05-10 15:30:00,SV Werder Bremen,RB Leipzig,Draw,Away Win,False
+2025-05-10 15:30:00,1. FC Union Berlin,1. FC Heidenheim 1846,Away Win,Home Win,False
+2025-05-10 18:30:00,FC Bayern München,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-05-10 20:30:00,Hamburger SV,SSV Ulm 1846,Home Win,Home Win,True
+2025-05-11 13:30:00,1. FC Kaiserslautern,SV Darmstadt 98,Home Win,Draw,False
+2025-05-11 13:30:00,Hannover 96,SpVgg Greuther Fürth,Draw,Home Win,False
+2025-05-11 13:30:00,Jahn Regensburg,Karlsruher SC,Draw,Away Win,False
+2025-05-11 15:30:00,Bayer 04 Leverkusen,Borussia Dortmund,Away Win,Home Win,False
+2025-05-11 17:30:00,Eintracht Frankfurt,FC St. Pauli,Draw,Home Win,False
+2025-05-11 19:30:00,VfB Stuttgart,FC Augsburg,Home Win,Home Win,True
+2025-05-17 15:30:00,RB Leipzig,VfB Stuttgart,Away Win,Home Win,False
+2025-05-17 15:30:00,Borussia Dortmund,Holstein Kiel,Home Win,Home Win,True
+2025-05-17 15:30:00,TSG Hoffenheim,FC Bayern München,Away Win,Away Win,True
+2025-05-17 15:30:00,1. FC Heidenheim 1846,SV Werder Bremen,Away Win,Away Win,True
+2025-05-17 15:30:00,SC Freiburg,Eintracht Frankfurt,Away Win,Home Win,False
+2025-05-17 15:30:00,FC Augsburg,1. FC Union Berlin,Away Win,Home Win,False
+2025-05-17 15:30:00,1. FSV Mainz 05,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-05-17 15:30:00,Borussia Mönchengladbach,VfL Wolfsburg,Away Win,Home Win,False
+2025-05-17 15:30:00,FC St. Pauli,VfL Bochum,Away Win,Home Win,False
+2025-05-18 15:30:00,SSV Ulm 1846,Preußen Münster,Draw,Draw,True
+2025-05-18 15:30:00,Eintracht Braunschweig,1. FC Nürnberg,Away Win,Draw,False
+2025-05-18 15:30:00,FC Schalke 04,SV 07 Elversberg,Away Win,Away Win,True
+2025-05-18 15:30:00,Hertha BSC,Hannover 96,Draw,Away Win,False
+2025-05-18 15:30:00,1. FC Magdeburg,Fortuna Düsseldorf,Home Win,Away Win,False
+2025-05-18 15:30:00,Karlsruher SC,SC Paderborn 07,Home Win,Away Win,False
+2025-05-18 15:30:00,SpVgg Greuther Fürth,Hamburger SV,Home Win,Away Win,False
+2025-05-18 15:30:00,SV Darmstadt 98,Jahn Regensburg,Home Win,Home Win,True
+2025-05-18 15:30:00,1. FC Köln,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-08-01 20:30:00,FC Schalke 04,Hertha BSC,Home Win,Away Win,False
+2025-08-02 13:00:00,SV 07 Elversberg,1. FC Nürnberg,Home Win,Home Win,True
+2025-08-02 13:00:00,SC Paderborn 07,Holstein Kiel,Home Win,Draw,False
+2025-08-02 13:00:00,Karlsruher SC,Preußen Münster,Home Win,Home Win,True
+2025-08-02 13:00:00,SV Darmstadt 98,VfL Bochum,Home Win,Away Win,False
+2025-08-02 20:30:00,DSC Arminia Bielefeld,Fortuna Düsseldorf,Home Win,Away Win,False
+2025-08-03 13:30:00,1. FC Magdeburg,Eintracht Braunschweig,Away Win,Home Win,False
+2025-08-03 13:30:00,Hannover 96,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-08-03 13:30:00,SpVgg Greuther Fürth,Dynamo Dresden,Home Win,Home Win,True
+2025-08-08 18:30:00,1. FC Nürnberg,SV Darmstadt 98,Away Win,Draw,False
+2025-08-08 18:30:00,Preußen Münster,SC Paderborn 07,Draw,Away Win,False
+2025-08-09 13:00:00,Fortuna Düsseldorf,Hannover 96,Away Win,Home Win,False
+2025-08-09 13:00:00,Eintracht Braunschweig,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-08-09 13:00:00,Dynamo Dresden,1. FC Magdeburg,Away Win,Away Win,True
+2025-08-09 20:30:00,1. FC Kaiserslautern,FC Schalke 04,Home Win,Draw,False
+2025-08-10 13:30:00,VfL Bochum,SV 07 Elversberg,Home Win,Away Win,False
+2025-08-10 13:30:00,Holstein Kiel,DSC Arminia Bielefeld,Away Win,Home Win,False
+2025-08-10 13:30:00,Hertha BSC,Karlsruher SC,Draw,Away Win,False
+2025-08-22 18:30:00,Preußen Münster,1. FC Nürnberg,Home Win,Draw,False
+2025-08-22 18:30:00,SV 07 Elversberg,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-08-22 20:30:00,FC Bayern München,RB Leipzig,Home Win,Home Win,True
+2025-08-23 13:00:00,SC Paderborn 07,Fortuna Düsseldorf,Away Win,Draw,False
+2025-08-23 13:00:00,Karlsruher SC,Eintracht Braunschweig,Home Win,Home Win,True
+2025-08-23 13:00:00,Hannover 96,1. FC Magdeburg,Home Win,Home Win,True
+2025-08-23 15:30:00,1. FC Heidenheim 1846,VfL Wolfsburg,Away Win,Away Win,True
+2025-08-23 15:30:00,SC Freiburg,FC Augsburg,Away Win,Home Win,False
+2025-08-23 15:30:00,1. FC Union Berlin,VfB Stuttgart,Home Win,Away Win,False
+2025-08-23 15:30:00,Bayer 04 Leverkusen,TSG Hoffenheim,Away Win,Home Win,False
+2025-08-23 15:30:00,Eintracht Frankfurt,SV Werder Bremen,Home Win,Home Win,True
+2025-08-23 18:30:00,FC St. Pauli,Borussia Dortmund,Draw,Away Win,False
+2025-08-23 20:30:00,FC Schalke 04,VfL Bochum,Home Win,Away Win,False
+2025-08-24 13:30:00,SV Darmstadt 98,Hertha BSC,Draw,Draw,True
+2025-08-24 13:30:00,SpVgg Greuther Fürth,Holstein Kiel,Away Win,Away Win,True
+2025-08-24 13:30:00,DSC Arminia Bielefeld,Dynamo Dresden,Away Win,Home Win,False
+2025-08-24 15:30:00,1. FSV Mainz 05,1. FC Köln,Away Win,Home Win,False
+2025-08-24 17:30:00,Borussia Mönchengladbach,Hamburger SV,Draw,Home Win,False
+2025-08-29 18:30:00,Hertha BSC,SV 07 Elversberg,Away Win,Away Win,True
+2025-08-29 18:30:00,1. FC Nürnberg,SC Paderborn 07,Draw,Away Win,False
+2025-08-29 20:30:00,Hamburger SV,FC St. Pauli,Away Win,Home Win,False
+2025-08-30 13:00:00,Holstein Kiel,Hannover 96,Away Win,Away Win,True
+2025-08-30 13:00:00,VfL Bochum,Preußen Münster,Away Win,Home Win,False
+2025-08-30 13:00:00,Eintracht Braunschweig,DSC Arminia Bielefeld,Draw,Draw,True
+2025-08-30 15:30:00,RB Leipzig,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-08-30 15:30:00,SV Werder Bremen,Bayer 04 Leverkusen,Draw,Away Win,False
+2025-08-30 15:30:00,VfB Stuttgart,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-08-30 15:30:00,TSG Hoffenheim,Eintracht Frankfurt,Away Win,Away Win,True
+2025-08-30 18:30:00,FC Augsburg,FC Bayern München,Away Win,Away Win,True
+2025-08-30 20:30:00,Fortuna Düsseldorf,Karlsruher SC,Draw,Draw,True
+2025-08-31 13:30:00,1. FC Magdeburg,SpVgg Greuther Fürth,Away Win,Home Win,False
+2025-08-31 13:30:00,1. FC Kaiserslautern,SV Darmstadt 98,Home Win,Draw,False
+2025-08-31 13:30:00,Dynamo Dresden,FC Schalke 04,Away Win,Away Win,True
+2025-08-31 15:30:00,VfL Wolfsburg,1. FSV Mainz 05,Draw,Away Win,False
+2025-08-31 17:30:00,Borussia Dortmund,1. FC Union Berlin,Home Win,Home Win,True
+2025-08-31 19:30:00,1. FC Köln,SC Freiburg,Home Win,Away Win,False
+2025-09-12 18:30:00,DSC Arminia Bielefeld,1. FC Magdeburg,Home Win,Draw,False
+2025-09-12 18:30:00,SC Paderborn 07,VfL Bochum,Home Win,Home Win,True
+2025-09-12 20:30:00,Bayer 04 Leverkusen,Eintracht Frankfurt,Home Win,Home Win,True
+2025-09-13 13:00:00,Karlsruher SC,1. FC Nürnberg,Home Win,Home Win,True
+2025-09-13 13:00:00,SV Darmstadt 98,Eintracht Braunschweig,Home Win,Draw,False
+2025-09-13 13:00:00,FC Schalke 04,Holstein Kiel,Away Win,Away Win,True
+2025-09-13 15:30:00,1. FC Heidenheim 1846,Borussia Dortmund,Away Win,Away Win,True
+2025-09-13 15:30:00,VfL Wolfsburg,1. FC Köln,Draw,Home Win,False
+2025-09-13 15:30:00,1. FC Union Berlin,TSG Hoffenheim,Away Win,Home Win,False
+2025-09-13 15:30:00,SC Freiburg,VfB Stuttgart,Home Win,Away Win,False
+2025-09-13 15:30:00,1. FSV Mainz 05,RB Leipzig,Away Win,Away Win,True
+2025-09-13 18:30:00,FC Bayern München,Hamburger SV,Home Win,Home Win,True
+2025-09-13 20:30:00,Hannover 96,Hertha BSC,Away Win,Home Win,False
+2025-09-14 13:30:00,SV 07 Elversberg,Dynamo Dresden,Draw,Home Win,False
+2025-09-14 13:30:00,SpVgg Greuther Fürth,1. FC Kaiserslautern,Away Win,Away Win,True
+2025-09-14 13:30:00,Preußen Münster,Fortuna Düsseldorf,Away Win,Away Win,True
+2025-09-14 15:30:00,FC St. Pauli,FC Augsburg,Home Win,Away Win,False
+2025-09-14 17:30:00,Borussia Mönchengladbach,SV Werder Bremen,Away Win,Away Win,True
+2025-09-19 18:30:00,DSC Arminia Bielefeld,SpVgg Greuther Fürth,Away Win,Draw,False
+2025-09-19 18:30:00,1. FC Kaiserslautern,Preußen Münster,Home Win,Draw,False
+2025-09-19 20:30:00,VfB Stuttgart,FC St. Pauli,Home Win,Home Win,True
+2025-09-20 13:00:00,1. FC Magdeburg,FC Schalke 04,Away Win,Draw,False
+2025-09-20 13:00:00,Hertha BSC,SC Paderborn 07,Away Win,Away Win,True
+2025-09-20 13:00:00,Eintracht Braunschweig,SV 07 Elversberg,Away Win,Away Win,True
+2025-09-20 15:30:00,SV Werder Bremen,SC Freiburg,Away Win,Home Win,False
+2025-09-20 15:30:00,FC Augsburg,1. FSV Mainz 05,Away Win,Away Win,True
+2025-09-20 15:30:00,TSG Hoffenheim,FC Bayern München,Away Win,Away Win,True
+2025-09-20 15:30:00,Hamburger SV,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-09-20 18:30:00,RB Leipzig,1. FC Köln,Home Win,Home Win,True
+2025-09-20 20:30:00,1. FC Nürnberg,VfL Bochum,Home Win,Away Win,False
+2025-09-21 13:30:00,Holstein Kiel,Karlsruher SC,Home Win,Away Win,False
+2025-09-21 13:30:00,Fortuna Düsseldorf,SV Darmstadt 98,Away Win,Home Win,False
+2025-09-21 13:30:00,Dynamo Dresden,Hannover 96,Draw,Away Win,False
+2025-09-21 15:30:00,Eintracht Frankfurt,1. FC Union Berlin,Away Win,Home Win,False
+2025-09-21 17:30:00,Bayer 04 Leverkusen,Borussia Mönchengladbach,Draw,Home Win,False
+2025-09-21 19:30:00,Borussia Dortmund,VfL Wolfsburg,Home Win,Home Win,True
+2025-09-26 18:30:00,SV Darmstadt 98,Dynamo Dresden,Home Win,Home Win,True
+2025-09-26 18:30:00,FC Schalke 04,SpVgg Greuther Fürth,Home Win,Draw,False
+2025-09-26 20:30:00,FC Bayern München,SV Werder Bremen,Home Win,Home Win,True
+2025-09-27 13:00:00,SV 07 Elversberg,Holstein Kiel,Home Win,Home Win,True
+2025-09-27 13:00:00,SC Paderborn 07,1. FC Kaiserslautern,Home Win,Home Win,True
+2025-09-27 13:00:00,Karlsruher SC,1. FC Magdeburg,Home Win,Home Win,True
+2025-09-27 15:30:00,1. FSV Mainz 05,Borussia Dortmund,Away Win,Away Win,True
+2025-09-27 15:30:00,VfL Wolfsburg,RB Leipzig,Away Win,Away Win,True
+2025-09-27 15:30:00,FC St. Pauli,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-09-27 15:30:00,1. FC Heidenheim 1846,FC Augsburg,Home Win,Away Win,False
+2025-09-27 18:30:00,Borussia Mönchengladbach,Eintracht Frankfurt,Away Win,Away Win,True
+2025-09-27 20:30:00,VfL Bochum,Fortuna Düsseldorf,Away Win,Away Win,True
+2025-09-28 13:30:00,Preußen Münster,Eintracht Braunschweig,Home Win,Draw,False
+2025-09-28 13:30:00,Hannover 96,DSC Arminia Bielefeld,Home Win,Home Win,True
+2025-09-28 13:30:00,1. FC Nürnberg,Hertha BSC,Away Win,Draw,False
+2025-09-28 15:30:00,SC Freiburg,TSG Hoffenheim,Draw,Home Win,False
+2025-09-28 17:30:00,1. FC Köln,VfB Stuttgart,Away Win,Away Win,True
+2025-09-28 19:30:00,1. FC Union Berlin,Hamburger SV,Draw,Home Win,False
+2025-10-03 18:30:00,Fortuna Düsseldorf,1. FC Nürnberg,Away Win,Home Win,False
+2025-10-03 18:30:00,Eintracht Braunschweig,SC Paderborn 07,Away Win,Away Win,True
+2025-10-03 20:30:00,TSG Hoffenheim,1. FC Köln,Away Win,Home Win,False
+2025-10-04 13:00:00,Hertha BSC,Preußen Münster,Home Win,Draw,False
+2025-10-04 13:00:00,Holstein Kiel,SV Darmstadt 98,Draw,Home Win,False
+2025-10-04 13:00:00,1. FC Kaiserslautern,VfL Bochum,Home Win,Home Win,True
+2025-10-04 15:30:00,Bayer 04 Leverkusen,1. FC Union Berlin,Home Win,Home Win,True
+2025-10-04 15:30:00,Borussia Dortmund,RB Leipzig,Draw,Home Win,False
+2025-10-04 15:30:00,SV Werder Bremen,FC St. Pauli,Home Win,Home Win,True
+2025-10-04 15:30:00,FC Augsburg,VfL Wolfsburg,Home Win,Away Win,False
+2025-10-04 18:30:00,Eintracht Frankfurt,FC Bayern München,Away Win,Away Win,True
+2025-10-04 20:30:00,Dynamo Dresden,Karlsruher SC,Draw,Away Win,False
+2025-10-05 13:30:00,SpVgg Greuther Fürth,Hannover 96,Draw,Away Win,False
+2025-10-05 13:30:00,1. FC Magdeburg,SV 07 Elversberg,Away Win,Away Win,True
+2025-10-05 13:30:00,DSC Arminia Bielefeld,FC Schalke 04,Away Win,Draw,False
+2025-10-05 15:30:00,VfB Stuttgart,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-10-05 17:30:00,Hamburger SV,1. FSV Mainz 05,Home Win,Away Win,False
+2025-10-05 19:30:00,Borussia Mönchengladbach,SC Freiburg,Draw,Away Win,False
+2025-10-17 18:30:00,Fortuna Düsseldorf,Eintracht Braunschweig,Away Win,Home Win,False
+2025-10-17 18:30:00,Hannover 96,FC Schalke 04,Away Win,Home Win,False
+2025-10-17 20:30:00,1. FC Union Berlin,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-10-18 13:00:00,Preußen Münster,Dynamo Dresden,Draw,Home Win,False
+2025-10-18 13:00:00,SC Paderborn 07,DSC Arminia Bielefeld,Home Win,Home Win,True
+2025-10-18 13:00:00,Karlsruher SC,1. FC Kaiserslautern,Away Win,Home Win,False
+2025-10-18 15:30:00,1. FSV Mainz 05,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-10-18 15:30:00,RB Leipzig,Hamburger SV,Home Win,Home Win,True
+2025-10-18 15:30:00,VfL Wolfsburg,VfB Stuttgart,Away Win,Away Win,True
+2025-10-18 15:30:00,1. FC Heidenheim 1846,SV Werder Bremen,Draw,Away Win,False
+2025-10-18 15:30:00,1. FC Köln,FC Augsburg,Draw,Home Win,False
+2025-10-18 18:30:00,FC Bayern München,Borussia Dortmund,Home Win,Home Win,True
+2025-10-18 20:30:00,VfL Bochum,Hertha BSC,Home Win,Draw,False
+2025-10-19 13:30:00,SV Darmstadt 98,1. FC Magdeburg,Draw,Home Win,False
+2025-10-19 13:30:00,SV 07 Elversberg,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-10-19 13:30:00,1. FC Nürnberg,Holstein Kiel,Draw,Away Win,False
+2025-10-19 15:30:00,SC Freiburg,Eintracht Frankfurt,Draw,Away Win,False
+2025-10-19 17:30:00,FC St. Pauli,TSG Hoffenheim,Away Win,Away Win,True
+2025-10-24 18:30:00,SpVgg Greuther Fürth,Karlsruher SC,Away Win,Away Win,True
+2025-10-24 18:30:00,FC Schalke 04,SV Darmstadt 98,Home Win,Draw,False
+2025-10-24 20:30:00,SV Werder Bremen,1. FC Union Berlin,Home Win,Home Win,True
+2025-10-25 13:00:00,Dynamo Dresden,SC Paderborn 07,Away Win,Away Win,True
+2025-10-25 13:00:00,DSC Arminia Bielefeld,SV 07 Elversberg,Home Win,Away Win,False
+2025-10-25 13:00:00,Holstein Kiel,VfL Bochum,Draw,Home Win,False
+2025-10-25 15:30:00,Eintracht Frankfurt,FC St. Pauli,Home Win,Home Win,True
+2025-10-25 15:30:00,Borussia Mönchengladbach,FC Bayern München,Away Win,Away Win,True
+2025-10-25 15:30:00,FC Augsburg,RB Leipzig,Away Win,Away Win,True
+2025-10-25 15:30:00,TSG Hoffenheim,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-10-25 15:30:00,Hamburger SV,VfL Wolfsburg,Away Win,Draw,False
+2025-10-25 18:30:00,Borussia Dortmund,1. FC Köln,Home Win,Home Win,True
+2025-10-25 20:30:00,Hertha BSC,Fortuna Düsseldorf,Home Win,Away Win,False
+2025-10-26 13:30:00,1. FC Magdeburg,Preußen Münster,Home Win,Draw,False
+2025-10-26 13:30:00,1. FC Kaiserslautern,1. FC Nürnberg,Draw,Home Win,False
+2025-10-26 13:30:00,Eintracht Braunschweig,Hannover 96,Away Win,Away Win,True
+2025-10-26 15:30:00,Bayer 04 Leverkusen,SC Freiburg,Home Win,Home Win,True
+2025-10-26 17:30:00,VfB Stuttgart,1. FSV Mainz 05,Home Win,Home Win,True
+2025-10-31 18:30:00,SV 07 Elversberg,Hannover 96,Draw,Home Win,False
+2025-10-31 18:30:00,Preußen Münster,Holstein Kiel,Home Win,Away Win,False
+2025-10-31 20:30:00,FC Augsburg,Borussia Dortmund,Away Win,Away Win,True
+2025-11-01 13:00:00,Hertha BSC,Dynamo Dresden,Home Win,Home Win,True
+2025-11-01 13:00:00,1. FC Nürnberg,Eintracht Braunschweig,Home Win,Draw,False
+2025-11-01 13:00:00,Karlsruher SC,FC Schalke 04,Home Win,Home Win,True
+2025-11-01 15:30:00,1. FSV Mainz 05,SV Werder Bremen,Draw,Away Win,False
+2025-11-01 15:30:00,RB Leipzig,VfB Stuttgart,Home Win,Home Win,True
+2025-11-01 15:30:00,1. FC Union Berlin,SC Freiburg,Draw,Away Win,False
+2025-11-01 15:30:00,FC St. Pauli,Borussia Mönchengladbach,Away Win,Draw,False
+2025-11-01 15:30:00,1. FC Heidenheim 1846,Eintracht Frankfurt,Draw,Away Win,False
+2025-11-01 18:30:00,FC Bayern München,Bayer 04 Leverkusen,Home Win,Home Win,True
+2025-11-01 20:30:00,SV Darmstadt 98,DSC Arminia Bielefeld,Draw,Home Win,False
+2025-11-02 13:30:00,Fortuna Düsseldorf,1. FC Kaiserslautern,Draw,Draw,True
+2025-11-02 13:30:00,VfL Bochum,1. FC Magdeburg,Home Win,Draw,False
+2025-11-02 13:30:00,SC Paderborn 07,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-11-02 15:30:00,1. FC Köln,Hamburger SV,Home Win,Home Win,True
+2025-11-02 17:30:00,VfL Wolfsburg,TSG Hoffenheim,Away Win,Home Win,False
+2025-11-07 18:30:00,SpVgg Greuther Fürth,Preußen Münster,Home Win,Draw,False
+2025-11-07 18:30:00,Dynamo Dresden,1. FC Nürnberg,Away Win,Away Win,True
+2025-11-07 20:30:00,SV Werder Bremen,VfL Wolfsburg,Home Win,Home Win,True
+2025-11-08 13:00:00,DSC Arminia Bielefeld,Karlsruher SC,Home Win,Away Win,False
+2025-11-08 13:00:00,FC Schalke 04,SV 07 Elversberg,Home Win,Away Win,False
+2025-11-08 13:00:00,Hannover 96,SV Darmstadt 98,Away Win,Home Win,False
+2025-11-08 15:30:00,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Home Win,Home Win,True
+2025-11-08 15:30:00,1. FC Union Berlin,FC Bayern München,Draw,Away Win,False
+2025-11-08 15:30:00,TSG Hoffenheim,RB Leipzig,Home Win,Away Win,False
+2025-11-08 15:30:00,Hamburger SV,Borussia Dortmund,Draw,Away Win,False
+2025-11-08 18:30:00,Borussia Mönchengladbach,1. FC Köln,Home Win,Away Win,False
+2025-11-08 20:30:00,1. FC Kaiserslautern,Hertha BSC,Away Win,Home Win,False
+2025-11-09 13:30:00,Eintracht Braunschweig,VfL Bochum,Away Win,Away Win,True
+2025-11-09 13:30:00,1. FC Magdeburg,SC Paderborn 07,Away Win,Away Win,True
+2025-11-09 13:30:00,Holstein Kiel,Fortuna Düsseldorf,Home Win,Draw,False
+2025-11-09 15:30:00,SC Freiburg,FC St. Pauli,Home Win,Home Win,True
+2025-11-09 17:30:00,VfB Stuttgart,FC Augsburg,Home Win,Home Win,True
+2025-11-09 19:30:00,Eintracht Frankfurt,1. FSV Mainz 05,Home Win,Home Win,True
+2025-11-21 18:30:00,VfL Bochum,Dynamo Dresden,Away Win,Home Win,False
+2025-11-21 18:30:00,Hertha BSC,Eintracht Braunschweig,Home Win,Home Win,True
+2025-11-21 20:30:00,1. FSV Mainz 05,TSG Hoffenheim,Draw,Away Win,False
+2025-11-22 13:00:00,Preußen Münster,FC Schalke 04,Draw,Away Win,False
+2025-11-22 13:00:00,Fortuna Düsseldorf,1. FC Magdeburg,Home Win,Home Win,True
+2025-11-22 13:00:00,SC Paderborn 07,Hannover 96,Away Win,Home Win,False
+2025-11-22 15:30:00,FC Bayern München,SC Freiburg,Home Win,Home Win,True
+2025-11-22 15:30:00,Borussia Dortmund,VfB Stuttgart,Draw,Home Win,False
+2025-11-22 15:30:00,VfL Wolfsburg,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-11-22 15:30:00,FC Augsburg,Hamburger SV,Home Win,Home Win,True
+2025-11-22 15:30:00,1. FC Heidenheim 1846,Borussia Mönchengladbach,Away Win,Away Win,True
+2025-11-22 18:30:00,1. FC Köln,Eintracht Frankfurt,Away Win,Away Win,True
+2025-11-22 20:30:00,SV Darmstadt 98,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-11-23 13:30:00,1. FC Nürnberg,DSC Arminia Bielefeld,Home Win,Draw,False
+2025-11-23 13:30:00,1. FC Kaiserslautern,Holstein Kiel,Home Win,Draw,False
+2025-11-23 13:30:00,Karlsruher SC,SV 07 Elversberg,Away Win,Away Win,True
+2025-11-23 15:30:00,RB Leipzig,SV Werder Bremen,Home Win,Home Win,True
+2025-11-23 17:30:00,FC St. Pauli,1. FC Union Berlin,Away Win,Away Win,True
+2025-11-28 18:30:00,Hannover 96,Karlsruher SC,Home Win,Home Win,True
+2025-11-28 18:30:00,FC Schalke 04,SC Paderborn 07,Home Win,Away Win,False
+2025-11-28 20:30:00,Borussia Mönchengladbach,RB Leipzig,Draw,Away Win,False
+2025-11-29 13:00:00,Eintracht Braunschweig,1. FC Kaiserslautern,Home Win,Away Win,False
+2025-11-29 13:00:00,SpVgg Greuther Fürth,VfL Bochum,Away Win,Away Win,True
+2025-11-29 13:00:00,Holstein Kiel,Hertha BSC,Away Win,Draw,False
+2025-11-29 15:30:00,FC Bayern München,FC St. Pauli,Home Win,Home Win,True
+2025-11-29 15:30:00,SV Werder Bremen,1. FC Köln,Draw,Home Win,False
+2025-11-29 15:30:00,1. FC Union Berlin,1. FC Heidenheim 1846,Away Win,Home Win,False
+2025-11-29 15:30:00,TSG Hoffenheim,FC Augsburg,Home Win,Home Win,True
+2025-11-29 18:30:00,Bayer 04 Leverkusen,Borussia Dortmund,Away Win,Home Win,False
+2025-11-29 20:30:00,1. FC Magdeburg,1. FC Nürnberg,Home Win,Away Win,False
+2025-11-30 13:30:00,Dynamo Dresden,Fortuna Düsseldorf,Home Win,Away Win,False
+2025-11-30 13:30:00,DSC Arminia Bielefeld,Preußen Münster,Away Win,Draw,False
+2025-11-30 13:30:00,SV 07 Elversberg,SV Darmstadt 98,Draw,Home Win,False
+2025-11-30 15:30:00,Hamburger SV,VfB Stuttgart,Home Win,Away Win,False
+2025-11-30 17:30:00,Eintracht Frankfurt,VfL Wolfsburg,Draw,Home Win,False
+2025-11-30 19:30:00,SC Freiburg,1. FSV Mainz 05,Home Win,Home Win,True
+2025-12-05 18:30:00,Fortuna Düsseldorf,FC Schalke 04,Away Win,Away Win,True
+2025-12-05 18:30:00,Preußen Münster,Hannover 96,Draw,Away Win,False
+2025-12-05 20:30:00,1. FSV Mainz 05,Borussia Mönchengladbach,Away Win,Home Win,False
+2025-12-06 13:00:00,1. FC Kaiserslautern,Dynamo Dresden,Home Win,Home Win,True
+2025-12-06 13:00:00,SC Paderborn 07,SV 07 Elversberg,Away Win,Draw,False
+2025-12-06 13:00:00,VfL Bochum,DSC Arminia Bielefeld,Home Win,Home Win,True
+2025-12-06 15:30:00,VfB Stuttgart,FC Bayern München,Away Win,Away Win,True
+2025-12-06 15:30:00,VfL Wolfsburg,1. FC Union Berlin,Home Win,Away Win,False
+2025-12-06 15:30:00,FC Augsburg,Bayer 04 Leverkusen,Home Win,Away Win,False
+2025-12-06 15:30:00,1. FC Heidenheim 1846,SC Freiburg,Home Win,Away Win,False
+2025-12-06 15:30:00,1. FC Köln,FC St. Pauli,Draw,Home Win,False
+2025-12-06 18:30:00,RB Leipzig,Eintracht Frankfurt,Home Win,Home Win,True
+2025-12-06 20:30:00,SV Darmstadt 98,Karlsruher SC,Home Win,Draw,False
+2025-12-07 13:30:00,Eintracht Braunschweig,Holstein Kiel,Draw,Away Win,False
+2025-12-07 13:30:00,1. FC Nürnberg,SpVgg Greuther Fürth,Draw,Draw,True
+2025-12-07 13:30:00,Hertha BSC,1. FC Magdeburg,Away Win,Home Win,False
+2025-12-07 15:30:00,Hamburger SV,SV Werder Bremen,Home Win,Away Win,False
+2025-12-07 17:30:00,Borussia Dortmund,TSG Hoffenheim,Home Win,Home Win,True
+2025-12-12 18:30:00,SpVgg Greuther Fürth,Hertha BSC,Draw,Away Win,False
+2025-12-12 18:30:00,Dynamo Dresden,Eintracht Braunschweig,Away Win,Draw,False
+2025-12-12 20:30:00,1. FC Union Berlin,RB Leipzig,Home Win,Away Win,False
+2025-12-13 13:00:00,DSC Arminia Bielefeld,1. FC Kaiserslautern,Draw,Away Win,False
+2025-12-13 13:00:00,1. FC Magdeburg,Holstein Kiel,Draw,Away Win,False
+2025-12-13 13:00:00,Karlsruher SC,SC Paderborn 07,Away Win,Away Win,True
+2025-12-13 15:30:00,Eintracht Frankfurt,FC Augsburg,Home Win,Home Win,True
+2025-12-13 15:30:00,Borussia Mönchengladbach,VfL Wolfsburg,Away Win,Home Win,False
+2025-12-13 15:30:00,FC St. Pauli,1. FC Heidenheim 1846,Home Win,Draw,False
+2025-12-13 15:30:00,TSG Hoffenheim,Hamburger SV,Home Win,Home Win,True
+2025-12-13 18:30:00,Bayer 04 Leverkusen,1. FC Köln,Home Win,Home Win,True
+2025-12-13 20:30:00,Hannover 96,VfL Bochum,Draw,Home Win,False
+2025-12-14 13:30:00,SV 07 Elversberg,Fortuna Düsseldorf,Home Win,Home Win,True
+2025-12-14 13:30:00,SV Darmstadt 98,Preußen Münster,Home Win,Home Win,True
+2025-12-14 13:30:00,FC Schalke 04,1. FC Nürnberg,Home Win,Home Win,True
+2025-12-14 15:30:00,SC Freiburg,Borussia Dortmund,Draw,Away Win,False
+2025-12-14 17:30:00,FC Bayern München,1. FSV Mainz 05,Draw,Home Win,False
+2025-12-14 19:30:00,SV Werder Bremen,VfB Stuttgart,Away Win,Away Win,True
+2025-12-19 18:30:00,SC Paderborn 07,SV Darmstadt 98,Draw,Home Win,False
+2025-12-19 18:30:00,Hertha BSC,DSC Arminia Bielefeld,Draw,Home Win,False
+2025-12-19 20:30:00,Borussia Dortmund,Borussia Mönchengladbach,Home Win,Home Win,True
+2025-12-20 13:00:00,VfL Bochum,Karlsruher SC,Draw,Draw,True
+2025-12-20 13:00:00,Fortuna Düsseldorf,SpVgg Greuther Fürth,Home Win,Home Win,True
+2025-12-20 13:00:00,1. FC Kaiserslautern,1. FC Magdeburg,Away Win,Home Win,False
+2025-12-20 15:30:00,VfB Stuttgart,TSG Hoffenheim,Draw,Home Win,False
+2025-12-20 15:30:00,VfL Wolfsburg,SC Freiburg,Away Win,Away Win,True
+2025-12-20 15:30:00,FC Augsburg,SV Werder Bremen,Draw,Away Win,False
+2025-12-20 15:30:00,1. FC Köln,1. FC Union Berlin,Away Win,Away Win,True
+2025-12-20 15:30:00,Hamburger SV,Eintracht Frankfurt,Draw,Away Win,False
+2025-12-20 18:30:00,RB Leipzig,Bayer 04 Leverkusen,Away Win,Away Win,True
+2025-12-20 20:30:00,Holstein Kiel,Dynamo Dresden,Home Win,Home Win,True
+2025-12-21 13:30:00,1. FC Nürnberg,Hannover 96,Home Win,Away Win,False
+2025-12-21 13:30:00,Preußen Münster,SV 07 Elversberg,Draw,Away Win,False
+2025-12-21 13:30:00,Eintracht Braunschweig,FC Schalke 04,Home Win,Away Win,False
+2025-12-21 15:30:00,1. FSV Mainz 05,FC St. Pauli,Draw,Home Win,False
+2025-12-21 17:30:00,1. FC Heidenheim 1846,FC Bayern München,Away Win,Away Win,True
+2026-01-09 20:30:00,Eintracht Frankfurt,Borussia Dortmund,Draw,Away Win,False
+2026-01-10 15:30:00,SC Freiburg,Hamburger SV,Home Win,Home Win,True
+2026-01-10 15:30:00,1. FC Union Berlin,1. FSV Mainz 05,Draw,Home Win,False
+2026-01-10 15:30:00,1. FC Heidenheim 1846,1. FC Köln,Draw,Away Win,False
+2026-01-10 18:30:00,Bayer 04 Leverkusen,VfB Stuttgart,Away Win,Home Win,False
+2026-01-11 15:30:00,Borussia Mönchengladbach,FC Augsburg,Home Win,Home Win,True
+2026-01-11 17:30:00,FC Bayern München,VfL Wolfsburg,Home Win,Home Win,True
+2026-01-13 18:30:00,VfB Stuttgart,Eintracht Frankfurt,Home Win,Home Win,True
+2026-01-13 20:30:00,Borussia Dortmund,SV Werder Bremen,Home Win,Home Win,True
+2026-01-13 20:30:00,1. FSV Mainz 05,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-01-14 18:30:00,VfL Wolfsburg,FC St. Pauli,Home Win,Home Win,True
+2026-01-14 20:30:00,RB Leipzig,SC Freiburg,Home Win,Home Win,True
+2026-01-14 20:30:00,TSG Hoffenheim,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-01-14 20:30:00,1. FC Köln,FC Bayern München,Away Win,Away Win,True
+2026-01-15 20:30:00,FC Augsburg,1. FC Union Berlin,Draw,Away Win,False
+2026-01-16 18:30:00,Fortuna Düsseldorf,DSC Arminia Bielefeld,Home Win,Home Win,True
+2026-01-16 18:30:00,Eintracht Braunschweig,1. FC Magdeburg,Away Win,Draw,False
+2026-01-16 20:30:00,SV Werder Bremen,Eintracht Frankfurt,Draw,Away Win,False
+2026-01-17 13:00:00,Preußen Münster,Karlsruher SC,Away Win,Away Win,True
+2026-01-17 13:00:00,Dynamo Dresden,SpVgg Greuther Fürth,Home Win,Away Win,False
+2026-01-17 13:00:00,1. FC Nürnberg,SV 07 Elversberg,Home Win,Away Win,False
+2026-01-17 15:30:00,TSG Hoffenheim,Bayer 04 Leverkusen,Home Win,Away Win,False
+2026-01-17 15:30:00,1. FC Köln,1. FSV Mainz 05,Home Win,Away Win,False
+2026-01-17 15:30:00,Borussia Dortmund,FC St. Pauli,Home Win,Home Win,True
+2026-01-17 15:30:00,Hamburger SV,Borussia Mönchengladbach,Draw,Away Win,False
+2026-01-17 15:30:00,VfL Wolfsburg,1. FC Heidenheim 1846,Draw,Home Win,False
+2026-01-17 18:30:00,RB Leipzig,FC Bayern München,Away Win,Away Win,True
+2026-01-17 20:30:00,Hertha BSC,FC Schalke 04,Draw,Away Win,False
+2026-01-18 13:30:00,Holstein Kiel,SC Paderborn 07,Home Win,Away Win,False
+2026-01-18 13:30:00,VfL Bochum,SV Darmstadt 98,Draw,Away Win,False
+2026-01-18 13:30:00,1. FC Kaiserslautern,Hannover 96,Home Win,Away Win,False
+2026-01-18 15:30:00,VfB Stuttgart,1. FC Union Berlin,Draw,Home Win,False
+2026-01-18 17:30:00,FC Augsburg,SC Freiburg,Draw,Away Win,False
+2026-01-23 18:30:00,SV Darmstadt 98,1. FC Nürnberg,Home Win,Home Win,True
+2026-01-23 18:30:00,DSC Arminia Bielefeld,Holstein Kiel,Draw,Away Win,False
+2026-01-23 20:30:00,FC St. Pauli,Hamburger SV,Draw,Away Win,False
+2026-01-24 13:00:00,Karlsruher SC,Hertha BSC,Draw,Draw,True
+2026-01-24 13:00:00,Hannover 96,Fortuna Düsseldorf,Home Win,Home Win,True
+2026-01-24 13:00:00,SpVgg Greuther Fürth,Eintracht Braunschweig,Draw,Draw,True
+2026-01-24 15:30:00,FC Bayern München,FC Augsburg,Away Win,Home Win,False
+2026-01-24 15:30:00,Bayer 04 Leverkusen,SV Werder Bremen,Home Win,Home Win,True
+2026-01-24 15:30:00,Eintracht Frankfurt,TSG Hoffenheim,Away Win,Home Win,False
+2026-01-24 15:30:00,1. FSV Mainz 05,VfL Wolfsburg,Home Win,Home Win,True
+2026-01-24 15:30:00,1. FC Heidenheim 1846,RB Leipzig,Away Win,Away Win,True
+2026-01-24 18:30:00,1. FC Union Berlin,Borussia Dortmund,Away Win,Away Win,True
+2026-01-24 20:30:00,1. FC Magdeburg,Dynamo Dresden,Away Win,Home Win,False
+2026-01-25 13:30:00,SV 07 Elversberg,VfL Bochum,Draw,Home Win,False
+2026-01-25 13:30:00,SC Paderborn 07,Preußen Münster,Home Win,Home Win,True
+2026-01-25 13:30:00,FC Schalke 04,1. FC Kaiserslautern,Draw,Home Win,False
+2026-01-25 15:30:00,Borussia Mönchengladbach,VfB Stuttgart,Away Win,Away Win,True
+2026-01-25 17:30:00,SC Freiburg,1. FC Köln,Home Win,Home Win,True
+2026-01-27 20:30:00,SV Werder Bremen,TSG Hoffenheim,Away Win,Away Win,True
+2026-01-27 20:30:00,FC St. Pauli,RB Leipzig,Draw,Away Win,False
+2026-01-30 18:30:00,1. FC Magdeburg,Hannover 96,Away Win,Away Win,True
+2026-01-30 18:30:00,1. FC Nürnberg,Preußen Münster,Draw,Draw,True
+2026-01-30 20:30:00,1. FC Köln,VfL Wolfsburg,Home Win,Away Win,False
+2026-01-31 13:00:00,Holstein Kiel,SpVgg Greuther Fürth,Away Win,Home Win,False
+2026-01-31 13:00:00,VfL Bochum,FC Schalke 04,Home Win,Away Win,False
+2026-01-31 13:00:00,Eintracht Braunschweig,Karlsruher SC,Home Win,Away Win,False
+2026-01-31 15:30:00,TSG Hoffenheim,1. FC Union Berlin,Home Win,Home Win,True
+2026-01-31 15:30:00,SV Werder Bremen,Borussia Mönchengladbach,Draw,Home Win,False
+2026-01-31 15:30:00,FC Augsburg,FC St. Pauli,Home Win,Home Win,True
+2026-01-31 15:30:00,RB Leipzig,1. FSV Mainz 05,Away Win,Home Win,False
+2026-01-31 15:30:00,Eintracht Frankfurt,Bayer 04 Leverkusen,Away Win,Away Win,True
+2026-01-31 18:30:00,Hamburger SV,FC Bayern München,Draw,Away Win,False
+2026-01-31 20:30:00,1. FC Kaiserslautern,SV 07 Elversberg,Away Win,Away Win,True
+2026-02-01 13:30:00,Fortuna Düsseldorf,SC Paderborn 07,Home Win,Away Win,False
+2026-02-01 13:30:00,Hertha BSC,SV Darmstadt 98,Draw,Away Win,False
+2026-02-01 13:30:00,Dynamo Dresden,DSC Arminia Bielefeld,Draw,Draw,True
+2026-02-01 15:30:00,VfB Stuttgart,SC Freiburg,Home Win,Home Win,True
+2026-02-01 17:30:00,Borussia Dortmund,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-02-06 18:30:00,SpVgg Greuther Fürth,1. FC Magdeburg,Away Win,Draw,False
+2026-02-06 18:30:00,Preußen Münster,VfL Bochum,Draw,Away Win,False
+2026-02-06 20:30:00,1. FC Union Berlin,Eintracht Frankfurt,Draw,Away Win,False
+2026-02-07 13:00:00,SV 07 Elversberg,Hertha BSC,Away Win,Home Win,False
+2026-02-07 13:00:00,SC Paderborn 07,1. FC Nürnberg,Home Win,Home Win,True
+2026-02-07 13:00:00,FC Schalke 04,Dynamo Dresden,Draw,Home Win,False
+2026-02-07 15:30:00,1. FC Heidenheim 1846,Hamburger SV,Away Win,Away Win,True
+2026-02-07 15:30:00,FC St. Pauli,VfB Stuttgart,Home Win,Away Win,False
+2026-02-07 15:30:00,VfL Wolfsburg,Borussia Dortmund,Away Win,Away Win,True
+2026-02-07 15:30:00,1. FSV Mainz 05,FC Augsburg,Home Win,Home Win,True
+2026-02-07 15:30:00,SC Freiburg,SV Werder Bremen,Home Win,Home Win,True
+2026-02-07 18:30:00,Borussia Mönchengladbach,Bayer 04 Leverkusen,Draw,Away Win,False
+2026-02-07 20:30:00,SV Darmstadt 98,1. FC Kaiserslautern,Home Win,Home Win,True
+2026-02-08 13:30:00,Karlsruher SC,Fortuna Düsseldorf,Draw,Draw,True
+2026-02-08 13:30:00,Hannover 96,Holstein Kiel,Home Win,Home Win,True
+2026-02-08 13:30:00,DSC Arminia Bielefeld,Eintracht Braunschweig,Home Win,Draw,False
+2026-02-08 15:30:00,1. FC Köln,RB Leipzig,Away Win,Away Win,True
+2026-02-08 17:30:00,FC Bayern München,TSG Hoffenheim,Home Win,Home Win,True
+2026-02-13 18:30:00,Fortuna Düsseldorf,Preußen Münster,Draw,Home Win,False
+2026-02-13 18:30:00,1. FC Nürnberg,Karlsruher SC,Home Win,Away Win,False
+2026-02-13 20:30:00,Borussia Dortmund,1. FSV Mainz 05,Home Win,Home Win,True
+2026-02-14 13:00:00,1. FC Kaiserslautern,SpVgg Greuther Fürth,Home Win,Home Win,True
+2026-02-14 13:00:00,Hertha BSC,Hannover 96,Away Win,Away Win,True
+2026-02-14 13:00:00,Eintracht Braunschweig,SV Darmstadt 98,Draw,Away Win,False
+2026-02-14 15:30:00,TSG Hoffenheim,SC Freiburg,Home Win,Home Win,True
+2026-02-14 15:30:00,SV Werder Bremen,FC Bayern München,Away Win,Away Win,True
+2026-02-14 15:30:00,Hamburger SV,1. FC Union Berlin,Home Win,Away Win,False
+2026-02-14 15:30:00,Bayer 04 Leverkusen,FC St. Pauli,Home Win,Home Win,True
+2026-02-14 15:30:00,Eintracht Frankfurt,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-02-14 18:30:00,VfB Stuttgart,1. FC Köln,Home Win,Home Win,True
+2026-02-14 20:30:00,Dynamo Dresden,SV 07 Elversberg,Away Win,Away Win,True
+2026-02-15 13:30:00,Holstein Kiel,FC Schalke 04,Away Win,Away Win,True
+2026-02-15 13:30:00,VfL Bochum,SC Paderborn 07,Draw,Away Win,False
+2026-02-15 13:30:00,1. FC Magdeburg,DSC Arminia Bielefeld,Away Win,Draw,False
+2026-02-15 15:30:00,FC Augsburg,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-02-15 17:30:00,RB Leipzig,VfL Wolfsburg,Draw,Home Win,False
+2026-02-20 18:30:00,VfL Bochum,1. FC Nürnberg,Draw,Home Win,False
+2026-02-20 18:30:00,SpVgg Greuther Fürth,DSC Arminia Bielefeld,Home Win,Away Win,False
+2026-02-20 20:30:00,1. FSV Mainz 05,Hamburger SV,Draw,Home Win,False
+2026-02-21 13:00:00,SV 07 Elversberg,Eintracht Braunschweig,Home Win,Home Win,True
+2026-02-21 13:00:00,Karlsruher SC,Holstein Kiel,Home Win,Draw,False
+2026-02-21 13:00:00,SV Darmstadt 98,Fortuna Düsseldorf,Home Win,Home Win,True
+2026-02-21 15:30:00,1. FC Köln,TSG Hoffenheim,Draw,Away Win,False
+2026-02-21 15:30:00,1. FC Union Berlin,Bayer 04 Leverkusen,Home Win,Away Win,False
+2026-02-21 15:30:00,VfL Wolfsburg,FC Augsburg,Away Win,Away Win,True
+2026-02-21 15:30:00,FC Bayern München,Eintracht Frankfurt,Home Win,Home Win,True
+2026-02-21 18:30:00,RB Leipzig,Borussia Dortmund,Draw,Away Win,False
+2026-02-21 20:30:00,FC Schalke 04,1. FC Magdeburg,Home Win,Home Win,True
+2026-02-22 13:30:00,SC Paderborn 07,Hertha BSC,Home Win,Home Win,True
+2026-02-22 13:30:00,Hannover 96,Dynamo Dresden,Draw,Home Win,False
+2026-02-22 13:30:00,Preußen Münster,1. FC Kaiserslautern,Away Win,Away Win,True
+2026-02-22 15:30:00,SC Freiburg,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-02-22 17:30:00,FC St. Pauli,SV Werder Bremen,Home Win,Away Win,False
+2026-02-22 19:30:00,1. FC Heidenheim 1846,VfB Stuttgart,Draw,Away Win,False
+2026-02-27 18:30:00,Fortuna Düsseldorf,VfL Bochum,Home Win,Draw,False
+2026-02-27 18:30:00,Dynamo Dresden,SV Darmstadt 98,Home Win,Away Win,False
+2026-02-27 20:30:00,FC Augsburg,1. FC Köln,Home Win,Home Win,True
+2026-02-28 13:00:00,Holstein Kiel,SV 07 Elversberg,Draw,Away Win,False
+2026-02-28 13:00:00,1. FC Kaiserslautern,SC Paderborn 07,Away Win,Away Win,True
+2026-02-28 13:00:00,DSC Arminia Bielefeld,Hannover 96,Away Win,Away Win,True
+2026-02-28 15:30:00,Borussia Mönchengladbach,1. FC Union Berlin,Home Win,Away Win,False
+2026-02-28 15:30:00,TSG Hoffenheim,FC St. Pauli,Away Win,Home Win,False
+2026-02-28 15:30:00,Bayer 04 Leverkusen,1. FSV Mainz 05,Draw,Home Win,False
+2026-02-28 15:30:00,SV Werder Bremen,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-02-28 18:30:00,Borussia Dortmund,FC Bayern München,Away Win,Away Win,True
+2026-02-28 20:30:00,SpVgg Greuther Fürth,FC Schalke 04,Draw,Away Win,False
+2026-03-01 13:30:00,1. FC Magdeburg,Karlsruher SC,Away Win,Away Win,True
+2026-03-01 13:30:00,Hertha BSC,1. FC Nürnberg,Home Win,Draw,False
+2026-03-01 13:30:00,Eintracht Braunschweig,Preußen Münster,Away Win,Draw,False
+2026-03-01 15:30:00,VfB Stuttgart,VfL Wolfsburg,Home Win,Home Win,True
+2026-03-01 17:30:00,Eintracht Frankfurt,SC Freiburg,Home Win,Home Win,True
+2026-03-01 19:30:00,Hamburger SV,RB Leipzig,Away Win,Away Win,True
+2026-03-04 20:30:00,Hamburger SV,Bayer 04 Leverkusen,Away Win,Away Win,True
+2026-03-06 18:30:00,SV 07 Elversberg,1. FC Magdeburg,Home Win,Home Win,True
+2026-03-06 18:30:00,FC Schalke 04,DSC Arminia Bielefeld,Home Win,Home Win,True
+2026-03-06 20:30:00,FC Bayern München,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-03-07 13:00:00,SC Paderborn 07,Eintracht Braunschweig,Draw,Home Win,False
+2026-03-07 13:00:00,1. FC Nürnberg,Fortuna Düsseldorf,Away Win,Draw,False
+2026-03-07 13:00:00,SV Darmstadt 98,Holstein Kiel,Home Win,Home Win,True
+2026-03-07 15:30:00,1. FC Heidenheim 1846,TSG Hoffenheim,Away Win,Away Win,True
+2026-03-07 15:30:00,VfL Wolfsburg,Hamburger SV,Away Win,Away Win,True
+2026-03-07 15:30:00,RB Leipzig,FC Augsburg,Home Win,Home Win,True
+2026-03-07 15:30:00,SC Freiburg,Bayer 04 Leverkusen,Draw,Away Win,False
+2026-03-07 15:30:00,1. FSV Mainz 05,VfB Stuttgart,Draw,Away Win,False
+2026-03-07 18:30:00,1. FC Köln,Borussia Dortmund,Away Win,Away Win,True
+2026-03-07 20:30:00,VfL Bochum,1. FC Kaiserslautern,Home Win,Draw,False
+2026-03-08 13:30:00,Karlsruher SC,Dynamo Dresden,Draw,Home Win,False
+2026-03-08 13:30:00,Hannover 96,SpVgg Greuther Fürth,Away Win,Home Win,False
+2026-03-08 13:30:00,Preußen Münster,Hertha BSC,Away Win,Away Win,True
+2026-03-08 15:30:00,FC St. Pauli,Eintracht Frankfurt,Draw,Away Win,False
+2026-03-08 17:30:00,1. FC Union Berlin,SV Werder Bremen,Away Win,Home Win,False
+2026-03-13 18:30:00,SpVgg Greuther Fürth,SV 07 Elversberg,Home Win,Away Win,False
+2026-03-13 18:30:00,1. FC Magdeburg,SV Darmstadt 98,Draw,Away Win,False
+2026-03-13 20:30:00,Borussia Mönchengladbach,FC St. Pauli,Home Win,Home Win,True
+2026-03-14 13:00:00,Holstein Kiel,1. FC Nürnberg,Away Win,Draw,False
+2026-03-14 13:00:00,Eintracht Braunschweig,Fortuna Düsseldorf,Home Win,Away Win,False
+2026-03-14 13:00:00,DSC Arminia Bielefeld,SC Paderborn 07,Draw,Away Win,False
+2026-03-14 15:30:00,Bayer 04 Leverkusen,FC Bayern München,Draw,Away Win,False
+2026-03-14 15:30:00,Eintracht Frankfurt,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-03-14 15:30:00,Borussia Dortmund,FC Augsburg,Home Win,Home Win,True
+2026-03-14 15:30:00,TSG Hoffenheim,VfL Wolfsburg,Draw,Home Win,False
+2026-03-14 18:30:00,Hamburger SV,1. FC Köln,Draw,Home Win,False
+2026-03-14 20:30:00,Hertha BSC,VfL Bochum,Draw,Draw,True
+2026-03-15 13:30:00,1. FC Kaiserslautern,Karlsruher SC,Home Win,Draw,False
+2026-03-15 13:30:00,FC Schalke 04,Hannover 96,Draw,Draw,True
+2026-03-15 13:30:00,Dynamo Dresden,Preußen Münster,Home Win,Draw,False
+2026-03-15 15:30:00,SV Werder Bremen,1. FSV Mainz 05,Away Win,Away Win,True
+2026-03-15 17:30:00,SC Freiburg,1. FC Union Berlin,Away Win,Home Win,False
+2026-03-15 19:30:00,VfB Stuttgart,RB Leipzig,Home Win,Home Win,True
+2026-03-20 18:30:00,Hannover 96,Eintracht Braunschweig,Home Win,Home Win,True
+2026-03-20 18:30:00,Karlsruher SC,SpVgg Greuther Fürth,Home Win,Home Win,True
+2026-03-20 20:30:00,RB Leipzig,TSG Hoffenheim,Home Win,Home Win,True
+2026-03-21 13:00:00,SV 07 Elversberg,DSC Arminia Bielefeld,Home Win,Home Win,True
+2026-03-21 13:00:00,SC Paderborn 07,Dynamo Dresden,Home Win,Home Win,True
+2026-03-21 13:00:00,1. FC Nürnberg,1. FC Kaiserslautern,Home Win,Draw,False
+2026-03-21 15:30:00,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Draw,Away Win,False
+2026-03-21 15:30:00,FC Bayern München,1. FC Union Berlin,Home Win,Home Win,True
+2026-03-21 15:30:00,VfL Wolfsburg,SV Werder Bremen,Away Win,Away Win,True
+2026-03-21 15:30:00,1. FC Köln,Borussia Mönchengladbach,Draw,Away Win,False
+2026-03-21 18:30:00,Borussia Dortmund,Hamburger SV,Home Win,Home Win,True
+2026-03-21 20:30:00,SV Darmstadt 98,FC Schalke 04,Draw,Draw,True
+2026-03-22 13:30:00,VfL Bochum,Holstein Kiel,Away Win,Home Win,False
+2026-03-22 13:30:00,Fortuna Düsseldorf,Hertha BSC,Away Win,Draw,False
+2026-03-22 13:30:00,Preußen Münster,1. FC Magdeburg,Away Win,Draw,False
+2026-03-22 15:30:00,1. FSV Mainz 05,Eintracht Frankfurt,Home Win,Away Win,False
+2026-03-22 17:30:00,FC St. Pauli,SC Freiburg,Away Win,Away Win,True
+2026-03-22 19:30:00,FC Augsburg,VfB Stuttgart,Away Win,Away Win,True
+2026-04-04 13:00:00,DSC Arminia Bielefeld,SV Darmstadt 98,Home Win,Away Win,False
+2026-04-04 13:00:00,1. FC Kaiserslautern,Fortuna Düsseldorf,Home Win,Draw,False
+2026-04-04 13:00:00,1. FC Magdeburg,VfL Bochum,Home Win,Away Win,False
+2026-04-04 15:30:00,Bayer 04 Leverkusen,VfL Wolfsburg,Home Win,Home Win,True
+2026-04-04 15:30:00,SC Freiburg,FC Bayern München,Away Win,Away Win,True
+2026-04-04 15:30:00,SV Werder Bremen,RB Leipzig,Away Win,Away Win,True
+2026-04-04 15:30:00,Borussia Mönchengladbach,1. FC Heidenheim 1846,Draw,Home Win,False
+2026-04-04 15:30:00,TSG Hoffenheim,1. FSV Mainz 05,Away Win,Home Win,False
+2026-04-04 15:30:00,Hamburger SV,FC Augsburg,Draw,Away Win,False
+2026-04-04 18:30:00,VfB Stuttgart,Borussia Dortmund,Away Win,Away Win,True
+2026-04-04 20:30:00,Dynamo Dresden,Hertha BSC,Away Win,Away Win,True
+2026-04-05 13:30:00,Holstein Kiel,Preußen Münster,Draw,Draw,True
+2026-04-05 13:30:00,Hannover 96,SV 07 Elversberg,Draw,Draw,True
+2026-04-05 13:30:00,SpVgg Greuther Fürth,SC Paderborn 07,Away Win,Away Win,True
+2026-04-05 13:30:00,FC Schalke 04,Karlsruher SC,Home Win,Home Win,True
+2026-04-05 13:30:00,Eintracht Braunschweig,1. FC Nürnberg,Draw,Away Win,False
+2026-04-05 15:30:00,1. FC Union Berlin,FC St. Pauli,Draw,Home Win,False
+2026-04-05 17:30:00,Eintracht Frankfurt,1. FC Köln,Draw,Home Win,False
+2026-04-10 18:30:00,Karlsruher SC,DSC Arminia Bielefeld,Home Win,Home Win,True
+2026-04-10 18:30:00,Fortuna Düsseldorf,Holstein Kiel,Away Win,Draw,False
+2026-04-10 20:30:00,FC Augsburg,TSG Hoffenheim,Draw,Away Win,False
+2026-04-11 13:00:00,1. FC Nürnberg,Dynamo Dresden,Away Win,Home Win,False
+2026-04-11 13:00:00,Hertha BSC,1. FC Kaiserslautern,Away Win,Home Win,False
+2026-04-11 13:00:00,Preußen Münster,SpVgg Greuther Fürth,Draw,Draw,True
+2026-04-11 15:30:00,VfL Wolfsburg,Eintracht Frankfurt,Away Win,Away Win,True
+2026-04-11 15:30:00,Borussia Dortmund,Bayer 04 Leverkusen,Away Win,Home Win,False
+2026-04-11 15:30:00,RB Leipzig,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-04-11 15:30:00,1. FC Heidenheim 1846,1. FC Union Berlin,Home Win,Away Win,False
+2026-04-11 18:30:00,FC St. Pauli,FC Bayern München,Away Win,Away Win,True
+2026-04-11 20:30:00,SV Darmstadt 98,Hannover 96,Away Win,Away Win,True
+2026-04-12 13:30:00,VfL Bochum,Eintracht Braunschweig,Home Win,Home Win,True
+2026-04-12 13:30:00,SV 07 Elversberg,FC Schalke 04,Away Win,Home Win,False
+2026-04-12 13:30:00,SC Paderborn 07,1. FC Magdeburg,Home Win,Home Win,True
+2026-04-12 15:30:00,1. FC Köln,SV Werder Bremen,Home Win,Away Win,False
+2026-04-12 17:30:00,VfB Stuttgart,Hamburger SV,Home Win,Home Win,True
+2026-04-12 19:30:00,1. FSV Mainz 05,SC Freiburg,Away Win,Home Win,False
+2026-04-17 18:30:00,SV 07 Elversberg,Karlsruher SC,Home Win,Home Win,True
+2026-04-17 18:30:00,Holstein Kiel,1. FC Kaiserslautern,Home Win,Away Win,False
+2026-04-17 20:30:00,FC St. Pauli,1. FC Köln,Draw,Away Win,False
+2026-04-18 13:00:00,1. FC Magdeburg,Fortuna Düsseldorf,Home Win,Draw,False
+2026-04-18 13:00:00,DSC Arminia Bielefeld,1. FC Nürnberg,Draw,Away Win,False
+2026-04-18 13:00:00,Dynamo Dresden,VfL Bochum,Home Win,Away Win,False
+2026-04-18 15:30:00,TSG Hoffenheim,Borussia Dortmund,Home Win,Away Win,False
+2026-04-18 15:30:00,Bayer 04 Leverkusen,FC Augsburg,Away Win,Home Win,False
+2026-04-18 15:30:00,SV Werder Bremen,Hamburger SV,Home Win,Home Win,True
+2026-04-18 15:30:00,1. FC Union Berlin,VfL Wolfsburg,Away Win,Home Win,False
+2026-04-18 18:30:00,Eintracht Frankfurt,RB Leipzig,Away Win,Away Win,True
+2026-04-18 20:30:00,Hannover 96,SC Paderborn 07,Draw,Away Win,False
+2026-04-19 13:30:00,SpVgg Greuther Fürth,SV Darmstadt 98,Home Win,Away Win,False
+2026-04-19 13:30:00,FC Schalke 04,Preußen Münster,Home Win,Home Win,True
+2026-04-19 13:30:00,Eintracht Braunschweig,Hertha BSC,Draw,Away Win,False
+2026-04-19 15:30:00,SC Freiburg,1. FC Heidenheim 1846,Home Win,Home Win,True
+2026-04-19 17:30:00,FC Bayern München,VfB Stuttgart,Home Win,Home Win,True
+2026-04-19 19:30:00,Borussia Mönchengladbach,1. FSV Mainz 05,Draw,Away Win,False
+2026-04-24 18:30:00,Fortuna Düsseldorf,Dynamo Dresden,Home Win,Draw,False
+2026-04-24 18:30:00,1. FC Kaiserslautern,Eintracht Braunschweig,Away Win,Home Win,False
+2026-04-24 20:30:00,RB Leipzig,1. FC Union Berlin,Home Win,Home Win,True
+2026-04-25 13:00:00,Karlsruher SC,Hannover 96,Away Win,Away Win,True
+2026-04-25 13:00:00,Hertha BSC,Holstein Kiel,Away Win,Home Win,False
+2026-04-25 13:00:00,Preußen Münster,DSC Arminia Bielefeld,Away Win,Draw,False
+2026-04-25 15:30:00,1. FSV Mainz 05,FC Bayern München,Away Win,Away Win,True
+2026-04-25 15:30:00,VfL Wolfsburg,Borussia Mönchengladbach,Draw,Away Win,False
+2026-04-25 15:30:00,FC Augsburg,Eintracht Frankfurt,Draw,Away Win,False
+2026-04-25 15:30:00,1. FC Heidenheim 1846,FC St. Pauli,Home Win,Away Win,False
+2026-04-25 15:30:00,1. FC Köln,Bayer 04 Leverkusen,Away Win,Away Win,True
+2026-04-25 18:30:00,Hamburger SV,TSG Hoffenheim,Away Win,Away Win,True
+2026-04-25 20:30:00,SV Darmstadt 98,SV 07 Elversberg,Draw,Away Win,False
+2026-04-26 13:30:00,VfL Bochum,SpVgg Greuther Fürth,Home Win,Draw,False
+2026-04-26 13:30:00,SC Paderborn 07,FC Schalke 04,Away Win,Home Win,False
+2026-04-26 13:30:00,1. FC Nürnberg,1. FC Magdeburg,Home Win,Draw,False
+2026-04-26 15:30:00,VfB Stuttgart,SV Werder Bremen,Draw,Home Win,False
+2026-04-26 17:30:00,Borussia Dortmund,SC Freiburg,Home Win,Home Win,True
+2026-05-02 13:00:00,DSC Arminia Bielefeld,VfL Bochum,Draw,Away Win,False
+2026-05-02 13:00:00,Dynamo Dresden,1. FC Kaiserslautern,Home Win,Away Win,False
+2026-05-02 13:00:00,Holstein Kiel,Eintracht Braunschweig,Home Win,Home Win,True
+2026-05-02 15:30:00,FC Bayern München,1. FC Heidenheim 1846,Draw,Home Win,False
+2026-05-02 15:30:00,Eintracht Frankfurt,Hamburger SV,Away Win,Home Win,False
+2026-05-02 15:30:00,SV Werder Bremen,FC Augsburg,Away Win,Away Win,True
+2026-05-02 15:30:00,1. FC Union Berlin,1. FC Köln,Draw,Home Win,False
+2026-05-02 15:30:00,TSG Hoffenheim,VfB Stuttgart,Draw,Away Win,False
+2026-05-02 18:30:00,Bayer 04 Leverkusen,RB Leipzig,Home Win,Home Win,True
+2026-05-02 20:30:00,FC Schalke 04,Fortuna Düsseldorf,Home Win,Home Win,True
+2026-05-03 13:30:00,SpVgg Greuther Fürth,1. FC Nürnberg,Draw,Away Win,False
+2026-05-03 13:30:00,Hannover 96,Preußen Münster,Draw,Home Win,False
+2026-05-03 13:30:00,1. FC Magdeburg,Hertha BSC,Home Win,Away Win,False
+2026-05-03 13:30:00,Karlsruher SC,SV Darmstadt 98,Home Win,Draw,False
+2026-05-03 13:30:00,SV 07 Elversberg,SC Paderborn 07,Home Win,Draw,False
+2026-05-03 15:30:00,FC St. Pauli,1. FSV Mainz 05,Away Win,Away Win,True
+2026-05-03 17:30:00,Borussia Mönchengladbach,Borussia Dortmund,Home Win,Away Win,False
+2026-05-03 19:30:00,SC Freiburg,VfL Wolfsburg,Draw,Home Win,False
+2026-05-08 18:30:00,SC Paderborn 07,Karlsruher SC,Draw,Home Win,False
+2026-05-08 18:30:00,1. FC Kaiserslautern,DSC Arminia Bielefeld,Home Win,Draw,False
+2026-05-08 20:30:00,Borussia Dortmund,Eintracht Frankfurt,Home Win,Home Win,True
+2026-05-09 13:00:00,Eintracht Braunschweig,Dynamo Dresden,Home Win,Draw,False
+2026-05-09 13:00:00,Holstein Kiel,1. FC Magdeburg,Away Win,Home Win,False
+2026-05-09 13:00:00,VfL Bochum,Hannover 96,Draw,Away Win,False
+2026-05-09 15:30:00,RB Leipzig,FC St. Pauli,Home Win,Home Win,True
+2026-05-09 15:30:00,VfB Stuttgart,Bayer 04 Leverkusen,Home Win,Away Win,False
+2026-05-09 15:30:00,FC Augsburg,Borussia Mönchengladbach,Home Win,Home Win,True
+2026-05-09 15:30:00,TSG Hoffenheim,SV Werder Bremen,Home Win,Home Win,True
+2026-05-09 18:30:00,VfL Wolfsburg,FC Bayern München,Away Win,Away Win,True
+2026-05-09 20:30:00,1. FC Nürnberg,FC Schalke 04,Home Win,Away Win,False
+2026-05-10 13:30:00,Preußen Münster,SV Darmstadt 98,Draw,Away Win,False
+2026-05-10 13:30:00,Fortuna Düsseldorf,SV 07 Elversberg,Home Win,Away Win,False
+2026-05-10 13:30:00,Hertha BSC,SpVgg Greuther Fürth,Home Win,Home Win,True
+2026-05-10 15:30:00,Hamburger SV,SC Freiburg,Home Win,Away Win,False
+2026-05-10 17:30:00,1. FC Köln,1. FC Heidenheim 1846,Away Win,Home Win,False
+2026-05-10 19:30:00,1. FSV Mainz 05,1. FC Union Berlin,Away Win,Home Win,False
+2026-05-16 15:30:00,FC St. Pauli,VfL Wolfsburg,Away Win,Draw,False
+2026-05-16 15:30:00,FC Bayern München,1. FC Köln,Home Win,Home Win,True
+2026-05-16 15:30:00,Bayer 04 Leverkusen,Hamburger SV,Draw,Home Win,False
+2026-05-16 15:30:00,Eintracht Frankfurt,VfB Stuttgart,Draw,Away Win,False
+2026-05-16 15:30:00,SC Freiburg,RB Leipzig,Home Win,Away Win,False
+2026-05-16 15:30:00,SV Werder Bremen,Borussia Dortmund,Away Win,Away Win,True
+2026-05-16 15:30:00,Borussia Mönchengladbach,TSG Hoffenheim,Home Win,Away Win,False
+2026-05-16 15:30:00,1. FC Union Berlin,FC Augsburg,Home Win,Away Win,False
+2026-05-16 15:30:00,1. FC Heidenheim 1846,1. FSV Mainz 05,Away Win,Away Win,True
+2026-05-17 15:30:00,SpVgg Greuther Fürth,Fortuna Düsseldorf,Home Win,Away Win,False
+2026-05-17 15:30:00,FC Schalke 04,Eintracht Braunschweig,Home Win,Home Win,True
+2026-05-17 15:30:00,SV Darmstadt 98,SC Paderborn 07,Away Win,Away Win,True
+2026-05-17 15:30:00,DSC Arminia Bielefeld,Hertha BSC,Home Win,Away Win,False
+2026-05-17 15:30:00,Karlsruher SC,VfL Bochum,Away Win,Draw,False
+2026-05-17 15:30:00,1. FC Magdeburg,1. FC Kaiserslautern,Away Win,Draw,False
+2026-05-17 15:30:00,SV 07 Elversberg,Preußen Münster,Home Win,Home Win,True
+2026-05-17 15:30:00,Hannover 96,1. FC Nürnberg,Draw,Home Win,False
+2026-05-17 15:30:00,Dynamo Dresden,Holstein Kiel,Home Win,Away Win,False
